@@ -13,54 +13,82 @@ const lang = getLangFromUrl(Astro.url)
 const tr = useTranslations(lang)
 
 const homePath = pathFor('home', lang)
+const olivaPath = pathFor('oliva', lang)
+const encuentrosPath = pathFor('encuentros', lang)
 const otherLang: Lang = lang === 'es' ? 'en' : 'es'
 const otherPath = alternatePath(Astro.url.pathname, otherLang)
 ---
 
-<header class="bg-transparent">
-	<div class="relative mx-auto flex max-w-6xl justify-center px-4 py-6 sm:px-6">
-		<a href={homePath} aria-label={tr('nav.homeLabel')}>
+<header class="relative bg-transparent">
+	<div
+		class="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-brand-400 via-brand-300 to-transparent"
+		aria-hidden="true"
+	></div>
+	<div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+		<a href={homePath} aria-label={tr('nav.homeLabel')} class="shrink-0">
 			<Image
 				src={logoClaro}
 				alt={tr('nav.logoAlt')}
-				widths={[280, 360]}
-				sizes="280px"
+				widths={[200, 280, 360]}
+				sizes="220px"
 				loading="eager"
-				class="h-16 w-auto sm:h-20"
+				class="h-14 w-auto sm:h-16"
 			/>
 		</a>
 
-		<nav
-			class="absolute top-1/2 right-4 flex -translate-y-1/2 items-center gap-1 text-xs font-bold tracking-widest uppercase sm:right-6"
-			aria-label={tr('nav.language')}
-		>
-			<a
-				href={lang === 'es' ? Astro.url.pathname : otherPath}
-				hreflang="es"
-				aria-current={lang === 'es' ? 'true' : undefined}
-				class:list={[
-					'rounded-full px-2.5 py-1 transition',
-					lang === 'es'
-						? 'text-brand-300'
-						: 'text-cream-500 hover:text-brand-300'
-				]}
+		<div class="flex items-center gap-2 sm:gap-3">
+			<nav
+				class="flex items-center gap-1 text-xs font-bold tracking-widest uppercase"
+				aria-label={tr('footer.projectsNav')}
 			>
-				ES
-			</a>
-			<span class="text-cream-500/40" aria-hidden="true">/</span>
-			<a
-				href={lang === 'en' ? Astro.url.pathname : otherPath}
-				hreflang="en"
-				aria-current={lang === 'en' ? 'true' : undefined}
-				class:list={[
-					'rounded-full px-2.5 py-1 transition',
-					lang === 'en'
-						? 'text-brand-300'
-						: 'text-cream-500 hover:text-brand-300'
-				]}
+				<a
+					href={encuentrosPath}
+					data-track="cta_nav_encuentros"
+					class="rounded-full px-3 py-1.5 text-cream-300 transition hover:text-brand-300"
+				>
+					{tr('nav.encuentros')}
+				</a>
+				<a
+					href={olivaPath}
+					data-track="cta_nav_oliva"
+					class="rounded-full px-3 py-1.5 text-cream-300 transition hover:text-brand-300"
+				>
+					{tr('nav.oliva')}
+				</a>
+			</nav>
+			<span class="h-4 w-px bg-white/15" aria-hidden="true"></span>
+			<nav
+				class="flex items-center gap-1 text-xs font-bold tracking-widest uppercase"
+				aria-label={tr('nav.language')}
 			>
-				EN
-			</a>
-		</nav>
+				<a
+					href={lang === 'es' ? Astro.url.pathname : otherPath}
+					hreflang="es"
+					aria-current={lang === 'es' ? 'true' : undefined}
+					class:list={[
+						'rounded-full px-2.5 py-1 transition',
+						lang === 'es'
+							? 'text-brand-300'
+							: 'text-cream-500 hover:text-brand-300'
+					]}
+				>
+					ES
+				</a>
+				<span class="text-cream-500/40" aria-hidden="true">/</span>
+				<a
+					href={lang === 'en' ? Astro.url.pathname : otherPath}
+					hreflang="en"
+					aria-current={lang === 'en' ? 'true' : undefined}
+					class:list={[
+						'rounded-full px-2.5 py-1 transition',
+						lang === 'en'
+							? 'text-brand-300'
+							: 'text-cream-500 hover:text-brand-300'
+					]}
+				>
+					EN
+				</a>
+			</nav>
+		</div>
 	</div>
 </header>

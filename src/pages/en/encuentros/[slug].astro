@@ -1,0 +1,65 @@
+---
+import { encuentros } from '../../../data/encuentros'
+import { pathFor, type Lang } from '../../../i18n/config'
+import { useTranslations } from '../../../i18n/ui'
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import Navbar from '../../../components/Navbar.astro'
+import Footer from '../../../components/Footer.astro'
+import ReservaWidget from '../../../components/ReservaWidget.astro'
+
+export async function getStaticPaths() {
+  return encuentros.map((e) => ({ params: { slug: e.slug } }))
+}
+
+const { slug } = Astro.params
+const e = encuentros.find((x) => x.slug === slug)
+if (!e) return Astro.redirect('/en/encuentros/')
+
+const lang: Lang = 'en'
+const tr = useTranslations(lang)
+const basePath = pathFor('encuentros', lang)
+---
+
+<BaseLayout
+  title={`Edition ${e.edicion} · ${e.tema.en} | AOVE & Co`}
+  description={e.resumen.en}
+  ruta={`${basePath}${e.slug}/`}
+  tipo="article"
+>
+  <Navbar />
+  <main class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+    <a href={basePath} class="text-sm font-bold text-brand-300 hover:text-brand-400">{tr('encuentros.detail.back')}</a>
+    <p class="mt-6 text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+      {tr('encuentros.editionLabel')} {e.edicion} · {e.fechaCorta.en}
+    </p>
+    <h1 class="font-display mt-3 text-3xl font-bold text-balance sm:text-4xl">{e.tema.en}</h1>
+    <p class="mt-4 text-lg text-cream-100">{e.resumen.en}</p>
+    <dl class="mt-8 divide-y divide-white/10 rounded-3xl border border-white/10 bg-ink-800">
+      <div class="flex justify-between gap-4 p-5"><dt class="text-xs font-bold tracking-widest text-cream-300 uppercase">{tr('encuentros.dateLabel')}</dt><dd class="font-bold">{e.fechaCorta.en}</dd></div>
+      <div class="flex justify-between gap-4 p-5"><dt class="text-xs font-bold tracking-widest text-cream-300 uppercase">{tr('encuentros.placeLabel')}</dt><dd class="text-right font-bold">{e.lugar.en}</dd></div>
+      <div class="flex justify-between gap-4 p-5"><dt class="text-xs font-bold tracking-widest text-cream-300 uppercase">Price</dt><dd class="font-bold">{e.precio} · {e.plazas} seats</dd></div>
+    </dl>
+    <h2 class="font-display mt-10 text-2xl font-bold">{tr('encuentros.oilsLabel')}</h2>
+    <ul class="mt-4 space-y-2">
+      {e.aceites.map((a) => <li class="rounded-2xl border border-white/10 bg-ink-800 px-5 py-3">{a}</li>)}
+    </ul>
+    {e.programa?.length > 0 && (
+      <>
+        <h2 class="font-display mt-10 text-2xl font-bold">Programme</h2>
+        <ol class="mt-4 space-y-2">
+          {e.programa.map((p) => (
+            <li class="flex gap-4 rounded-2xl border border-white/10 bg-ink-800 px-5 py-3">
+              <span class="font-mono font-bold text-brand-300">{p.hora}</span>
+              <span><strong>{p.titulo.en}</strong>{p.descripcion && <> · {p.descripcion.en}</>}</span>
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+    <div class="mt-10">
+      <ReservaWidget lang={lang} slug={e.slug} tipo={e.tipo} capacidad={e.plazas} precio={e.precio} precioCentimos={e.precioCentimos} moneda={e.moneda} stripeLink={e.stripeLink ?? ''} />
+    </div>
+    <p class="mt-8 text-cream-300">{tr('encuentros.detail.share')}</p>
+  </main>
+  <Footer />
+</BaseLayout>

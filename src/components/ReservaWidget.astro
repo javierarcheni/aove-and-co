@@ -1,0 +1,109 @@
+---
+import { useTranslations } from '../i18n/ui'
+import type { Lang } from '../i18n/config'
+
+type Props = {
+  lang: Lang
+  slug: string
+  tipo: 'gratuita' | 'pago'
+  capacidad: number
+  precio: string
+  precioCentimos: number
+  moneda: string
+  stripeLink?: string
+}
+
+const { lang, slug, tipo, capacidad, precio, precioCentimos, moneda, stripeLink = '' } = Astro.props
+const tr = useTranslations(lang)
+---
+
+<div
+  class="rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-8"
+  x-data={`{
+    slug: '${slug}',
+    tipo: '${tipo}',
+    capacidad: ${capacidad},
+    precioCentimos: ${precioCentimos},
+    moneda: '${moneda}',
+    stripeLink: '${stripeLink}',
+    disponibles: null,
+    cargando: true,
+    nombre: '', email: '', plazas: 1, acomp: ['', '', '', '', ''],
+    enviando: false, ok: false, reservaId: '', goPay: false, error: ''
+  }`}
+  x-init={`
+    fetch('/.netlify/functions/encuentros-disponibilidad?slug=' + slug)
+      .then(r => r.json())
+      .then(d => { if (d.capacidad) capacidad = d.capacidad; disponibles = d.disponibles ?? (capacidad - (d.ocupadas || 0)); cargando = false; })
+      .catch(() => { disponibles = capacidad; cargando = false; })
+  `}
+>
+  <div class="flex items-baseline justify-between gap-4">
+    <h2 class="font-display text-xl font-bold">{tr('encuentros.formTitle')}</h2>
+    <p class="text-sm text-cream-300" x-show="!cargando">
+      <span class="font-bold text-brand-300" x-text="disponibles"></span>
+      {tr('encuentros.widget.of')} <span x-text="capacidad"></span> {tr('encuentros.widget.left')}
+      {tipo === 'pago' ? ` · ${precio}` : ''}
+    </p>
+    <p class="text-sm text-cream-500" x-show="cargando">{tr('encuentros.widget.loading')}</p>
+  </div>
+
+  <p class="mt-2 text-sm text-brand-300" x-show="!cargando && disponibles <= 0">{tr('encuentros.widget.full')}</p>
+
+  <div x-show="!ok" class="mt-5 space-y-4">
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div>
+        <label class="text-xs font-bold tracking-wider text-cream-300 uppercase">{tr('form.name')} *</label>
+        <input x-model="nombre" required placeholder={tr('form.namePlaceholder')} class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400" />
+      </div>
+      <div>
+        <label class="text-xs font-bold tracking-wider text-cream-300 uppercase">{tr('form.email')} *</label>
+        <input x-model="email" type="email" required placeholder={tr('form.emailPlaceholder')} class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400" />
+      </div>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div>
+        <label class="text-xs font-bold tracking-wider text-cream-300 uppercase">Plazas *</label>
+        <select x-model.number="plazas" class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400">
+          <template x-for="n in Math.min(6, Math.max(1, disponibles ?? capacidad))" :key="n">
+            <option :value="n" x-text="n"></option>
+          </template>
+        </select>
+      </div>
+      <div x-show="plazas > 1">
+        <label class="text-xs font-bold tracking-wider text-cream-300 uppercase">{tr('encuentros.widget.companions')}</label>
+        <template x-for="i in Array.from({length: plazas - 1}, (_, k) => k)" :key="i">
+          <input x-model="acomp[i]" placeholder="Nombre acompañante" class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400" />
+        </template>
+      </div>
+    </div>
+    <p class="text-sm text-red-300" x-show="error" x-text="error"></p>
+    <button
+      @click={`
+        error = ''; enviando = true;
+        fetch('/.netlify/functions/encuentros-reservar', {
+          method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ slug, nombre, email, plazas, asistentes: acomp.slice(0, plazas - 1), capacidad, tipo, stripeLink, precioCentimos, moneda })
+        }).then(r => r.json().then(d => ({s: r.status, d}))).then(({s, d}) => {
+          enviando = false;
+          if (!d.ok) { error = d.error === 'sin plazas' ? '${tr('encuentros.widget.full')}' : '${tr('encuentros.widget.error')}'; return; }
+          reservaId = d.reservaId; ok = true;
+          if (d.checkoutUrl) { goPay = true; window.location.href = d.checkoutUrl; }
+          else { fetch('/.netlify/functions/encuentros-disponibilidad?slug=' + slug).then(r=>r.json()).then(x=>{ disponibles = x.disponibles; }); }
+        }).catch(() => { enviando = false; error = '${tr('encuentros.widget.error')}'; })
+      `}
+      :disabled="enviando || !nombre || !/.+@.+\\..+/.test(email)"
+      :class="enviando ? 'cursor-wait bg-white/10 text-cream-500' : 'bg-brand-400 text-ink-950 hover:bg-brand-300'"
+      class="flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-bold transition"
+    >
+      <span x-text={`tipo === 'pago' ? '${tr('encuentros.widget.bookPaid')}' : '${tr('encuentros.widget.bookFree')}'`}></span> →
+    </button>
+    <p class="text-xs text-cream-500">Reserva nominal: una plaza por nombre. Te pediremos el nombre en puerta.</p>
+  </div>
+
+  <div x-show="ok" class="mt-5 rounded-2xl border border-brand-400/30 bg-brand-400/10 p-5">
+    <p class="font-bold" x-show="!goPay">{tr('encuentros.widget.okFree')}</p>
+    <p class="font-bold" x-show="goPay">{tr('encuentros.widget.goPay')}</p>
+    <p class="mt-1 text-sm text-cream-300">Ref: <span class="font-mono" x-text="reservaId"></span></p>
+  </div>
+</div>

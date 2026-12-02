@@ -97,12 +97,22 @@ import '../styles/global.css'
 				founder: { '@type': 'Person', name: 'Javier Archeni' }
 			})}
 		/>
+		<script
+			defer
+			src="https://umami.javierarcheni.com/script.js"
+			data-website-id="fe010e39-9127-478a-98aa-09ef93f34f2e"
+		></script>
 	</head>
-	<body class="min-h-screen bg-ink-900 font-sans text-cream-100 antialiased">
+	<body
+		class="min-h-screen bg-ink-900 font-sans text-cream-100 antialiased"
+		data-page={ruta}
+		data-lang={lang}
+	>
 		<slot />
 		<div x-data="{ open: false }">
 			<button
 				type="button"
+				data-track="cta_whatsapp_open"
 				@click="open = true"
 				aria-label={tr('wa.openLabel')}
 				aria-haspopup="dialog"
@@ -178,6 +188,7 @@ import '../styles/global.css'
 						href={`https://wa.me/34647539134?text=${encodeURIComponent(tr('wa.message'))}`}
 						target="_blank"
 						rel="noopener"
+						data-track="cta_whatsapp_contact"
 						class="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-brand-400 py-3.5 font-bold text-ink-950 transition hover:bg-brand-300"
 					>
 						{tr('wa.cta')} →
@@ -185,5 +196,42 @@ import '../styles/global.css'
 				</div>
 			</div>
 		</div>
+		<script is:inline>
+			// Umami: pageview automático + eventos por criterio de página.
+			// Criterio: data-track en CTAs, form[name] en submits y helper window.aovTrack().
+			(function () {
+				function track(name, data) {
+					try {
+						if (window.umami && typeof window.umami.track === 'function') {
+							window.umami.track(name, data || {});
+						}
+					} catch (e) {}
+				}
+				window.aovTrack = track;
+				var page = (document.body && document.body.getAttribute('data-page')) || location.pathname;
+				var lang = (document.body && document.body.getAttribute('data-lang')) || 'es';
+
+				// Conversión: página de gracias (destino de todos los forms Netlify).
+				if (/gracias|thank-you/.test(page)) track('conversion_gracias', { page: page, lang: lang });
+
+				document.addEventListener('click', function (ev) {
+					var el = ev.target && ev.target.closest ? ev.target.closest('[data-track]') : null;
+					if (!el) return;
+					track(el.getAttribute('data-track'), {
+						page: page,
+						lang: lang,
+						href: el.getAttribute('href') || ''
+					});
+				});
+
+				document.addEventListener('submit', function (ev) {
+					var f = ev.target;
+					if (!f || !f.getAttribute) return;
+					var name = f.getAttribute('name');
+					if (!name) return;
+					track('form_submit_' + name, { page: page, lang: lang });
+				});
+			})();
+		</script>
 	</body>
 </html>

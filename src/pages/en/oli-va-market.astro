@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import OliVaPage from '../../components/OliVaPage.astro'
+import { pathFor } from '../../i18n/config'
+import { t } from '../../i18n/ui'
+
+const lang = 'en'
+---
+
+<BaseLayout
+	title={t(lang, 'meta.oliva.title')}
+	description={t(lang, 'meta.oliva.description')}
+	ruta={pathFor('oliva', lang)}
+>
+	<Navbar />
+	<OliVaPage lang={lang} />
+	<Footer />
+</BaseLayout>

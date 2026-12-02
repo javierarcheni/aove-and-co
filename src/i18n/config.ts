@@ -17,6 +17,8 @@ export const defaultLang: Lang = "es";
  */
 export const routes = {
   home: { es: "/", en: "/en/" },
+  oliva: { es: "/oli-va-market/", en: "/en/oli-va-market/" },
+  encuentros: { es: "/encuentros/", en: "/en/encuentros/" },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

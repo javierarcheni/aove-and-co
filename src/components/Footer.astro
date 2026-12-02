@@ -4,6 +4,8 @@ import { useTranslations } from '../i18n/ui'
 
 const lang = getLangFromUrl(Astro.url)
 const tr = useTranslations(lang)
+const olivaPath = pathFor('oliva', lang)
+const encuentrosPath = pathFor('encuentros', lang)
 ---
 
 <footer class="border-t border-white/10">
@@ -31,6 +33,17 @@ const tr = useTranslations(lang)
 		<p class="text-sm text-cream-300">
 			© {new Date().getFullYear()}{' '}{tr('footer.tagline')}
 		</p>
+		<nav
+			class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm"
+			aria-label={tr('footer.projectsNav')}
+		>
+			<a href={encuentrosPath} class="text-cream-300 hover:text-brand-300"
+				>{tr('nav.encuentros')}</a
+			>
+			<a href={olivaPath} class="text-brand-300 hover:text-brand-400"
+				>Oli va! · 2027</a
+			>
+		</nav>
 		<nav
 			class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm"
 			aria-label={tr('footer.legalNav')}

@@ -1,0 +1,166 @@
+---
+import { Image } from 'astro:assets'
+import poster from '../assets/encuentros-aoveyco.jpg'
+import { encuentros } from '../data/encuentros'
+import { pathFor, type Lang } from '../i18n/config'
+import { useTranslations } from '../i18n/ui'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const tr = useTranslations(lang)
+
+const basePath = pathFor('encuentros', lang).replace(/\/$/, '')
+const thanksPath = pathFor('thanks', lang)
+const privacyPath = pathFor('privacy', lang)
+
+const abiertas = encuentros.filter((e) => e.estado === 'abierta' || e.estado === 'llena')
+const pasadas = encuentros.filter((e) => e.estado === 'pasada')
+const tbd = encuentros.filter((e) => e.estado === 'tbd')
+
+function estadoLabel(estado: string) {
+  if (estado === 'abierta') return tr('encuentros.openLabel')
+  if (estado === 'llena') return tr('encuentros.fullLabel')
+  return tr('encuentros.doneLabel')
+}
+---
+
+<main>
+	<section class="relative overflow-hidden">
+		<div class="mx-auto grid max-w-6xl items-start gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.1fr_0.9fr] md:py-20">
+			<div>
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				AOVE & Co <span aria-hidden="true">·</span> Valencia
+			</p>
+			<p
+				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
+			>
+				<span class="relative flex size-2">
+					<span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"></span>
+					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
+				</span>
+				{tr('encuentros.badge')}
+			</p>
+			<h1 class="font-display mt-4 max-w-3xl text-4xl leading-tight font-bold text-balance sm:text-5xl">
+				{tr('encuentros.h1.lead')}{' '}
+				<span class="text-brand-400">{tr('encuentros.h1.highlight')}</span>
+			</h1>
+			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
+				{tr('encuentros.intro')}
+			</p>
+			<div class="mt-8 flex flex-wrap gap-3">
+				<a href="#proxima" class="rounded-full bg-brand-400 px-6 py-3 font-bold text-ink-950 transition hover:bg-brand-300">
+					{tr('encuentros.cta.primary')}
+				</a>
+				<a href="#participa" class="rounded-full border border-brand-400/40 px-6 py-3 font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950">
+					{tr('encuentros.cta.secondary')}
+				</a>
+			</div>
+			</div>
+			<div>
+				<Image
+					src={poster}
+					alt={tr('encuentros.posterAlt')}
+					widths={[480, 720, 888]}
+					sizes="(max-width: 768px) 85vw, 380px"
+					loading="eager"
+					class="mx-auto aspect-[5/6] w-full max-w-sm -rotate-1 rounded-3xl border border-white/10 object-cover shadow-2xl shadow-black/40"
+				/>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{tr('encuentros.howTitle')}</h2>
+			<div class="mt-8 grid gap-4 md:grid-cols-3">
+				<article class="rounded-3xl border border-white/10 bg-ink-800 p-7">
+					<h3 class="font-display text-xl font-bold">{tr('encuentros.how1.title')}</h3>
+					<p class="mt-2 text-cream-300">{tr('encuentros.how1.text')}</p>
+				</article>
+				<article class="rounded-3xl border border-white/10 bg-ink-800 p-7">
+					<h3 class="font-display text-xl font-bold">{tr('encuentros.how2.title')}</h3>
+					<p class="mt-2 text-cream-300">{tr('encuentros.how2.text')}</p>
+				</article>
+				<article class="rounded-3xl border border-white/10 bg-ink-800 p-7">
+					<h3 class="font-display text-xl font-bold">{tr('encuentros.how3.title')}</h3>
+					<p class="mt-2 text-cream-300">{tr('encuentros.how3.text')}</p>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section id="proxima" class="scroll-mt-8 border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{tr('encuentros.nextTitle')}</h2>
+			{abiertas.length === 0 && tbd.length === 0 ? (
+				<div class="mt-6 rounded-3xl border border-white/10 bg-ink-800 p-8 text-center">
+					<p class="font-display text-xl font-bold">{tr('encuentros.emptyTitle')}</p>
+					<p class="mt-2 text-cream-300">{tr('encuentros.emptyText')}</p>
+				</div>
+			) : (
+				<div class="mt-8 grid gap-4 md:grid-cols-2">
+					{[...abiertas, ...tbd].map((e) => (
+						<a href={`${basePath}/${e.slug}/`} class="group rounded-3xl border border-brand-400/30 bg-ink-800 p-7 transition hover:-translate-y-1 hover:border-brand-400/60">
+							<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+								{tr('encuentros.editionLabel')} {e.edicion} · {estadoLabel(e.estado)}
+							</p>
+							<h3 class="font-display mt-2 text-xl font-bold">{e.tema[lang]}</h3>
+							<p class="mt-2 text-sm text-cream-300">{e.fechaCorta[lang]} · {e.lugar[lang]}</p>
+							<p class="mt-3 text-cream-300">{e.resumen[lang]}</p>
+							<p class="mt-4 font-bold text-brand-300">{tr('encuentros.viewEdition')} →</p>
+						</a>
+					))}
+				</div>
+			)}
+			{pasadas.length > 0 && (
+				<>
+					<h2 class="font-display mt-14 text-2xl font-bold sm:text-3xl">{tr('encuentros.pastTitle')}</h2>
+					<div class="mt-8 grid gap-4 md:grid-cols-2">
+						{pasadas.map((e) => (
+							<a href={`${basePath}/${e.slug}/`} class="rounded-3xl border border-white/10 bg-ink-800/60 p-7 transition hover:border-white/25">
+								<p class="text-xs font-bold tracking-widest text-cream-500 uppercase">
+									{tr('encuentros.editionLabel')} {e.edicion} · {tr('encuentros.doneLabel')}
+								</p>
+								<h3 class="font-display mt-2 text-lg font-bold text-cream-100">{e.tema[lang]}</h3>
+								<p class="mt-2 text-sm text-cream-500">{e.fechaCorta[lang]} · {e.lugar[lang]}</p>
+							</a>
+						))}
+					</div>
+				</>
+			)}
+		</div>
+	</section>
+
+	<section id="participa" class="scroll-mt-8 border-t border-white/10">
+		<div class="mx-auto max-w-2xl px-4 py-14 text-center sm:px-6" x-data="{ nombre: '', email: '', mensaje: '', privacidad: false, get valido() { return this.privacidad && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) } }">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{tr('encuentros.formTitle')}</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">{tr('encuentros.notify.title')}</h2>
+			<p class="mx-auto mt-4 max-w-md leading-relaxed text-cream-300">{tr('encuentros.notify.text')}</p>
+			<form name="encuentros" method="POST" action={thanksPath} data-netlify="true" netlify-honeypot="bot-field" class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6 text-left sm:p-8">
+				<input type="hidden" name="form-name" value="encuentros" />
+				<p class="absolute top-auto -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true"><label>{tr('form.honeypot')} <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+				<div class="space-y-4">
+					<div class="grid gap-4 sm:grid-cols-2">
+						<div>
+							<label class="text-xs font-bold tracking-wider text-cream-300 uppercase" for="nombre-enc">{tr('form.name')}</label>
+							<input id="nombre-enc" name="nombre" x-model="nombre" required placeholder={tr('form.namePlaceholder')} class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400" />
+						</div>
+						<div>
+							<label class="text-xs font-bold tracking-wider text-cream-300 uppercase" for="email-enc">{tr('form.email')}</label>
+							<input id="email-enc" type="email" name="email" x-model="email" required placeholder={tr('form.emailPlaceholder')} class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400" />
+						</div>
+					</div>
+					<div>
+						<label class="text-xs font-bold tracking-wider text-cream-300 uppercase" for="mensaje-enc">{tr('form.message')} <span class="font-normal normal-case text-cream-500">(opcional)</span></label>
+						<textarea id="mensaje-enc" name="mensaje" x-model="mensaje" rows="4" placeholder={tr('form.messagePlaceholder.interes')} class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none focus:border-brand-400"></textarea>
+					</div>
+					<label class="flex cursor-pointer items-start gap-3 text-sm text-cream-300">
+						<input type="checkbox" name="privacidad" x-model="privacidad" required class="mt-1 size-4 shrink-0 accent-[#addd10]" />
+						<span>{tr('form.consentBefore')} <a href={privacyPath} target="_blank" class="underline decoration-brand-400 underline-offset-4">{tr('form.consentLink')}</a>.</span>
+					</label>
+					<button :disabled="!valido" :class="valido ? 'bg-brand-400 text-ink-950 hover:bg-brand-300' : 'cursor-not-allowed bg-white/10 text-cream-500'" class="flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-bold transition">{tr('encuentros.notify.submit')} →</button>
+				</div>
+			</form>
+		</div>
+	</section>
+</main>

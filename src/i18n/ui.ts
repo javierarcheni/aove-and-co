@@ -5,6 +5,8 @@ const es = {
   "nav.homeLabel": "AOVE & Co — inicio",
   "nav.logoAlt": "AOVE & Co — AOVE y Compañía",
   "nav.language": "Idioma",
+  "nav.oliva": "Market Oli va!",
+  "nav.encuentros": "Encuentros AOVE&Co",
 
   // Meta
   "meta.home.title":
@@ -21,9 +23,15 @@ const es = {
     "Cómo trata AOVE & Co tus datos: formulario de contacto, finalidades, derechos y conservación.",
   "meta.cookies.title": "Política de cookies — AOVE & Co",
   "meta.cookies.description":
-    "Qué cookies y tecnologías usa AOVE & Co: solo técnicas y de seguridad, sin publicidad.",
+    "Qué cookies y tecnologías usa AOVE & Co: solo técnicas, medición propia anonimizada sin cookies y seguridad, sin publicidad.",
+  "meta.oliva.title": "Oli va! — Market de AOVE en Valencia 2027 | AOVE & Co",
+  "meta.oliva.description":
+    "Oli va! es el market de aceite de oliva virgen extra que AOVE & Co impulsa en Valencia para 2027: productores, catas, cultura y mercado. Descubre el proyecto y apúntate.",
+  "meta.encuentros.title": "Aove y Compañía — Encuentros mensuales para amantes del AOVE en Valencia",
+  "meta.encuentros.description":
+    "Encuentros mensuales en Valencia para probar, aprender y compartir alrededor del aceite de oliva virgen extra: catas, productores y comunidad. Apúntate a la próxima edición.",
 
-  // Home
+  // Home — banner Oli va!
   "home.badge": "Proyecto en lanzamiento",
   "home.h1.lead": "El AOVE, siempre",
   "home.h1.highlight": "mejor en compañía.",
@@ -35,6 +43,8 @@ const es = {
     "Empezamos en pequeño y en abierto: con contenido para darles voz, catas cercanas en Valencia para probar juntos y los primeros pasos comerciales, con el horizonte de construir algún día nuestro propio espacio físico.",
   "home.portraitAlt": "Javier Archeni, fundador de AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
+  "home.about.eyebrow": "Sobre AOVE & Co",
+  "home.about.title": "Un proyecto personal, en abierto",
   "home.services.lead": "¿Y qué",
   "home.services.highlight": "hace AOVE & Co?",
   "home.services.subtitle":
@@ -48,13 +58,157 @@ const es = {
   "home.service3.title": "Experiencias y divulgación",
   "home.service3.text":
     "El aceite se entiende probándolo: organizo degustaciones y encuentros para descubrir matices y origen.",
-  "home.service4.title": "Venta y distribución",
-  "home.service4.text":
+  "home.service4.title": "Venta y distribución",  "home.service4.text":
     "Facilito que buenos aceites lleguen a particulares y profesionales, en tienda, espacios y online.",
   "home.contact.eyebrow": "Contacto",
   "home.contact.title": "Me encantará saber de ti",
   "home.contact.text":
     "Si haces un buen aceite, si lo vendes o si simplemente te apasiona, escríbeme. Leo todo y respondo en 48h.",
+  "home.oliva.eyebrow": "Próximo proyecto",
+  "home.oliva.title": "Oli va! Market de AOVE · Valencia 2027",
+  "home.oliva.text":
+    "Un market para probar, entender y comprar AOVE real: productores de toda España, catas y cultura oleícola en Valencia.",
+  "home.oliva.cta": "Descubrir Oli va!",
+  "home.encuentros.eyebrow": "Cada mes en Valencia",
+  "home.encuentros.title": "Aove y Compañía · Encuentros mensuales",
+  "home.encuentros.text":
+    "Un espacio para compartir experiencias y conocimiento alrededor del aceite de oliva: cata, charla y buena compañía.",
+  "home.encuentros.cta": "Ver próximos encuentros",
+
+  // Encuentros mensuales
+  "encuentros.badge": "Valencia · cada mes",
+  "encuentros.posterAlt": "Encuentro Aove y Compañía: cata de AOVE en Valencia",
+  "encuentros.h1.lead": "Aove y Compañía",
+  "encuentros.h1.highlight": "encuentros mensuales para amantes del AOVE en Valencia.",
+  "encuentros.intro":
+    "Un espacio para compartir experiencias y conocimiento alrededor del aceite de oliva. Sin prisa, sin tecnicismos: probamos, preguntamos y aprendemos juntos, un jueves al mes en Valencia.",
+  "encuentros.cta.primary": "Apuntarme a la próxima edición",
+  "encuentros.cta.secondary": "Proponer un tema / colaborar",
+  "encuentros.howTitle": "¿Cómo son?",
+  "encuentros.how1.title": "Pequeños",
+  "encuentros.how1.text": "15 plazas, en bodegas y tiendas de barrio. Se habla, se pregunta, se repite.",
+  "encuentros.how2.title": "Prácticos",
+  "encuentros.how2.text": "3 aceites por edición, voto del favorito y ficha para llevarte a casa lo aprendido.",
+  "encuentros.how3.title": "Abiertos",
+  "encuentros.how3.text": "No hace falta saber de aceite. Solo curiosidad, ganas de probar y un poco de apetito.",
+  "encuentros.nextTitle": "Próxima edición",
+  "encuentros.pastTitle": "Ediciones anteriores",
+  "encuentros.openLabel": "Plazas abiertas",
+  "encuentros.fullLabel": "Completo · lista de espera",
+  "encuentros.doneLabel": "Celebrado",
+  "encuentros.tbdLabel": "Fecha por confirmar",
+  "encuentros.viewEdition": "Ver edición",
+  "encuentros.editionLabel": "Edición",
+  "encuentros.dateLabel": "Fecha",
+  "encuentros.placeLabel": "Lugar",
+  "encuentros.themeLabel": "Tema",
+  "encuentros.oilsLabel": "Aceites de la edición",
+  "encuentros.emptyTitle": "Estamos preparando la primera edición",
+  "encuentros.emptyText":
+    "Déjanos tu email y te avisamos en cuanto abramos plazas. Serán 15 sitios por encuentro.",
+  "encuentros.notify.title": "Tengo interés en los encuentros, avísame",
+  "encuentros.notify.text":
+    "Sin compromiso: te escribimos cuando abramos la primera edición y serás de los primeros en reservar.",
+  "encuentros.notify.submit": "Avísame",
+  "encuentros.detail.back": "← Todos los encuentros",
+  "encuentros.detail.share": "¿Vienes? Trae a alguien con curiosidad.",
+  "encuentros.formTitle": "Reservar / lista de espera",
+  "encuentros.widget.loading": "Comprobando plazas…",
+  "encuentros.widget.left": "plazas libres",
+  "encuentros.widget.of": "de",
+  "encuentros.widget.full": "Completo — apúntate a lista de espera igualmente",
+  "encuentros.widget.companions": "Nombres de acompañantes",
+  "encuentros.widget.bookFree": "Reservar gratis",
+  "encuentros.widget.bookPaid": "Reservar y pagar",
+  "encuentros.widget.okFree": "Reserva confirmada. Te hemos guardado tu plaza a tu nombre.",
+  "encuentros.widget.goPay": "Te llevamos a Stripe para completar el pago…",
+  "encuentros.widget.error": "No se ha podido reservar. Prueba de nuevo.",
+
+  // Oli va!
+  "oliva.badge": "Valencia · 2027 · En construcción",
+  "oliva.posterAlt": "Cartel de Oli va! Market de AOVE en Valencia 2027",
+  "oliva.h1.lead": "Oli va! Market de Aceite de Oliva",
+  "oliva.h1.highlight": "en Valencia.",
+  "oliva.intro":
+    "Un encuentro para descubrir, probar y disfrutar del aceite de oliva. Productores, buenos aceites y muchas historias que merecen llegar hasta tu mesa.",
+  "oliva.intro2": "Ven a conocer el aceite de otra manera.",
+  "oliva.story.whatTitle": "¿Qué es Oli va!?",
+  "oliva.story.what1":
+    "El aceite de oliva está en nuestras cocinas, en nuestras mesas y en nuestra cultura. Pero ¿cuánto sabemos realmente de él? ¿Conocemos a quienes lo producen? ¿Sabemos distinguir sus variedades, sus matices y todo lo que hay detrás de cada botella?",
+  "oliva.story.what2":
+    "En Oli va! queremos acercar el aceite de oliva a las personas. Y qué mejor manera de hacerlo que reuniendo en un mismo espacio a productores, proyectos y amantes del buen aceite.",
+  "oliva.story.what3":
+    "Durante unos días, Valencia se convertirá en un punto de encuentro para descubrir aceites de diferentes procedencias, conocer a sus productores, probar cosas nuevas y, sobre todo, disfrutar.",
+  "oliva.story.what4":
+    "Porque el aceite de oliva tiene mucho más que contar de lo que imaginamos.",
+  "oliva.story.moreTitle": "Mucho más que comprar aceite",
+  "oliva.story.more1":
+    "Oli va! es una oportunidad para acercarse al mundo del aceite de oliva sin complicaciones y sin necesidad de ser un experto.",
+  "oliva.story.more2":
+    "Podrás conocer directamente a los productores, descubrir qué hace especial a cada aceite, comparar variedades, preguntar, probar y llevarte a casa alguno de tus favoritos.",
+  "oliva.story.more3":
+    "Queremos que sea un espacio abierto, participativo y pensado para todos: para quienes ya disfrutan buscando buenos aceites y para quienes simplemente sienten curiosidad por descubrirlos.",
+  "oliva.story.more4":
+    "Y, por supuesto, no faltará algo de buen pan para acompañar esos primeros chorros.",
+  "oliva.story.whoTitle":
+    "Los protagonistas: el aceite y quienes lo hacen posible",
+  "oliva.story.who1":
+    "Detrás de cada buen aceite hay un territorio, una variedad, una cosecha y, sobre todo, personas que ponen mucho de sí mismas en su elaboración.",
+  "oliva.story.who2":
+    "En Oli va! queremos darles protagonismo y ofrecerles un espacio para presentar su trabajo directamente al público.",
+  "oliva.story.who3":
+    "Encontrarás productores y pequeños proyectos con personalidad propia, aceites con diferentes orígenes y formas de entender el olivar. Una oportunidad para descubrir lo que hay detrás de cada botella y conocer de primera mano a quienes están al otro lado.",
+  "oliva.story.comeTitle": "Ven a descubrirlo",
+  "oliva.story.come1":
+    "No hace falta saber de aceite para disfrutar de Oli va!. Solo tener curiosidad, ganas de probar y un poquito de buen apetito.",
+  "oliva.story.come2":
+    "Ven con amigos, en familia o simplemente déjate caer. Pregunta, compara, descubre nuevos sabores y encuentra ese aceite que quizá termine convirtiéndose en imprescindible en tu cocina.",
+  "oliva.story.come3":
+    "El buen aceite merece salir de la despensa y encontrarse con la gente.",
+  "oliva.cta.primary": "Quiero exponer / colaborar",
+  "oliva.cta.secondary": "Quiero asistir",
+  "oliva.status.title": "¿En qué punto está?",
+  "oliva.status.text":
+    "Ahora mismo Oli va! está en fase de diseño: estamos hablando con productores, espacios en Valencia y aliados para definir formato, fecha y programa. Esta página será el tablón oficial: aquí publicaremos avances, programa y expositores confirmados.",
+  "oliva.pillars.eyebrow": "Qué será Oli va!",
+  "oliva.pillars.title": "Mercado, cata y encuentro",
+  "oliva.pillar1.title": "Market de productores",
+  "oliva.pillar1.text":
+    "Puestos de almazaras y marcas pequeñas de toda España para probar y comprar directamente, sin intermediarios que encarezcan ni relatos que confundan.",
+  "oliva.pillar2.title": "Catas y divulgación",
+  "oliva.pillar2.text":
+    "Catas guiadas, descubiertas y maridajes para aprender a distinguir un AOVE real: variedades, frutados, picores y defectos, en lenguaje claro.",
+  "oliva.pillar3.title": "Cultura y comunidad",
+  "oliva.pillar3.text":
+    "Club de aceiteros, videopódcast en directo, cocina y música. Oli va! no es una feria fría: es la fiesta del aceite en Valencia.",
+  "oliva.for.eyebrow": "Para quién",
+  "oliva.for.title": "Si te gusta el buen aceite, es para ti",
+  "oliva.for1.title": "Si eres particular",
+  "oliva.for1.text":
+    "Ven a probar decenas de AOVEs, encuentra tu favorito y llévatelo a casa. Apúntate a la lista para enterarte de fecha, programa y preventa.",
+  "oliva.for2.title": "Si eres productor",
+  "oliva.for2.text":
+    "Si haces un AOVE honesto y quieres vender en Valencia y Levante, escríbenos. Buscamos perfiles diversos en variedad, territorio y tamaño.",
+  "oliva.for3.title": "Si eres Horeca o tienda",
+  "oliva.for3.text":
+    "Oli va! será tu atajo para descubrir marcas, hablar con quien las hace y cerrar distribución sin ferias gigantes ni comerciales.",
+  "oliva.event.eyebrow": "El evento",
+  "oliva.event.title": "Valencia · 2027",
+  "oliva.event.text":
+    "Estamos cerrando sede y fecha en Valencia ciudad. Publicaremos aquí el programa completo: horarios, expositores, catas y entradas.",
+  "oliva.event.dateLabel": "Fecha",
+  "oliva.event.dateValue": "2027 · por confirmar",
+  "oliva.event.placeLabel": "Lugar",
+  "oliva.event.placeValue": "Valencia · por confirmar",
+  "oliva.event.accessLabel": "Acceso",
+  "oliva.event.accessValue": "Particulares y profesionales",
+  "oliva.updates.title": "Sigue el proyecto en abierto",
+  "oliva.updates.text":
+    "Contaremos el camino hacia Oli va! en la web y el videopódcast: decisiones, espacios, productores y errores. Sin humo.",
+  "oliva.contact.eyebrow": "Participa",
+  "oliva.contact.title": "¿Quieres estar en Oli va!?",
+  "oliva.contact.text":
+    "Escríbenos y cuéntanos quién eres: productor, tienda, Horeca, espacio o voluntario. Te respondemos en 48h.",
 
   // Formulario
   "form.title": "Escríbeme directamente",
@@ -66,6 +220,22 @@ const es = {
   "form.message": "Mensaje",
   "form.messagePlaceholder":
     "Cuéntame: soy productor, tienda, hostelería… ¿qué haces y qué buscas?",
+  "form.messagePlaceholder.oliva":
+    "Cuéntame quién eres: productor (zona, variedades, tamaño), tienda, hostelería, espacio, voluntario… ¿qué te gustaría ver en Oli va!?",
+  "form.messagePlaceholder.encuentros":
+    "¿Cuántos sois, qué os apetece probar? Si hay alergias o preferencias, dímelas aquí.",
+  "form.messagePlaceholder.interes":
+    "Opcional: cuéntanos qué te apetece probar o qué esperas de los encuentros.",
+  "form.profile": "Perfil",
+  "form.profilePlaceholder": "Elige tu perfil",
+  "form.profile.producer": "Productor / almazara",
+  "form.profile.shop": "Tienda / comercio",
+  "form.profile.horeca": "Hostelería / restaurante",
+  "form.profile.visitor": "Visitante / amante del AOVE",
+  "form.profile.venue": "Espacio / colaborador",
+  "form.profile.press": "Prensa / divulgación",
+  "form.profile.other": "Otro",
+  "form.seats": "Plazas",
   "form.chars": "caracteres",
   "form.consentBefore": "He leído y acepto la",
   "form.consentLink": "política de privacidad",
@@ -90,6 +260,8 @@ const es = {
   "footer.legal": "Aviso legal",
   "footer.privacy": "Privacidad",
   "footer.cookies": "Cookies",
+  "footer.projectsNav": "Proyectos",
+  "footer.projects": "Proyectos",
 
   // WhatsApp
   "wa.openLabel": "Escríbenos por WhatsApp",
@@ -116,6 +288,8 @@ const en: Record<keyof typeof es, string> = {
   "nav.homeLabel": "AOVE & Co — home",
   "nav.logoAlt": "AOVE & Co — AOVE y Compañía",
   "nav.language": "Language",
+  "nav.oliva": "Market Oli va!",
+  "nav.encuentros": "Encuentros AOVE&Co",
 
   // Meta
   "meta.home.title":
@@ -132,9 +306,15 @@ const en: Record<keyof typeof es, string> = {
     "How AOVE & Co handles your data: contact form, purposes, rights and retention.",
   "meta.cookies.title": "Cookie policy — AOVE & Co",
   "meta.cookies.description":
-    "Which cookies and technologies AOVE & Co uses: technical and security only, no advertising.",
+    "Which cookies and technologies AOVE & Co uses: technical, cookieless self-hosted analytics and security only, no advertising.",
+  "meta.oliva.title": "Oli va! — EVOO market in Valencia 2027 | AOVE & Co",
+  "meta.oliva.description":
+    "Oli va! is the extra virgin olive oil market that AOVE & Co is building in Valencia for 2027: producers, tastings, culture and market. Discover the project and join.",
+  "meta.encuentros.title": "Aove y Compañía — Monthly gatherings for EVOO lovers in Valencia",
+  "meta.encuentros.description":
+    "Monthly gatherings in Valencia to taste, learn and share around extra virgin olive oil: tastings, producers and community. Join the next edition.",
 
-  // Home
+  // Home — banner Oli va!
   "home.badge": "Project launching",
   "home.h1.lead": "Great olive oil is always",
   "home.h1.highlight": "better in company.",
@@ -146,6 +326,8 @@ const en: Record<keyof typeof es, string> = {
     "We're starting small and in the open: with content to give them a voice, tastings in Valencia to try things together and the first commercial steps, with the goal of one day building our own physical space.",
   "home.portraitAlt": "Javier Archeni, founder of AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
+  "home.about.eyebrow": "About AOVE & Co",
+  "home.about.title": "A personal project, in the open",
   "home.services.lead": "So what",
   "home.services.highlight": "does AOVE & Co. do?",
   "home.services.subtitle":
@@ -166,6 +348,146 @@ const en: Record<keyof typeof es, string> = {
   "home.contact.title": "I'd love to hear from you",
   "home.contact.text":
     "If you make a good olive oil, if you sell it, or if you're simply passionate about it, write to me. I read everything and reply within 48 hours.",
+  "home.oliva.eyebrow": "Upcoming project",
+  "home.oliva.title": "Oli va! EVOO Market · Valencia 2027",
+  "home.oliva.text":
+    "A market to taste, understand and buy real EVOO: producers from across Spain, tastings and olive culture in Valencia.",
+  "home.oliva.cta": "Discover Oli va!",
+  "home.encuentros.eyebrow": "Every month in Valencia",
+  "home.encuentros.title": "Aove y Compañía · Monthly gatherings",
+  "home.encuentros.text":
+    "A space to share experiences and knowledge around olive oil: tasting, talk and good company.",
+  "home.encuentros.cta": "See upcoming gatherings",
+
+  // Monthly gatherings
+  "encuentros.badge": "Valencia · every month",
+  "encuentros.posterAlt": "Aove y Compañía gathering: EVOO tasting in Valencia",
+  "encuentros.h1.lead": "Aove y Compañía",
+  "encuentros.h1.highlight": "monthly gatherings for EVOO lovers in Valencia.",
+  "encuentros.intro":
+    "A space to share experiences and knowledge around olive oil. Unhurried, no jargon: we taste, ask and learn together, one Thursday a month in Valencia.",
+  "encuentros.cta.primary": "Join the next edition",
+  "encuentros.cta.secondary": "Suggest a topic / collaborate",
+  "encuentros.howTitle": "What are they like?",
+  "encuentros.how1.title": "Small",
+  "encuentros.how1.text": "15 seats, in neighbourhood wine shops and stores. We talk, ask, repeat.",
+  "encuentros.how2.title": "Hands-on",
+  "encuentros.how2.text": "3 oils per edition, vote for your favourite and a take-home sheet.",
+  "encuentros.how3.title": "Open",
+  "encuentros.how3.text": "No oil knowledge needed. Just curiosity, appetite for tasting and a little hunger.",
+  "encuentros.nextTitle": "Next edition",
+  "encuentros.pastTitle": "Past editions",
+  "encuentros.openLabel": "Seats open",
+  "encuentros.fullLabel": "Full · waiting list",
+  "encuentros.doneLabel": "Held",
+  "encuentros.tbdLabel": "Date to be confirmed",
+  "encuentros.viewEdition": "View edition",
+  "encuentros.editionLabel": "Edition",
+  "encuentros.dateLabel": "Date",
+  "encuentros.placeLabel": "Venue",
+  "encuentros.themeLabel": "Theme",
+  "encuentros.oilsLabel": "Oils in this edition",
+  "encuentros.emptyTitle": "We are preparing the first edition",
+  "encuentros.emptyText": "Leave your email and we will tell you as soon as seats open. 15 seats per gathering.",
+  "encuentros.notify.title": "I'm interested in the gatherings, let me know",
+  "encuentros.notify.text":
+    "No commitment: we'll write to you when we open the first edition and you'll be among the first to book.",
+  "encuentros.notify.submit": "Notify me",
+  "encuentros.detail.back": "← All gatherings",
+  "encuentros.detail.share": "Coming? Bring someone curious along.",
+  "encuentros.formTitle": "Book / waiting list",
+  "encuentros.widget.loading": "Checking seats…",
+  "encuentros.widget.left": "seats left",
+  "encuentros.widget.of": "of",
+  "encuentros.widget.full": "Full — join the waiting list anyway",
+  "encuentros.widget.companions": "Companion names",
+  "encuentros.widget.bookFree": "Book for free",
+  "encuentros.widget.bookPaid": "Book and pay",
+  "encuentros.widget.okFree": "Booking confirmed. Your seat is saved under your name.",
+  "encuentros.widget.goPay": "Taking you to Stripe to complete payment…",
+  "encuentros.widget.error": "Booking failed. Please try again.",
+
+  // Oli va!
+  "oliva.badge": "Valencia · 2027 · Work in progress",
+  "oliva.posterAlt": "Oli va! EVOO market poster in Valencia 2027",
+  "oliva.h1.lead": "Oli va! Olive Oil Market",
+  "oliva.h1.highlight": "in Valencia.",
+  "oliva.intro":
+    "Oli va! is the extra virgin olive oil market we are building from AOVE & Co in Valencia: a meeting point between producers doing things well and people who want to taste, understand and buy with confidence. First edition planned for 2027.",
+  "oliva.intro2": "Come and experience olive oil in a different way.",
+  "oliva.story.whatTitle": "What is Oli va!?",
+  "oliva.story.what1":
+    "Olive oil is in our kitchens, on our tables and in our culture. But how much do we really know about it? Do we know the people who make it? Can we tell apart its varieties, its nuances and everything behind each bottle?",
+  "oliva.story.what2":
+    "At Oli va! we want to bring olive oil closer to people. And what better way than bringing producers, projects and lovers of good oil together in one place.",
+  "oliva.story.what3":
+    "For a few days, Valencia will become a meeting point to discover oils from different origins, meet their producers, try new things and, above all, enjoy.",
+  "oliva.story.what4": "Because olive oil has much more to tell than we imagine.",
+  "oliva.story.moreTitle": "Much more than buying oil",
+  "oliva.story.more1":
+    "Oli va! is a chance to approach the world of olive oil with no fuss and no need to be an expert.",
+  "oliva.story.more2":
+    "You will meet producers directly, discover what makes each oil special, compare varieties, ask questions, taste and take some of your favourites home.",
+  "oliva.story.more3":
+    "We want it to be an open, participatory space for everyone: for those who already enjoy hunting down great oils and for those who are simply curious to discover them.",
+  "oliva.story.more4": "And of course, there will be good bread to go with those first drizzles.",
+  "oliva.story.whoTitle": "The stars: the oil and the people behind it",
+  "oliva.story.who1":
+    "Behind every great oil there is a territory, a variety, a harvest and, above all, people who put so much of themselves into making it.",
+  "oliva.story.who2":
+    "At Oli va! we want to give them the spotlight and offer them a space to present their work directly to the public.",
+  "oliva.story.who3":
+    "You will find producers and small projects with their own personality, oils with different origins and ways of understanding the olive grove. A chance to discover what is behind each bottle and meet first-hand those on the other side.",
+  "oliva.story.comeTitle": "Come and discover it",
+  "oliva.story.come1":
+    "You don't need to know about oil to enjoy Oli va!. Just bring curiosity, appetite for tasting and a little hunger.",
+  "oliva.story.come2":
+    "Come with friends, with family, or just drop by. Ask, compare, discover new flavours and find that oil that might become essential in your kitchen.",
+  "oliva.story.come3": "Good oil deserves to come out of the pantry and meet people.",
+  "oliva.cta.primary": "I want to exhibit / collaborate",
+  "oliva.cta.secondary": "I want to attend",
+  "oliva.status.title": "Where does it stand?",
+  "oliva.status.text":
+    "Right now Oli va! is in design phase: we are talking with producers, venues in Valencia and partners to define format, date and programme. This page will be the official board: we will publish progress, programme and confirmed exhibitors here.",
+  "oliva.pillars.eyebrow": "What Oli va! will be",
+  "oliva.pillars.title": "Market, tasting and gathering",
+  "oliva.pillar1.title": "Producers' market",
+  "oliva.pillar1.text":
+    "Stalls from small mills and brands across Spain to taste and buy directly, with no middlemen inflating prices or confusing stories.",
+  "oliva.pillar2.title": "Tastings and education",
+  "oliva.pillar2.text":
+    "Guided tastings, blind tastings and pairings to learn how to recognise real EVOO: varieties, fruitiness, pungency and defects, in plain language.",
+  "oliva.pillar3.title": "Culture and community",
+  "oliva.pillar3.text":
+    "Olive oil club, live video podcast, cooking and music. Oli va! is not a cold trade fair: it is Valencia's olive oil celebration.",
+  "oliva.for.eyebrow": "Who it is for",
+  "oliva.for.title": "If you love good olive oil, this is for you",
+  "oliva.for1.title": "If you are a visitor",
+  "oliva.for1.text":
+    "Come taste dozens of EVOOs, find your favourite and take it home. Join the list to hear about date, programme and presale.",
+  "oliva.for2.title": "If you are a producer",
+  "oliva.for2.text":
+    "If you make honest EVOO and want to sell in Valencia and Levante, write to us. We look for diversity in variety, territory and size.",
+  "oliva.for3.title": "If you are Horeca or retail",
+  "oliva.for3.text":
+    "Oli va! will be your shortcut to discover brands, talk to the people behind them and close distribution without giant fairs or sales reps.",
+  "oliva.event.eyebrow": "The event",
+  "oliva.event.title": "Valencia · 2027",
+  "oliva.event.text":
+    "We are closing venue and date in the city of Valencia. We will publish the full programme here: times, exhibitors, tastings and tickets.",
+  "oliva.event.dateLabel": "Date",
+  "oliva.event.dateValue": "2027 · to be confirmed",
+  "oliva.event.placeLabel": "Venue",
+  "oliva.event.placeValue": "Valencia · to be confirmed",
+  "oliva.event.accessLabel": "Access",
+  "oliva.event.accessValue": "General public and professionals",
+  "oliva.updates.title": "Follow the project in the open",
+  "oliva.updates.text":
+    "We will tell the road to Oli va! on the website and the video podcast: decisions, venues, producers and mistakes. No hype.",
+  "oliva.contact.eyebrow": "Take part",
+  "oliva.contact.title": "Do you want to be in Oli va!?",
+  "oliva.contact.text":
+    "Write to us and tell us who you are: producer, shop, Horeca, venue or volunteer. We reply within 48h.",
 
   // Form
   "form.title": "Write to me directly",
@@ -177,6 +499,22 @@ const en: Record<keyof typeof es, string> = {
   "form.message": "Message",
   "form.messagePlaceholder":
     "Tell me: I'm a producer, a shop, hospitality… what do you do and what are you looking for?",
+  "form.messagePlaceholder.oliva":
+    "Tell me who you are: producer (area, varieties, size), shop, hospitality, venue, volunteer… what would you like to see at Oli va!?",
+  "form.messagePlaceholder.encuentros":
+    "How many of you, what would you like to taste? Any allergies or preferences, tell me here.",
+  "form.messagePlaceholder.interes":
+    "Optional: tell us what you'd like to taste or what you expect from the gatherings.",
+  "form.profile": "Profile",
+  "form.profilePlaceholder": "Choose your profile",
+  "form.profile.producer": "Producer / mill",
+  "form.profile.shop": "Shop / retailer",
+  "form.profile.horeca": "Hospitality / restaurant",
+  "form.profile.visitor": "Visitor / EVOO lover",
+  "form.profile.venue": "Venue / collaborator",
+  "form.profile.press": "Press / media",
+  "form.profile.other": "Other",
+  "form.seats": "Seats",
   "form.chars": "characters",
   "form.consentBefore": "I have read and accept the",
   "form.consentLink": "privacy policy",
@@ -201,6 +539,8 @@ const en: Record<keyof typeof es, string> = {
   "footer.legal": "Legal notice",
   "footer.privacy": "Privacy",
   "footer.cookies": "Cookies",
+  "footer.projectsNav": "Projects",
+  "footer.projects": "Projects",
 
   // WhatsApp
   "wa.openLabel": "Message us on WhatsApp",

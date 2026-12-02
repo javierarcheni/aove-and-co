@@ -1,0 +1,126 @@
+# AGENTS.md — AOVE & Co (aoveyco.com)
+
+Fichero maestro de referencia para agentes. Proyecto largo: leer esto antes de tocar código.
+
+## 1. Qué es
+
+Web estática (Astro) de **AOVE & Co — AOVE y Compañía** (`El AOVE, siempre mejor en compañía`).
+Javier Archeni, Valencia. Sin carrito general. Convierte a contacto, lista de espera y reserva de encuentros.
+
+Secciones vivas:
+- `/` Home hub
+- `/encuentros/` — **Aove y Compañía · Encuentros mensuales para amantes del AOVE en Valencia** (hub + fichas por edición con reserva gratis/pago)
+- `/oli-va-market/` — **Oli va! Market de AOVE · Valencia 2027** (hub de proyecto + evento futuro, con cartel y relato)
+
+## 2. Stack
+
+- Astro 7 (output `static`), Alpine.js (`@astrojs/alpinejs`), Tailwind v4 (`@tailwindcss/vite`), sitemap.
+- Deploy Netlify: build `npm run build`, publish `dist`, functions en `netlify/functions`.
+- Forms: Netlify Forms (`data-netlify="true"`). Reserva real vía Functions + Blobs + Stripe (no solo Forms).
+- Deps clave: `astro`, `alpinejs`, `@netlify/blobs`, `stripe`.
+
+Comandos:
+```sh
+npm install
+npm run build   # verifica siempre al final
+```
+
+## 3. Estructura
+
+```
+src/assets/hero/javier-archeni-aoveyco.jpg
+src/assets/oli-va-aoveyco-cartel.jpg   # cartel vertical Oli va! (900x1273)
+src/assets/encuentros-aoveyco.jpg       # cartel vertical encuentros (888x1067)
+src/assets/logos/logo-aove-y-co.svg
+src/components/HomePage.astro          # home ES/EN: hero con retrato + banners + contacto
+src/components/Navbar.astro            # logo izquierda, menú derecha (encuentros + Oli va! + ES/EN)
+src/components/Footer.astro           # proyectos + legal
+src/components/OliVaPage.astro         # hub Oli va! (hero con cartel + relato + pilares + evento + form `oliva`)
+src/components/EncuentrosPage.astro    # hub encuentros (cómo son + próxima/pasadas + form `encuentros`)
+src/components/ReservaWidget.astro     # widget Alpine por ficha: plazas en vivo + reserva nominal gratis/pago
+src/data/encuentros.ts                 # ÚNICA fuente de ediciones (array, hoy vacío)
+src/i18n/config.ts                     # ÚNICA fuente de rutas (routes). pathFor/getLangFromUrl/alternatePath
+src/i18n/ui.ts                         # strings ES/EN. `es` manda: `en` debe tener las mismas keys
+src/layouts/BaseLayout.astro           # SEO, hreflang, OG, JSON-LD, WhatsApp flotante
+src/pages/*.astro + src/pages/en/*.astro
+src/pages/encuentros/[slug].astro + src/pages/en/encuentros/[slug].astro
+netlify/functions/_store.mjs + encuentros-disponibilidad/reservar/lista.mjs + stripe-webhook.mjs
+```
+
+## 4. i18n (obligatorio)
+
+- `src/i18n/config.ts > routes`: añadir aquí cada página nueva (`id: {es, en}`). Todo lo demás (hreflang, canonical, nav, sitemap) tira de `pathFor()`.
+- Convención actual: marca propia conserva slug (`oliva: /oli-va-market/ + /en/oli-va-market/`, `encuentros: /encuentros/ + /en/encuentros/`). Solo legales traducen slug.
+- `src/i18n/ui.ts`: `es` es referencia. **Toda key nueva va primero en `es` y luego idéntica en `en`.** Build no falla si falta, pero rompe paridad.
+- `getLangFromUrl(ruta)`: `/en/*` → en, resto → es. `alternatePath()` ya gestiona el cambio de idioma (con fallback `/en` prefix para slugs dinámicos).
+- OG/hreflang/canónica salen de `BaseLayout(ruta)`. Pasar siempre `ruta={pathFor(...)}` o `${base}${slug}/`.
+
+## 5. Diseño
+
+- Colores logo: lima `#ADDD10` (acentos/CTA → `brand-400`), verde noche `#182311` (fondo → `ink-900/950`), crema `#F3F0E9` (texto → `cream-*`). Ver `src/styles/global.css`.
+- Fuentes: `Fraunces` (`.font-display`, titulares) + `Inter` (texto). No cambiar sin motivo.
+- Patrones: hero 2 col (texto + imagen `aspect-[3/4] rotate-1 rounded-3xl border`), cards `rounded-3xl border-white/10 bg-ink-800 p-7`, pills `rounded-full border-brand-400/40`, CTA primario `bg-brand-400 text-ink-950`. Header global con línea superior degradada lima (`h-1 bg-gradient-to-r from-brand-400 via-brand-300 to-transparent`).
+- Imágenes: `astro:assets Image` con `widths + sizes`. Hero `loading="eager"`, resto `lazy`. Cartel ya genera WebP (59–140kB).
+- Alpine en contenedor, **NO en `<form>`** (Netlify reescribe el form y rompe `x-data`). Ver `HomePage`/`OliVaPage`/`EncuentrosPage`.
+
+## 6. Marca y textos (no romper)
+
+- Evento market: siempre **`Oli va!`** (O mayúscula, va minúscula, con `!`). Nunca `OLI VA`, `Oli va`, `Oliva`. Incluye EN.
+- Encuentros: titular oficial **`Aove y Compañía — Encuentros mensuales para amantes del AOVE en Valencia`**. URL base `/encuentros/`.
+- Tono: cercano, divulgativo, en abierto. Sin lujo inaccesible ni folclore.
+- Alt cartel: key `oliva.posterAlt` (ES/EN).
+
+## 7. Encuentros + reservas (núcleo funcional)
+
+Modelo `src/data/encuentros.ts`:
+```ts
+tipo: "gratuita" | "pago"   // decide por edición si se cobra
+plazas: number               // capacidad total (disponibles = capacidad - ocupadas en vivo)
+precio / precioCentimos / moneda (eur) + stripeLink?: string
+programa: [{hora, titulo:{es,en}, descripcion?}] · aceites: string[]
+estado: "abierta"|"llena"|"pasada"|"tbd"
+```
+Hoy `encuentros = []` (sin ediciones publicadas). Para la 001, duplicar el ejemplo comentado del fichero.
+
+Hub (`EncuentrosPage`): filtra `abiertas+llena+tbd` como próxima, `pasada` aparte. Si vacío → muestra `emptyTitle/emptyText` + form `encuentros`. No inventar ediciones.
+
+Ficha (`[slug].astro` ES/EN, `getStaticPaths` desde el array): fecha/lugar/precio + aceites + programa + `<ReservaWidget>`.
+
+Widget (`ReservaWidget.astro`, Alpine):
+- GET `/.netlify/functions/encuentros-disponibilidad?slug=` → pinta `disponibles de capacidad`. Fallback local si falla.
+- Plazas 1–6 (limitado a disponibles). Titular + `acomp[i]` por acompañante. Reserva **nominal** (un nombre por plaza).
+- POST `/.netlify/functions/encuentros-reservar` `{slug,nombre,email,plazas,asistentes,capacidad,tipo,stripeLink,precioCentimos,moneda}`.
+  - `gratuita` → `confirmada` directo.
+  - `pago` + `STRIPE_SECRET_KEY` → crea Checkout Session y devuelve `checkoutUrl` (redirect). Sin clave pero con `stripeLink` → redirige al Payment Link con `?client_reference_id=`.
+  - Sin plazas → 409 `sin plazas`.
+
+Backend `netlify/functions/`:
+- `_store.mjs` (Blobs `reservas-aoveyco`, clave `encuentro-${slug}` `{capacidad, reservas[]}`, fallback Map en local). `ocupadas = confirmada + pendiente_pago`.
+- `encuentros-disponibilidad.mjs` GET, `encuentros-reservar.mjs` POST (fija capacidad en primer guardado, anti-overbooking), `encuentros-lista.mjs` GET `?slug&token=ADMIN_TOKEN` (lista nominal para puerta), `stripe-webhook.mjs` POST (Checkout `completed` → `pendiente_pago` a `confirmada`; con Payment Links requiere conciliar o marcar manual con token).
+- Env Netlify: `ADMIN_TOKEN` (obligatorio para lista), `SITE_URL=https://aoveyco.com`, solo cobro Checkout: `STRIPE_SECRET_KEY` + `STRIPE_WEBHOOK_SECRET` (webhook → `/​.netlify/functions/stripe-webhook`).
+
+## 8. Formularios Netlify (nombres fijos)
+
+- `contacto` (home, genérico), `oliva` (Oli va!, con `perfil` obligatorio: productor/tienda/horeca/visitante/espacio/prensa/otro + placeholder propio), `encuentros` (hub, solo interés: nombre+email+mensaje opcional, botón “Avísame”). La reserva con plazas es por ficha de edición vía `ReservaWidget` (nominal) cuando haya ediciones publicadas. Honeypot `bot-field`, `action={thanksPath}`, destino `/gracias/` (excluido de sitemap). No renombrar sin avisar: rompe histórico en Netlify.
+
+## 9. SEO / legal
+
+- `BaseLayout`: `title/description/ruta/imagen/tipo/noindex`. Sitemap excluye `/(gracias|thank-you)/`. OG default `/og-aove-co.jpg` (pendiente: OG propio de Oli va! con el cartel).
+- Footer: bloque proyectos (encuentros + Oli va! 2027) + bloque legal. Navbar: logo pedirá `homePath`, menú `encuentrosPath + olivaPath`.
+- Analítica: Umami autoalojado (`umami.javierarcheni.com`, sin cookies) en `BaseLayout` + `window.aovTrack` y `data-track` en CTAs. Sin banner de consentimiento (medición exenta); declarado en `/cookies/` y `/privacidad/` (ES+EN), respeta Do Not Track.
+
+## 10. Recetas
+
+- Nueva página: 1) `routes` en config, 2) keys `meta.*` en ui ES+EN, 3) `src/pages/x.astro + src/pages/en/x.astro`, 4) enlace en Navbar/Footer si toca, 5) `npm run build`.
+- Nueva edición: añadir objeto en `encuentros.ts` → build genera hub + ficha ES/EN solas.
+- Pasar gratis→pago: `tipo:"pago" + precioCentimos + stripeLink` (ligero) o `STRIPE_SECRET_KEY` (Checkout). Probar primero con Payment Link de 1€.
+- Nueva imagen: `src/assets/...` + `Image widths/sizes` + alt en `ui.ts`, nunca hotlink.
+- Nuevo string: añadir en `es` y replicar en `en` con el mismo nombre.
+
+## 11. No hacer
+
+- No hardcodear URLs (`/oli-va-market/`, `/encuentros/...`): usar `pathFor()`.
+- No crear `OLI VA` en mayúsculas ni renombrar forms sin motivo.
+- No poner `x-data` en `<form>`.
+- No publicar ediciones de prueba: con array vacío el hub ya muestra estado “preparando” y `getStaticPaths` genera 0 fichas.
+- No montar backend propio/Laravel para 15 plazas: Blobs + Functions + Stripe cubren. Laravel solo si >50–100 tickets/mes o CRM propio.
