@@ -1,0 +1,723 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import {
+	estadisticas,
+	estabilidadKey,
+	fuentes,
+	maxAceiteHa,
+	variedadesFor
+} from '../data/variedades'
+import { variedadesCopy } from '../data/variedades-copy'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = variedadesCopy[lang]
+
+const premiosPath = pathFor('premios', lang)
+const historiasPath = pathFor('historias', lang)
+
+const locale = lang === 'es' ? 'es-ES' : 'en-GB'
+const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 })
+const percent = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 })
+
+const formatNumber = (value: number) => number.format(value)
+const formatHa = (value: number) => `${formatNumber(value)} ha`
+const formatPercent = (value: number) => {
+	const small = value < 0.01
+	const formatter = small
+		? new Intl.NumberFormat(locale, {
+				maximumFractionDigits: 1,
+				minimumFractionDigits: 1
+			})
+		: percent
+
+	return `${formatter.format(value * 100)}%`
+}
+const formatCompact = (value: number) =>
+	value >= 1_000_000
+		? `${(value / 1_000_000).toFixed(2).replace('.', lang === 'es' ? ',' : '.')} M`
+		: formatNumber(value)
+
+const items = variedadesFor(lang)
+const top = items.slice(0, 8)
+const stabilityLabels = {
+	alta: copy.card.stabilityShort.alta,
+	media: copy.card.stabilityShort.media,
+	baja: copy.card.stabilityShort.baja,
+	sin: copy.card.noData
+} as const
+
+const dateFormatter = new Intl.DateTimeFormat(locale, {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(
+	new Date(`${estadisticas.actualizado}T00:00:00`)
+)
+---
+
+<main>
+	<script
+		type="application/ld+json"
+		set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'CollectionPage',
+			name: copy.metaTitle,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			dateModified: estadisticas.actualizado,
+			isPartOf: {
+				'@type': 'WebSite',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com'
+			},
+			about: {
+				'@type': 'Thing',
+				name: lang === 'es' ? 'Variedades de aceituna' : 'Olive varieties'
+			},
+			mainEntity: {
+				'@type': 'ItemList',
+				numberOfItems: estadisticas.total,
+				itemListElement: items.map((variedad) => ({
+					'@type': 'ListItem',
+					position: variedad.rank,
+					name: variedad.nombre
+				}))
+			}
+		})}
+	/>
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.eyebrow}
+			</p>
+			<p
+				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
+			>
+				<span class="relative flex size-2">
+					<span
+						class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"
+					></span>
+					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
+				</span>
+				{copy.badge}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<div
+				class="mt-8 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-4"
+			>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{estadisticas.total}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.total}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{formatCompact(estadisticas.aceiteHa)}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.aceite}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{formatPercent(estadisticas.top4Share)}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.top4}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{estadisticas.dopVerificadas}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.dop}
+					</p>
+				</div>
+			</div>
+			<p class="mt-4 max-w-2xl text-[11px] leading-relaxed text-cream-500">
+				{copy.heroNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+			<div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
+				<div>
+					<p
+						class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase"
+					>
+						{copy.mapEyebrow}
+					</p>
+					<h2
+						class="font-display mt-2 max-w-md text-3xl leading-tight font-bold text-balance sm:text-4xl"
+					>
+						{copy.mapTitle}
+					</h2>
+					<p class="mt-4 max-w-xl leading-relaxed text-cream-300">
+						{copy.mapText}
+					</p>
+					<p class="mt-4 max-w-xl text-xs leading-relaxed text-cream-500">
+						{copy.mapNote}
+					</p>
+					<a
+						href="#variedades"
+						data-track="cta_variedades_lista"
+						class="mt-6 inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{copy.mapCta} →
+					</a>
+				</div>
+
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-5 sm:p-6">
+					<div class="space-y-3.5">
+						{top.map((variedad, index) => (
+							<div>
+								<div class="flex items-baseline justify-between gap-3">
+									<p class="min-w-0 truncate text-sm text-cream-100">
+										<span class="mr-2 text-cream-500">
+											{String(index + 1).padStart(2, '0')}
+										</span>
+										{variedad.nombreBase}
+									</p>
+									<p class="shrink-0 text-right text-[11px] text-cream-500">
+										{formatHa(variedad.aceiteHa)} ·{' '}
+										{formatPercent(variedad.aceiteShare)}
+									</p>
+								</div>
+								<div class="mt-1.5 h-2 overflow-hidden rounded-full bg-white/10">
+									<div
+										class:list={[
+											'h-full rounded-full',
+											index < 4 ? 'bg-brand-400' : 'bg-brand-400/40'
+										]}
+										style={`width:${Math.max(
+											(variedad.aceiteHa / maxAceiteHa) * 100,
+											0.6
+										)}%`}
+									/>
+								</div>
+							</div>
+						))}
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="variedades" class="scroll-mt-8 border-t border-white/10">
+		<div
+			class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8"
+			x-data="{
+				q: '',
+				dop: false,
+				estabilidad: '',
+				visible: 0,
+				normaliza(value) {
+					return (value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+				},
+				coincide(el) {
+					const d = el.dataset;
+					if (this.dop && d.dop !== '1') return false;
+					if (this.estabilidad && d.estabilidad !== this.estabilidad) return false;
+					const q = this.normaliza(this.q);
+					if (q) {
+						const terms = q.split(/\s+/).filter(Boolean);
+						const hay = d.search || '';
+						if (!terms.every((term) => hay.includes(term))) return false;
+					}
+					return true;
+				},
+				limpia() {
+					this.q = '';
+					this.dop = false;
+					this.estabilidad = '';
+				},
+				get activos() {
+					return [this.q, this.dop, this.estabilidad].filter(Boolean).length;
+				}
+			}"
+			x-effect="visible = [...$root.querySelectorAll('[data-variety]')].filter((el) => coincide(el)).length"
+		>
+			<aside class="lg:sticky lg:top-6 lg:self-start">
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-5 sm:p-6">
+					<div class="flex items-center justify-between gap-3">
+						<h2 class="font-display text-xl font-bold">
+							{copy.filters.title}
+						</h2>
+						<button
+							type="button"
+							@click="limpia()"
+							x-show="activos > 0"
+							x-cloak
+							class="text-xs font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+						>
+							{copy.filters.reset}
+						</button>
+					</div>
+
+					<div class="mt-5 space-y-4">
+						<div>
+							<label
+								for="variedades-q"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{copy.filters.search}</label
+							>
+							<input
+								id="variedades-q"
+								type="search"
+								x-model.debounce.150ms="q"
+								placeholder={copy.filters.searchPlaceholder}
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+							/>
+						</div>
+
+						<label
+							class="flex cursor-pointer items-center gap-3 rounded-2xl border border-white/10 bg-ink-950/50 px-4 py-3 text-sm text-cream-300"
+						>
+							<input
+								type="checkbox"
+								x-model="dop"
+								class="size-4 shrink-0 accent-[#addd10]"
+							/>
+							<span>{copy.filters.dop}</span>
+						</label>
+
+						<div>
+							<label
+								for="variedades-estabilidad"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{copy.filters.stability}</label
+							>
+							<select
+								id="variedades-estabilidad"
+								x-model="estabilidad"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{copy.filters.all}</option>
+								<option value="alta">{copy.filters.high}</option>
+								<option value="media">{copy.filters.medium}</option>
+								<option value="baja">{copy.filters.low}</option>
+								<option value="sin">{copy.filters.none}</option>
+							</select>
+						</div>
+					</div>
+				</div>
+			</aside>
+
+			<div class="mt-8 lg:mt-0">
+				<div
+					class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2"
+				>
+					<p class="text-sm text-cream-300" aria-live="polite">
+						<span
+							class="font-display text-2xl font-bold text-brand-300"
+							x-text="visible">{estadisticas.total}</span
+						>{' '}
+						{copy.results.of} {estadisticas.total} {copy.results.varieties}
+					</p>
+					<p class="text-xs text-cream-500">{copy.results.order}</p>
+				</div>
+
+				<div class="mt-6 grid gap-4 md:grid-cols-2">
+					{items.map((variedad) => {
+						const stability = estabilidadKey(variedad.estabilidad)
+						const hasDop = variedad.dopVerificadas.length > 0
+
+						return (
+							<article
+								data-variety
+								data-dop={hasDop ? '1' : '0'}
+								data-estabilidad={stability}
+								data-search={variedad.search}
+								x-show="coincide($el)"
+								class="flex flex-col rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+							>
+								<div class="flex items-start justify-between gap-3">
+									<div class="flex min-w-0 items-start gap-3">
+										<span
+											class="font-display mt-0.5 text-2xl font-bold text-brand-400/60"
+										>
+											{String(variedad.rank).padStart(2, '0')}
+										</span>
+										<div class="min-w-0">
+											<h3
+												class="font-display text-xl leading-tight font-bold text-cream-50"
+											>
+												{variedad.nombreBase}
+											</h3>
+											{variedad.alias && (
+												<p class="mt-1 text-xs text-cream-500">
+													{variedad.alias}
+												</p>
+											)}
+										</div>
+									</div>
+									<div class="flex shrink-0 flex-col items-end gap-1">
+										{hasDop && (
+											<span class="rounded-full border border-brand-400/40 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase">
+												DOP
+											</span>
+										)}
+										<span class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+											{variedad.origenVerificado
+												? copy.card.verified
+												: copy.card.secondary}
+										</span>
+									</div>
+								</div>
+
+								<div
+									class="mt-4 rounded-2xl border border-white/10 bg-ink-950/40 p-4"
+								>
+									<div class="flex flex-wrap items-baseline justify-between gap-2">
+										<p class="font-display text-xl font-bold text-brand-300">
+											{formatNumber(variedad.aceiteHa)}
+											<span
+												class="ml-1 text-[10px] font-bold tracking-widest text-cream-500 uppercase"
+											>
+												{copy.card.oilHa}
+											</span>
+										</p>
+										<p class="text-[11px] text-cream-500">
+											{formatPercent(variedad.aceiteShare)}{' '}
+											{copy.card.share}
+										</p>
+									</div>
+									<div class="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
+										<div
+											class="h-full rounded-full bg-brand-400"
+											style={`width:${Math.max(
+												(variedad.aceiteHa / maxAceiteHa) * 100,
+												0.8
+											)}%`}
+										/>
+									</div>
+									<p class="mt-2 text-[11px] text-cream-500">
+										{formatNumber(variedad.totalHa)} {copy.card.totalHa}
+									</p>
+								</div>
+
+								<div class="mt-3 flex flex-wrap items-center gap-2">
+									<span
+										class:list={[
+											'rounded-full border px-2.5 py-1 text-[11px]',
+											stability === 'alta'
+												? 'border-brand-400/40 bg-brand-400/10 text-brand-200'
+												: stability === 'sin'
+													? 'border-white/10 bg-ink-950/40 text-cream-500'
+													: 'border-white/15 bg-ink-950/40 text-cream-300'
+										]}
+									>
+										{copy.card.stability}: {stabilityLabels[stability]}
+										{variedad.estabilidad != null &&
+											` · ${variedad.estabilidad} ${copy.card.hours}`}
+									</span>
+								</div>
+
+								<div class="mt-4 space-y-3 text-sm">
+									<div>
+										<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+											{copy.card.origin}
+										</p>
+										<p class="mt-1 leading-relaxed text-cream-300">
+											{variedad.origen}
+										</p>
+									</div>
+									<div>
+										<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+											{copy.card.profile}
+										</p>
+										<p class="mt-1 leading-relaxed text-cream-300">
+											{variedad.perfil}
+										</p>
+									</div>
+									{variedad.usos && (
+										<div>
+											<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+												{copy.card.uses}
+											</p>
+											<p class="mt-1 leading-relaxed text-cream-300">
+												{variedad.usos}
+											</p>
+										</div>
+									)}
+								</div>
+
+								<details class="group mt-4 rounded-2xl border border-white/10 bg-ink-950/30 px-4 py-3">
+									<summary class="flex cursor-pointer items-center justify-between gap-3 text-[11px] font-bold tracking-widest text-brand-300 uppercase">
+										{copy.card.details}
+										<span
+											class="text-cream-500 transition group-open:rotate-180"
+											aria-hidden="true"
+										>
+											⌄
+										</span>
+									</summary>
+									<div class="mt-3 space-y-3 text-xs leading-relaxed text-cream-300">
+										{variedad.agronomia && (
+											<div>
+												<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+													{copy.card.agronomy}
+												</p>
+												<p class="mt-1">{variedad.agronomia}</p>
+												{variedad.agronomiaFuente && (
+													<a
+														href={variedad.agronomiaFuente}
+														target="_blank"
+														rel="noopener"
+														class="mt-1 inline-block text-brand-300 underline decoration-brand-400/60 underline-offset-2 hover:text-brand-400"
+													>
+														{copy.card.coi} ↗
+													</a>
+												)}
+											</div>
+										)}
+
+										{variedad.dopVerificadas.length > 0 && (
+											<div>
+												<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+													{copy.card.dop}
+												</p>
+												<ul class="mt-1 space-y-1">
+													{variedad.dopVerificadas.map((dop) => (
+														<li>
+															<a
+																href={dop.url}
+																target="_blank"
+																rel="noopener"
+																class="text-cream-300 underline decoration-brand-400/60 underline-offset-2 hover:text-brand-300"
+															>
+																{dop.texto} ↗
+															</a>
+														</li>
+													))}
+												</ul>
+											</div>
+										)}
+
+										{variedad.dopSecundaria && (
+											<div>
+												<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+													{copy.card.dopSecondary}
+												</p>
+												<p class="mt-1">
+													{variedad.dopSecundaria.texto}
+												</p>
+												{variedad.dopSecundaria.nota && (
+													<p class="mt-1 text-cream-500">
+														{variedad.dopSecundaria.nota}
+													</p>
+												)}
+											</div>
+										)}
+
+										<div class="flex flex-wrap gap-x-4 gap-y-1 pt-1">
+											<a
+												href={variedad.origenFuente}
+												target="_blank"
+												rel="noopener"
+												class="font-bold text-brand-300 hover:text-brand-400"
+											>
+												{variedad.origenVerificado
+													? copy.card.coi
+													: copy.card.source}{' '}
+												↗
+											</a>
+											{variedad.fuenteSensorial && (
+												<a
+													href={variedad.fuenteSensorial}
+													target="_blank"
+													rel="noopener"
+													class="text-cream-500 hover:text-brand-300"
+												>
+													{copy.card.profile} ↗
+												</a>
+											)}
+										</div>
+										<p class="text-[10px] text-cream-500">
+											{copy.card.orientative}
+										</p>
+									</div>
+								</details>
+							</article>
+						)
+					})}
+				</div>
+
+				<div
+					x-show="visible === 0"
+					x-cloak
+					class="mt-6 rounded-3xl border border-dashed border-white/15 bg-ink-800/60 p-8 text-center"
+				>
+					<p class="font-display text-xl font-bold">
+						{copy.results.emptyTitle}
+					</p>
+					<p class="mt-2 text-sm text-cream-300">
+						{copy.results.emptyText}
+					</p>
+					<button
+						type="button"
+						@click="limpia()"
+						class="mt-4 rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{copy.filters.reset}
+					</button>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.tipsEyebrow}
+			</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
+				{copy.tipsTitle}
+			</h2>
+			<div class="mt-6 grid gap-4 md:grid-cols-3">
+				{copy.tips.map((tip, index) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<p class="font-display text-2xl font-bold text-brand-400/70">
+							{String(index + 1).padStart(2, '0')}
+						</p>
+						<h3 class="font-display mt-2 text-lg font-bold text-cream-50">
+							{tip.title}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{tip.text}
+						</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+			<div
+				class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-ink-800 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
+			>
+				<div>
+					<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+						{copy.ctaEyebrow}
+					</p>
+					<h2 class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">
+						{copy.ctaTitle}
+					</h2>
+					<p class="mt-3 leading-relaxed text-cream-300">
+						{copy.ctaText}
+					</p>
+				</div>
+				<div class="flex flex-wrap gap-3 md:justify-end">
+					<a
+						href={premiosPath}
+						data-track="cta_variedades_premios"
+						class="inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{copy.ctaPremios} →
+					</a>
+					<a
+						href={historiasPath}
+						data-track="cta_variedades_historias"
+						class="inline-flex rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+					>
+						{copy.ctaHistorias}
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.methodEyebrow}
+			</p>
+			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">
+				{copy.methodTitle}
+			</h2>
+			<ol class="mt-5 space-y-3">
+				{copy.method.map((paragraph, index) => (
+					<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+						<span class="font-display shrink-0 text-brand-400">
+							{String(index + 1).padStart(2, '0')}
+						</span>
+						<span>{paragraph}</span>
+					</li>
+				))}
+			</ol>
+
+			<div class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6">
+				<p class="text-xs font-bold tracking-widest text-cream-300 uppercase">
+					{copy.sourcesTitle}
+				</p>
+				<div class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+					<a
+						href={fuentes.esyrce}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.sources.esyrce} ↗
+					</a>
+					<a
+						href={fuentes.coi}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.sources.coi} ↗
+					</a>
+					<a
+						href={fuentes.blog_variedades}
+						target="_blank"
+						rel="noopener"
+						class="text-cream-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-300"
+					>
+						{copy.sources.secondary} ↗
+					</a>
+					<a
+						href={fuentes.articulo_vivero}
+						target="_blank"
+						rel="noopener"
+						class="text-cream-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-300"
+					>
+						{copy.sources.vivero} ↗
+					</a>
+				</div>
+				<p class="mt-4 text-xs leading-relaxed text-cream-500">
+					{copy.sourceNote}
+				</p>
+				<p class="mt-2 text-xs text-cream-500">
+					{copy.updated}: {updated}
+				</p>
+			</div>
+		</div>
+	</section>
+
+</main>

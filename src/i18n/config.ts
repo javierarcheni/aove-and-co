@@ -20,6 +20,7 @@ export const routes = {
   oliva: { es: "/oli-va-market/", en: "/en/oli-va-market/" },
   encuentros: { es: "/encuentros/", en: "/en/encuentros/" },
   premios: { es: "/aceites-premiados/", en: "/en/award-winning-olive-oils/" },
+  variedades: { es: "/variedades-de-aceituna/", en: "/en/olive-varieties/" },
   historias: { es: "/historias/", en: "/en/stories/" },
   historiaCv: {
     es: "/historias/mejores-aoves-comunitat-valenciana/",

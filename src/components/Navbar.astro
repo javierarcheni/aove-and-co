@@ -21,6 +21,7 @@ const homePath = pathFor('home', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const historiasPath = pathFor('historias', lang)
 const premiosPath = pathFor('premios', lang)
+const variedadesPath = pathFor('variedades', lang)
 const olivaPath = pathFor('oliva', lang)
 
 const esPath = lang === 'es' ? Astro.url.pathname : otherPath
@@ -62,6 +63,13 @@ const navItems = [
 		featured: false
 	},
 	{
+		href: variedadesPath,
+		label: tr('nav.variedades'),
+		desc: tr('nav.variedadesDesc'),
+		track: 'cta_nav_variedades',
+		featured: false
+	},
+	{
 		href: olivaPath,
 		label: tr('nav.oliva'),
 		desc: tr('nav.olivaDesc'),
@@ -82,7 +90,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 	x-data="{ open: false }"
 	x-effect="document.body.style.overflow = open ? 'hidden' : ''"
 	@keydown.escape.window="open = false"
-	@resize.window="if (window.innerWidth >= 768) open = false"
+	@resize.window="if (window.innerWidth >= 1024) open = false"
 >
 	<div
 		class="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-brand-400 via-brand-300 to-transparent"
@@ -104,7 +112,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 
 		<div class="flex items-center gap-2 sm:gap-3">
 			<nav
-				class="hidden items-center gap-0.5 text-[11px] font-bold tracking-widest uppercase md:flex lg:gap-1 lg:text-xs"
+				class="hidden items-center gap-0.5 text-[11px] font-bold tracking-widest uppercase lg:flex lg:gap-1 lg:text-xs"
 				aria-label={tr('footer.projectsNav')}
 			>
 				{
@@ -127,10 +135,10 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 					))
 				}
 			</nav>
-			<span class="hidden h-4 w-px bg-white/15 md:block" aria-hidden="true"
+			<span class="hidden h-4 w-px bg-white/15 lg:block" aria-hidden="true"
 			></span>
 			<nav
-				class="hidden items-center gap-0.5 text-[11px] font-bold tracking-widest uppercase md:flex lg:text-xs"
+				class="hidden items-center gap-0.5 text-[11px] font-bold tracking-widest uppercase lg:flex lg:text-xs"
 				aria-label={tr('nav.language')}
 			>
 				<a
@@ -170,7 +178,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 				:aria-expanded="open.toString()"
 				aria-controls="menu-movil"
 				aria-label={tr('nav.openMenu')}
-				class="grid size-11 place-items-center rounded-full border border-white/15 text-cream-100 transition outline-none hover:border-brand-400 hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400/70 md:hidden"
+				class="grid size-11 place-items-center rounded-full border border-white/15 text-cream-100 transition outline-none hover:border-brand-400 hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400/70 lg:hidden"
 			>
 				<svg
 					xmlns="http://www.w3.org/2000/svg"
@@ -193,7 +201,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 		x-show="open"
 		x-cloak
 		x-transition.opacity.duration.200ms
-		class="fixed inset-0 z-[55] bg-ink-950/70 backdrop-blur-sm md:hidden"
+		class="fixed inset-0 z-[55] bg-ink-950/70 backdrop-blur-sm lg:hidden"
 		@click="open = false"
 		aria-hidden="true"
 	>
@@ -208,7 +216,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 		x-transition:leave="transition ease-in duration-200"
 		x-transition:leave-start="translate-x-0"
 		x-transition:leave-end="translate-x-full"
-		class="fixed inset-y-0 right-0 z-[56] flex w-[min(21rem,88vw)] flex-col border-l border-white/10 bg-ink-900 shadow-2xl shadow-black/60 md:hidden"
+		class="fixed inset-y-0 right-0 z-[56] flex w-[min(21rem,88vw)] flex-col border-l border-white/10 bg-ink-900 shadow-2xl shadow-black/60 lg:hidden"
 		role="dialog"
 		aria-modal="true"
 		aria-label={tr('nav.menu')}

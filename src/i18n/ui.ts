@@ -12,6 +12,7 @@ const es = {
   "nav.encuentrosShort": "Encuentros",
   "nav.historias": "Historias",
   "nav.premios": "Guía de premios",
+  "nav.variedades": "Variedades",
   "nav.menu": "Menú",
   "nav.openMenu": "Abrir menú",
   "nav.closeMenu": "Cerrar menú",
@@ -20,6 +21,7 @@ const es = {
   "nav.encuentrosDesc": "Catas y encuentros mensuales en Valencia",
   "nav.historiasDesc": "Los AOVEs más premiados, por territorio",
   "nav.premiosDesc": "Buscador de todas las listas de premios",
+  "nav.variedadesDesc": "Las 24 variedades de aceituna para AOVE",
   "nav.olivaDesc": "Market de AOVE · Valencia 2027",
 
   // Meta
@@ -407,6 +409,7 @@ const en: Record<keyof typeof es, string> = {
   "nav.encuentrosShort": "Gatherings",
   "nav.historias": "Stories",
   "nav.premios": "Awards guide",
+  "nav.variedades": "Varieties",
   "nav.menu": "Menu",
   "nav.openMenu": "Open menu",
   "nav.closeMenu": "Close menu",
@@ -415,6 +418,7 @@ const en: Record<keyof typeof es, string> = {
   "nav.encuentrosDesc": "Monthly tastings and gatherings in Valencia",
   "nav.historiasDesc": "The most awarded EVOOs, by region",
   "nav.premiosDesc": "Search every award list",
+  "nav.variedadesDesc": "The 24 olive varieties for EVOO",
   "nav.olivaDesc": "EVOO market · Valencia 2027",
 
   // Meta

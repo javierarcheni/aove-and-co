@@ -1,0 +1,836 @@
+{
+ "meta": {
+  "generado": "2026-12-05",
+  "idioma": "es",
+  "alcance": "24 variedades cultivadas mayoritariamente en España, para AOVE (aunque tengan poca superficie). Excluidas las internacionales y las de mesa pura (Manzanilla de Sevilla, Gordal, Verdial de Huévar).",
+  "niveles": {
+   "verificado": "leído en fuente oficial o COI",
+   "secundaria": "blog/artículo comercial, orientativo",
+   "opinion": "usos sugeridos"
+  },
+  "fuentes": {
+   "esyrce": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+   "coi": "https://worldolivecatalogue.internationaloliveoil.org/en",
+   "blog_variedades": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+   "articulo_vivero": "https://www.variedadesdeolivo.com/reportajes/1.%20Olivos%20de%20alta%20calidad.pdf"
+  }
+ },
+ "variedades": [
+  {
+   "id": "picual",
+   "nombre": "Picual",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 1132856,
+     "transformacion": 1125101,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Variedad más importante de España. El catálogo del COI sitúa su cultivo sobre todo en Andalucía, dominante en Jaén, con fuerte presencia en Córdoba y Granada.",
+     "fuente": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/picual",
+     "tipo": "COI (Barranco & Rallo 2005)"
+    },
+    "agronomia": {
+     "texto": "Entra pronto en producción, rinde mucho y de forma constante, madura temprano y suelta bien el fruto (recolección mecánica fácil). Aceite muy rico en oleico y muy estable. Aguanta frío y salinidad, sufre con sequía y suelos calizos, y es muy sensible a verticilosis y mosca.",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/picual"
+    },
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Sierra de Cazorla, Sierra de Segura, Sierra de Mágina, Aceite de Jaén (IGP) y otras DOP andaluzas",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceite de personalidad marcada: amargo y picante intensos. Alto en polifenoles (~500 mg/kg) y oleico (~80%).",
+    "estabilidad_rancimat_horas": 115,
+    "usos_sugeridos": "Para platos de sabor fuerte, carnes, verduras a la brasa, tostadas y fritura (usos orientativos).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "hojiblanca",
+   "nombre": "Hojiblanca",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 362232,
+     "transformacion": 210133,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Tercera variedad por superficie según el COI; zona de Córdoba, Málaga, Sevilla y Granada. Doble aptitud (aceite y mesa).",
+     "fuente": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/hojiblanca",
+     "tipo": "COI (Barranco & Rallo 2005)"
+    },
+    "agronomia": {
+     "texto": "Rendimiento alto pero alterno, maduración tardía, fruto que se desprende con dificultad. Poco rendimiento graso. Tolera caliza y sequía. Sensible a repilo, tuberculosis y verticilosis.",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/hojiblanca"
+    },
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Lucena, Estepa, Antequera, Baena, Priego de Córdoba y otras",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Entrada dulce, poco amargor y picante ligero; recuerda a hierba cortada, alcachofa y plantas aromáticas. Se mezcla bien con Picudo y Picual.",
+    "estabilidad_rancimat_horas": 50,
+    "usos_sugeridos": "Ensaladas, verduras y uso diario en crudo; buena base de mezclas (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "arbequina",
+   "nombre": "Arbequina",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 236692,
+     "transformacion": 231875,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Principal variedad de Cataluña (más de 55.000 ha según el COI), extendida en Aragón y en plantaciones intensivas de Andalucía.",
+     "fuente": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/arbequina",
+     "tipo": "COI (Barranco & Rallo 2005)"
+    },
+    "agronomia": {
+     "texto": "Árbol de poco vigor, apto para seto, entrada temprana en producción y cosecha constante. Aceite de gran calidad gustativa pero de baja estabilidad. Resiste frío, sensible a mosca y verticilosis.",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/arbequina"
+    },
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "Terra Alta (secundaria en el pliego)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_terra_alta_2023_03_14.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Les Garrigues, Siurana, Bajo Aragón, Mallorca y otras",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Fluido, dulce y muy aromático, casi sin amargor ni picante. Es el aceite más fácil para quien empieza.",
+    "estabilidad_rancimat_horas": 38,
+    "usos_sugeridos": "Ensaladas, pescado, carnes blancas, repostería (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "cornicabra",
+   "nombre": "Cornicabra",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 225799,
+     "transformacion": 224998,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Segunda variedad según el COI, en Ciudad Real, Toledo, Madrid, Badajoz y Cáceres.",
+     "fuente": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/cornicabra",
+     "tipo": "COI (Barranco & Rallo 2005)"
+    },
+    "agronomia": {
+     "texto": "Entrada tardía, producción alta pero alterna, maduración tardía y fruto difícil de recolectar. Aceite de excelente calidad y estabilidad. Se adapta a suelos pobres, secos y fríos.",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/cornicabra"
+    },
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Montes de Toledo: elaborada con Cornicabra",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_montes_toledo_2015_09_24.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Campo de Calatrava, La Rioja",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Frutado maduro con notas de manzana, tomate y hoja verde; entre dulce y amargo, algo picante, equilibrado. Muy estable (polifenoles ~550 mg/kg).",
+    "estabilidad_rancimat_horas": 110,
+    "usos_sugeridos": "Cocina variada, legumbres, tostadas; también como base de mezclas (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "empeltre",
+   "nombre": "Empeltre (Machona)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 37736,
+     "transformacion": 33638,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Valle del Ebro, Bajo Aragón y Baleares (fuente secundaria; no está en el catálogo COI).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Terra Alta: variedad principal Empeltre",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_terra_alta_2023_03_14.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Bajo Aragón, Mallorca, La Rioja",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceites dulces y suaves, amarillos, con aroma a fruta y amargor y picor ligeros.",
+    "estabilidad_rancimat_horas": 60,
+    "usos_sugeridos": "Postres, pescado, platos suaves (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "picudo",
+   "nombre": "Picudo (Picuda)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 21023,
+     "transformacion": 20321,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Sierra Sur de Córdoba, sobre todo Baena y Priego (fuente secundaria; no está en el catálogo COI).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Baena: reglamento 1996 cita Picuda (Carrasqueña de Córdoba)",
+      "url": "https://www.juntadeandalucia.es/boja/1996/7/50"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Priego de Córdoba, Antequera, Poniente de Granada, Aceite de Jaén (IGP)",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Frutado verde, aromático, bajo amargor. Muy usado en mezclas con Hojiblanca y Picual. Fruto grande.",
+    "estabilidad_rancimat_horas": 34,
+    "usos_sugeridos": "Pescado, ensaladas, quesos suaves (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "lechin-de-sevilla",
+   "nombre": "Lechín de Sevilla",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 23837,
+     "transformacion": 22316,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Andalucía central: Sevilla, Córdoba y Cádiz. En retroceso por su mala adaptación a la recolección mecánica (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Estepa, Sierra de Cádiz, Lucena, Baena y otras",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceite fluido, amarillo verdoso y untuoso, con notas almendradas y vegetales frescos; apenas amarga ni pica. Por su estabilidad se suele mezclar.",
+    "estabilidad_rancimat_horas": 56,
+    "usos_sugeridos": "Platos delicados, pescado, verduras cocidas (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "lechin-de-granada",
+   "nombre": "Lechín de Granada (Cuquillo)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 14265,
+     "transformacion": 14233,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Sureste: de Granada a Albacete (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceite amarillento, amargo y picante pero agradable y consistente.",
+    "estabilidad_rancimat_horas": 51,
+    "usos_sugeridos": "Carnes, platos de cuchara (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "manzanilla-cacerena",
+   "nombre": "Manzanilla Cacereña",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 36256,
+     "transformacion": 22109,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Principal variedad de Cáceres, Badajoz, Salamanca, Ávila y Madrid (64.000 ha según el COI, 2005).",
+     "fuente": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/manzanilla-cacerena",
+     "tipo": "COI (Barranco & Rallo 2005)"
+    },
+    "agronomia": {
+     "texto": "Poco vigor, entrada temprana, cosecha constante, maduración temprana y recolección fácil. Poco aceite pero de calidad. Se adapta a suelos pobres y frío. Sensible a verticilosis.",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/manzanilla-cacerena"
+    },
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Gata-Hurdes: elaborada con Manzanilla Cacereña",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOC_2005_320_R_0002_01"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Gata-Hurdes",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Verde oscuro, potente y muy aromático, con amargo y picante. Oleico alto, estabilidad media. Se considera uno de los mejores aceites de España.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Frutas, ensaladas, quesos suaves, postres (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "morisca",
+   "nombre": "Morisca (Basta)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 2259,
+     "transformacion": 1348,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Sur de Badajoz (Tierra de Barros) y norte de Sevilla (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Aceite Monterrubio (por la variedad Cornezuelo; no confirmado como sinónimo)",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Verde intenso, entrada suave, amargo y picante medios; aromas a fruto seco, alcachofa e higuera. Muy rico en polifenoles. Apreciado como monovarietal de cosecha temprana.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Verduras, pescados azules, tostadas (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "verdial-de-badajoz",
+   "nombre": "Verdial de Badajoz",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 20558,
+     "transformacion": 10860,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Extremadura, sobre todo Badajoz (fuente secundaria). Doble aptitud.",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Dulce y afrutado, con nota de manzana y fruta madura; poco amargo, picante ligero y muy fluido. Alto rendimiento graso (~22%).",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Ensaladas, pescado, platos suaves (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "castellana",
+   "nombre": "Castellana (Verdeja)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 23162,
+     "transformacion": 23162,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Alcarria de Cuenca, Guadalajara, Albacete y Madrid (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "La Alcarria",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceite verde limón, amargo y picante marcados y olor a hoja (una fuente lo describe también como untuoso y equilibrado; hay discrepancia interna).",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Platos de sabor medio (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "pico-limon",
+   "nombre": "Pico Limón",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 27719,
+     "transformacion": 21071,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Entre Sevilla y Badajoz.",
+     "fuente": "https://www.variedadesdeolivo.com/reportajes/1.%20Olivos%20de%20alta%20calidad.pdf",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Sin descripción sensorial en las fuentes leídas. El artículo del vivero solo dice que sus aceites son claramente distintos.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.variedadesdeolivo.com/reportajes/1.%20Olivos%20de%20alta%20calidad.pdf"
+   }
+  },
+  {
+   "id": "morrut",
+   "nombre": "Morrut (Morruda)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 20624,
+     "transformacion": 20624,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Comunitat Valenciana, norte de Castellón y sur de Tarragona (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Aceite de la Comunitat Valenciana (5-10%)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_comunidad_valenciana_2020_12_16.pdf"
+     },
+     {
+      "texto": "DOP Terra Alta (secundaria)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_terra_alta_2023_03_14.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Siurana, Baix Ebre-Montsià",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceites complejos y elegantes; estabilidad algo baja. Algunas marcas lo venden monovarietal.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Platos finos, pescado (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "farga",
+   "nombre": "Farga",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 13970,
+     "transformacion": 13970,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Norte de Castellón; también Tarragona y Lleida (fuente secundaria). Muchos olivos milenarios.",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Aceite de la Comunitat Valenciana (10-25%)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_comunidad_valenciana_2020_12_16.pdf"
+     },
+     {
+      "texto": "DOP Terra Alta (secundaria)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_terra_alta_2023_03_14.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Baix Ebre-Montsià",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Entrada dulce, amargo medio y picante ligero persistente; matices florales, hierbas y frutos secos. Segmento gourmet.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Platos delicados, crudos (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "blanqueta",
+   "nombre": "Blanqueta (Bancaleta)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 14667,
+     "transformacion": 14667,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Valencia y Alicante, también Murcia y Albacete (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Aceite de la Comunitat Valenciana (10-25%)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_comunidad_valenciana_2020_12_16.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "La Rioja",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Fluido, frutado intenso con ligero aroma a manzana; algo amargo y más picante. Muy baja estabilidad.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Consumo en fresco, pronto (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "villalonga",
+   "nombre": "Villalonga",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 4581,
+     "transformacion": 4581,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Comunitat Valenciana, Cuenca y Albacete (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Aceite de la Comunitat Valenciana (20-40%)",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_comunidad_valenciana_2020_12_16.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Cosechada pronto, da frutado intenso con notas verdes de hierba fresca, ligero amargor y picante.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Ensaladas, verduras (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "serrana-de-espadan",
+   "nombre": "Serrana de Espadán (Sevillenca)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 3882,
+     "transformacion": 3857,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Sur de Castellón, Valencia y sur de Tarragona (fuente secundaria). ESYRCE las lista aparte: Serrana de Espadán 3.882 ha y Sevillenca 5.539 ha (total 9.421); una fuente secundaria las trata como sinónimos, sin confirmar.",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [
+     {
+      "texto": "DOP Aceite de la Comunitat Valenciana: Serrana 20-40%",
+      "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-agroalimentarios/aceite_comunidad_valenciana_2020_12_16.pdf"
+     }
+    ],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Baix Ebre-Montsià (Sevillenca)",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Aceite fino, dulce y suave, muy frutado, poco amargo y algo más picante. Polifenoles algo bajos (~234 ppm).",
+    "estabilidad_rancimat_horas": 33,
+    "usos_sugeridos": "Ensaladas, pescado (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "arbosana",
+   "nombre": "Arbosana",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 16681,
+     "transformacion": 16428,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Parece originaria del Penedès (Cataluña) y se extiende en los últimos años.",
+     "fuente": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/arbosana",
+     "tipo": "COI (Barranco & Rallo 2005)"
+    },
+    "agronomia": {
+     "texto": "Entrada muy temprana, cosecha alta y constante, poco vigor, apta para plantación muy intensiva. Maduración tardía, fruto difícil de vibrar. Aceite apreciado por su gusto. Resiste frío.",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/variety/spain/arbosana"
+    },
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Sin descripción sensorial en las fuentes leídas.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.variedadesdeolivo.com/reportajes/1.%20Olivos%20de%20alta%20calidad.pdf"
+   }
+  },
+  {
+   "id": "verdial-de-velez-malaga",
+   "nombre": "Verdial de Vélez-Málaga",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 6230,
+     "transformacion": 5876,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Axarquía, sureste de Málaga (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Antequera",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Dulce y suave, color oro viejo, ligero a frutas maduras, poco amargo y algo picante. Polifenoles bajos.",
+    "estabilidad_rancimat_horas": 40,
+    "usos_sugeridos": "Platos suaves, pescado (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "royal-de-cazorla",
+   "nombre": "Royal de Cazorla",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 34,
+     "transformacion": 34,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Exclusiva de la comarca de Cazorla, Jaén (fuente secundaria). Superficie muy pequeña.",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "Sierra de Cazorla",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Amarillo pálido, equilibrado, con amargor casi inexistente; matices de almendra, manzana, plátano, hierba y vainilla. Gourmet.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Postres, quesos, pescado (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "changlot-real",
+   "nombre": "Changlot Real",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 2861,
+     "transformacion": 2861,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Autóctona de la Comunitat Valenciana (sierra de Enguera); también Alicante, Valencia, Córdoba y Jaén (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Muy afrutado, picante medio, ligero amargor; notas de melocotón y cítricos. Segmento premium.",
+    "estabilidad_rancimat_horas": 56,
+    "usos_sugeridos": "Platos finos, quesos (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "alfafara",
+   "nombre": "Alfafara (Alfafarenca)",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 2454,
+     "transformacion": 2454,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Valencia, Alicante y Albacete (fuente secundaria).",
+     "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": null
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Dorado verdoso, frutado, amargo y picante equilibrados. Muy estable por su contenido en tocoferoles y alto oleico. Se resiente si el fruto sufrió heladas.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "Cocina cotidiana (orientativo).",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.carapublica.es/25-variedades-aceitunas-espana/"
+   }
+  },
+  {
+   "id": "arroniz",
+   "nombre": "Arróniz",
+   "pais_origen": "ES",
+   "hechos_verificados": {
+    "superficie_olivar_ha_esyrce_2024": {
+     "total": 2913,
+     "transformacion": 2913,
+     "url": "https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/2.agricultura/1.-encuesta-sobre-superficies-y-rendimientos-de-cultivos--esyrce/informes-sectoriales/olivar2024.pdf",
+     "nota": "ESYRCE 2024, solo plantaciones comerciales identificadas por variedad"
+    },
+    "origen_y_zona": {
+     "texto": "Alto valle del Ebro: Navarra, La Rioja y Álava (artículo de vivero).",
+     "fuente": "https://www.variedadesdeolivo.com/reportajes/1.%20Olivos%20de%20alta%20calidad.pdf",
+     "tipo": "fuente secundaria, no verificada con fuente oficial"
+    },
+    "agronomia": null,
+    "dop_verificadas_en_documento_oficial": [],
+    "dop_segun_fuente_secundaria": {
+     "texto": "La Rioja; Navarra (según artículo)",
+     "url": "https://www.carapublica.es/25-variedades-aceitunas-espana/",
+     "nota": "tabla de blog, sin contrastar con el pliego"
+    }
+   },
+   "notas_sensoriales_y_uso": {
+    "perfil": "Sin descripción sensorial en las fuentes leídas.",
+    "estabilidad_rancimat_horas": null,
+    "usos_sugeridos": "",
+    "etiqueta": "fuente secundaria, orientativo; usos son opinión general",
+    "fuente": "https://www.variedadesdeolivo.com/reportajes/1.%20Olivos%20de%20alta%20calidad.pdf"
+   }
+  }
+ ]
+}

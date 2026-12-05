@@ -7,6 +7,7 @@ const tr = useTranslations(lang)
 const olivaPath = pathFor('oliva', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const premiosPath = pathFor('premios', lang)
+const variedadesPath = pathFor('variedades', lang)
 const historiasPath = pathFor('historias', lang)
 ---
 
@@ -46,6 +47,11 @@ const historiasPath = pathFor('historias', lang)
 				href={premiosPath}
 				data-track="cta_footer_premios"
 				class="text-cream-300 hover:text-brand-300">{tr('footer.premios')}</a
+			>
+			<a
+				href={variedadesPath}
+				data-track="cta_footer_variedades"
+				class="text-cream-300 hover:text-brand-300">{tr('nav.variedades')}</a
 			>
 			<a
 				href={historiasPath}
