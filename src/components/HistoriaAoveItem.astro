@@ -1,0 +1,337 @@
+---
+import { Image } from 'astro:assets'
+import type { ImageMetadata } from 'astro'
+import type { Lang } from '../i18n/config'
+import { useTranslations } from '../i18n/ui'
+import {
+	countryLabel,
+	regionLabel,
+	listaLabel,
+	positionKey,
+	positionLabel,
+	programLabel,
+	localizedAward
+} from '../data/premios'
+import type { EntradaGrupo } from '../data/historias-data'
+
+type Props = {
+	grupo: EntradaGrupo
+	lang: Lang
+	compact?: boolean
+}
+
+const { grupo, lang, compact = false } = Astro.props
+const tr = useTranslations(lang)
+
+const premioImages = import.meta.glob<ImageMetadata>(
+	'../assets/premios/*.webp',
+	{ eager: true, import: 'default' }
+)
+const imagen = grupo.imagenId
+	? premioImages[`../assets/premios/${grupo.imagenId}.webp`]
+	: undefined
+
+const hasEsao = grupo.premios.length > 0
+const hasAwo = grupo.awoLogros.length > 0
+const hasEvo = grupo.evoLogros.length > 0
+const origen = [
+	countryLabel(grupo.pais, lang),
+	grupo.region ? regionLabel(grupo.region, lang) : ''
+]
+	.filter(Boolean)
+	.join(' · ')
+
+const fuentes = grupo.entradas
+	.filter((entrada) => entrada.fichaUrl)
+	.map((entrada) => ({
+		url: entrada.fichaUrl as string,
+		label: listaLabel(entrada.lista, lang),
+		linkLabel:
+			entrada.lista === 'esao'
+				? tr('premios.viewSheet')
+				: tr('premios.viewSource')
+	}))
+	.filter(
+		(fuente, index, all) =>
+			all.findIndex((item) => item.url === fuente.url) === index
+	)
+
+const premioPosiciones = [
+	...new Set(
+		grupo.premios.map((premio) =>
+			positionLabel(positionKey(premio), lang)
+		)
+	)
+]
+const premiosTexto = [
+	...new Set([
+		...grupo.premios.map((premio) => premio.category),
+		...grupo.awoLogros.map((logro) => localizedAward(logro, lang)),
+		...grupo.evoLogros.map((logro) => localizedAward(logro, lang))
+	])
+]
+---
+
+{
+	compact ? (
+		<article class="grid gap-3 border-b border-white/10 py-5 md:grid-cols-[minmax(0,1fr)_auto] md:gap-6">
+			<div class="flex min-w-0 gap-4">
+				{imagen && (
+					<div class="shrink-0 self-start overflow-hidden rounded-xl border border-white/10 bg-cream-50 p-1">
+						<Image
+							src={imagen}
+							alt={
+								lang === 'es'
+									? `Botella de ${grupo.nombre} de ${grupo.productor}`
+									: `Bottle of ${grupo.nombre} by ${grupo.productor}`
+							}
+							widths={[128, 192]}
+							sizes="64px"
+							loading="lazy"
+							decoding="async"
+							class="h-20 w-16 object-contain"
+						/>
+					</div>
+				)}
+				<div class="min-w-0">
+					<div class="flex flex-wrap items-center gap-2">
+						{grupo.listas.map((lista) => (
+							<span class="rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase">
+								{listaLabel(lista, lang)}
+							</span>
+						))}
+						{hasEsao && (
+							<span class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+								{premioPosiciones.join(' · ')}
+							</span>
+						)}
+						{hasAwo && grupo.awoPuesto && (
+							<span class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+								{tr('premios.rank')} {grupo.awoPuesto}
+							</span>
+						)}
+						{!hasEsao && !hasAwo && !hasEvo && (
+							<span class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+								{tr('premios.noAwardShort')}
+							</span>
+						)}
+					</div>
+					<h3 class="font-display mt-1 text-lg leading-snug font-bold text-cream-50">
+						{grupo.nombre}
+					</h3>
+					{grupo.productor && (
+						<p class="mt-0.5 text-sm text-cream-300">
+							{grupo.productor}
+						</p>
+					)}
+					{grupo.variedades.length > 0 && (
+						<p class="mt-1 text-xs text-cream-500">
+							{grupo.variedades.join(' · ')}
+						</p>
+					)}
+					{premiosTexto.length > 0 && (
+						<p class="mt-1 text-xs text-cream-500">
+							{premiosTexto.join(' · ')}
+						</p>
+					)}
+				</div>
+			</div>
+			<div class="flex flex-wrap items-start gap-x-4 gap-y-1 text-xs md:justify-end">
+				<span class="text-cream-500">
+					{tr('premios.source')}:{' '}
+					{fuentes.map((fuente, index) => (
+						<>
+							{index > 0 && <span aria-hidden="true"> · </span>}
+							<a
+								href={fuente.url}
+								target="_blank"
+								rel="noopener"
+								class="font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+							>
+								{fuente.label} ↗
+							</a>
+						</>
+					))}
+				</span>
+				{grupo.productorUrl && (
+					<a
+						href={grupo.productorUrl}
+						target="_blank"
+						rel="noopener"
+						class="text-cream-500 hover:text-brand-300"
+					>
+						{tr('premios.producerWeb')} ↗
+					</a>
+				)}
+			</div>
+		</article>
+	) : (
+		<article class="flex flex-col rounded-3xl border border-white/10 bg-ink-800 p-6">
+			<div class="flex items-start gap-4">
+				{imagen && (
+					<div class="shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-cream-50 p-1.5">
+						<Image
+							src={imagen}
+							alt={
+								lang === 'es'
+									? `Botella de ${grupo.nombre} de ${grupo.productor}`
+									: `Bottle of ${grupo.nombre} by ${grupo.productor}`
+							}
+							widths={[160, 240]}
+							sizes="80px"
+							loading="lazy"
+							decoding="async"
+							class="h-28 w-20 object-contain"
+						/>
+					</div>
+				)}
+				<div class="min-w-0 flex-1">
+					<div class="flex flex-wrap items-center gap-2">
+						{grupo.listas.map((lista) => (
+							<span class="rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase">
+								{listaLabel(lista, lang)}
+							</span>
+						))}
+						<span class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+							{origen}
+						</span>
+					</div>
+					<h3 class="font-display mt-2 text-xl leading-snug font-bold text-cream-50">
+						{grupo.nombre}
+					</h3>
+					{grupo.productor && (
+						<p class="mt-1 text-sm text-cream-300">
+							{grupo.productor}
+						</p>
+					)}
+					{grupo.persona && (
+						<p class="mt-1 text-xs text-cream-500">
+							{tr('premios.person')}: {grupo.persona}
+						</p>
+					)}
+					<div class="mt-2 flex flex-wrap gap-2">
+						{hasEsao && (
+							<span class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase">
+								{grupo.premios.length}{' '}
+								{grupo.premios.length === 1
+									? tr('premios.awardSingular')
+									: tr('premios.awardPlural')}
+							</span>
+						)}
+						{hasAwo && grupo.awoPuesto && (
+							<span class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase">
+								{tr('premios.rank')} {grupo.awoPuesto}
+							</span>
+						)}
+						{hasEvo && (
+							<span class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase">
+								EVOOLEUM
+								{grupo.puntuacion != null
+									? ` · ${grupo.puntuacion} ${tr('premios.points')}`
+									: ''}
+							</span>
+						)}
+						{!hasEsao && !hasAwo && !hasEvo && (
+							<span class="inline-flex rounded-full border border-white/10 bg-ink-950/50 px-2.5 py-1 text-[10px] font-bold tracking-wider text-cream-500 uppercase">
+								{tr('premios.noAwardShort')}
+							</span>
+						)}
+					</div>
+				</div>
+			</div>
+
+			<div class="mt-4 flex flex-wrap gap-1.5">
+				{grupo.variedades.length > 0 ? (
+					grupo.variedades.map((variedad) => (
+						<span class="rounded-full border border-white/10 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-300">
+							{variedad}
+						</span>
+					))
+				) : (
+					<span class="rounded-full border border-white/5 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-500">
+						{tr('premios.noVariety')}
+					</span>
+				)}
+			</div>
+
+			<div class="mt-4 space-y-2">
+				{hasEsao &&
+					grupo.premios.map((premio) => (
+						<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+							<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
+								{positionLabel(positionKey(premio), lang)}
+							</p>
+							<p class="mt-1 text-sm leading-snug text-cream-100">
+								{premio.category}
+							</p>
+							<p class="mt-1 text-[11px] text-cream-500">
+								{programLabel(premio.program, lang)} · {premio.season}
+							</p>
+						</div>
+					))}
+				{hasAwo &&
+					grupo.awoLogros.map((logro) => (
+						<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+							<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
+								{tr('premios.awardSingular')}
+							</p>
+							<p class="mt-1 text-sm leading-snug text-cream-100">
+								{localizedAward(logro, lang)}
+							</p>
+							<p class="mt-1 text-[11px] text-cream-500">
+								{listaLabel('aove-world-cup', lang)}
+							</p>
+						</div>
+					))}
+				{hasEvo &&
+					grupo.evoLogros.map((logro) => (
+						<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+							<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
+								{tr('premios.awardSingular')}
+							</p>
+							<p class="mt-1 text-sm leading-snug text-cream-100">
+								{localizedAward(logro, lang)}
+							</p>
+							<p class="mt-1 text-[11px] text-cream-500">
+								{listaLabel('evooleum-top100', lang)}
+							</p>
+						</div>
+					))}
+				{!hasEsao && !hasAwo && !hasEvo && (
+					<p class="rounded-2xl border border-dashed border-white/10 px-3 py-2 text-sm text-cream-500">
+						{tr('premios.noAward')}
+					</p>
+				)}
+			</div>
+
+			<div class="mt-auto flex flex-wrap gap-x-4 gap-y-2 pt-4 text-xs">
+				<span class="text-cream-500">
+					{tr('premios.source')}:{' '}
+					{fuentes.map((fuente, index) => (
+						<>
+							{index > 0 && <span aria-hidden="true"> · </span>}
+							<a
+								href={fuente.url}
+								target="_blank"
+								rel="noopener"
+								class="font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+							>
+								{fuente.label} ↗
+							</a>
+						</>
+					))}
+				</span>
+				{grupo.productorUrl && (
+					<a
+						href={grupo.productorUrl}
+						target="_blank"
+						rel="noopener"
+						class="text-cream-500 hover:text-brand-300"
+					>
+						{tr('premios.producerWeb')} ↗
+					</a>
+				)}
+			</div>
+		</article>
+	)
+}

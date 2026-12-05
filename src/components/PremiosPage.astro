@@ -1,0 +1,964 @@
+---
+import { Image } from 'astro:assets'
+import type { ImageMetadata } from 'astro'
+import { pathFor, type Lang } from '../i18n/config'
+import { useTranslations } from '../i18n/ui'
+import {
+	entradas,
+	stats,
+	extracted,
+	sourceEsao,
+	sourceEvooleum,
+	sourceAoveWorldCup,
+	sourceMarioSolinas,
+	sourceWboo,
+	sourceFlosOlei,
+	listas,
+	listaLabel,
+	positionOrder,
+	positionKey,
+	countryLabel,
+	regionLabel,
+	sealLabel,
+	programLabel,
+	wbooTypeLabel,
+	localizedAward,
+	type PosicionKey
+} from '../data/premios'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const tr = useTranslations(lang)
+const historiasPath = pathFor('historias', lang)
+
+const premioImages = import.meta.glob<ImageMetadata>(
+	'../assets/premios/*.webp',
+	{ eager: true, import: 'default' }
+)
+const imageFor = (id?: string) =>
+	id ? premioImages[`../assets/premios/${id}.webp`] : undefined
+
+const posicionUi = {
+	star: 'premios.pos.star',
+	first: 'premios.pos.first',
+	second: 'premios.pos.second',
+	third: 'premios.pos.third',
+	exaequo: 'premios.pos.exaequo',
+	award: 'premios.pos.award',
+	finalist: 'premios.pos.finalist',
+	none: 'premios.pos.none'
+} as const
+
+const positionLabel = (key: PosicionKey) => tr(posicionUi[key])
+
+function counted(values: string[]) {
+	const counts = new Map<string, number>()
+	for (const value of values) {
+		if (!value) continue
+		counts.set(value, (counts.get(value) ?? 0) + 1)
+	}
+
+	return [...counts.entries()]
+		.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'))
+		.map(([value]) => value)
+}
+
+const countries = counted(entradas.map((entrada) => entrada.pais))
+const regions = counted(
+	entradas.map((entrada) => entrada.region).filter(Boolean)
+).sort((a, b) => a.localeCompare(b, 'es'))
+const varieties = counted(entradas.flatMap((entrada) => entrada.variedades))
+const seals = counted(entradas.flatMap((entrada) => entrada.sellos))
+const programs = counted(
+	entradas.flatMap((entrada) =>
+		entrada.premios.map((premio) => premio.program)
+	)
+)
+const categories = counted(
+	entradas.flatMap((entrada) =>
+		entrada.premios.map((premio) => premio.category)
+	)
+).sort((a, b) => a.localeCompare(b, 'es'))
+const positions = positionOrder.filter((position) =>
+	entradas.some((entrada) =>
+		entrada.premios.some((premio) => positionKey(premio) === position)
+	)
+)
+
+const scoreOptions = [90, 92, 94, 96]
+const polyphenolOptions = [700, 800, 900, 1000]
+const wbooTipos = [
+	'oils',
+	'oilsOrganic',
+	'mills',
+	'millsOrganic'
+].filter((tipo) =>
+	entradas.some((entrada) => entrada.wbooTipo === tipo)
+)
+
+const dateFormatter = new Intl.DateTimeFormat(
+	lang === 'es' ? 'es-ES' : 'en-GB',
+	{ day: 'numeric', month: 'long', year: 'numeric' }
+)
+const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
+---
+
+<main>
+	<script
+		type="application/ld+json"
+		set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'CollectionPage',
+			name: `${tr('premios.h1.lead')} ${tr('premios.h1.highlight')}`,
+			description: tr('premios.intro'),
+			inLanguage: lang,
+			dateModified: extracted,
+			isPartOf: {
+				'@type': 'WebSite',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com'
+			},
+			about: {
+				'@type': 'Thing',
+				name:
+					lang === 'es'
+						? 'Aceite de oliva virgen extra'
+						: 'Extra virgin olive oil'
+			},
+			mainEntity: {
+				'@type': 'ItemList',
+				numberOfItems: stats.total
+			}
+		})}
+	/>
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				AOVE & Co <span aria-hidden="true">·</span> Valencia
+			</p>
+			<p
+				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
+			>
+				<span class="relative flex size-2">
+					<span
+						class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"
+					></span>
+					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
+				</span>
+				{stats.listas} {tr('premios.badgeLists')} · {stats.total}{' '}
+				{tr('premios.badgeRecords')}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{tr('premios.h1.lead')}{' '}
+				<span class="text-brand-400">{tr('premios.h1.highlight')}</span>
+			</h1>
+			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
+				{tr('premios.intro')}
+			</p>
+			<div class="mt-8 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.total}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.total')}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.esao}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.esao')}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.evooleum}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.evooleum')}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.aoveWorldCup}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.aoveWorldCup')}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.marioSolinas}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.marioSolinas')}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.wboo}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.wboo')}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{stats.flosOlei}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{tr('premios.stats.flosOlei')}
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="buscador" class="scroll-mt-8 border-t border-white/10">
+		<div
+			class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8"
+			x-data="{
+				lista: '',
+				q: '',
+				pais: '',
+				variedad: '',
+				region: '',
+				sello: '',
+				programa: '',
+				posicion: '',
+				categoria: '',
+				puntuacion: '',
+				polifenoles: '',
+				wbooTipo: '',
+				soloPremiados: false,
+				visible: 0,
+				normaliza(value) {
+					return (value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+				},
+				tiene(value, needle) {
+					return ('|' + (value || '') + '|').includes('|' + needle + '|');
+				},
+				coincide(el) {
+					const d = el.dataset;
+					if (this.lista && d.lista !== this.lista) return false;
+					if (this.pais && d.country !== this.pais) return false;
+					if (this.variedad && !this.tiene(d.varieties, this.variedad)) return false;
+					if (this.region === '__sin_zona') {
+						if (d.region) return false;
+					} else if (this.region && d.region !== this.region) return false;
+					if (this.sello && !this.tiene(d.seals, this.sello)) return false;
+					if (this.programa && !this.tiene(d.programs, this.programa)) return false;
+					if (this.posicion && !this.tiene(d.positions, this.posicion)) return false;
+					if (this.categoria && !this.tiene(d.categories, this.categoria)) return false;
+					if (this.wbooTipo && d.wbooTipo !== this.wbooTipo) return false;
+					if (this.soloPremiados && d.awarded !== '1') return false;
+					if (this.puntuacion && Number(d.score || 0) < Number(this.puntuacion)) return false;
+					if (this.polifenoles && Number(d.polyphenols || 0) < Number(this.polifenoles)) return false;
+					const q = this.normaliza(this.q);
+					if (q) {
+						const terms = q.split(/\s+/).filter(Boolean);
+						const hay = d.search || '';
+						if (!terms.every((term) => hay.includes(term))) return false;
+					}
+					return true;
+				},
+				cambioLista() {
+					this.region = '';
+					this.sello = '';
+					this.programa = '';
+					this.posicion = '';
+					this.categoria = '';
+					this.puntuacion = '';
+					this.polifenoles = '';
+					this.wbooTipo = '';
+					this.soloPremiados = false;
+				},
+				limpia() {
+					this.lista = '';
+					this.q = '';
+					this.pais = '';
+					this.variedad = '';
+					this.region = '';
+					this.sello = '';
+					this.programa = '';
+					this.posicion = '';
+					this.categoria = '';
+					this.puntuacion = '';
+					this.polifenoles = '';
+					this.wbooTipo = '';
+					this.soloPremiados = false;
+				},
+				get activos() {
+					return [this.lista, this.q, this.pais, this.variedad, this.region, this.sello, this.programa, this.posicion, this.categoria, this.puntuacion, this.polifenoles, this.wbooTipo, this.soloPremiados].filter(Boolean).length;
+				}
+			}"
+			x-effect="visible = [...$root.querySelectorAll('[data-oil]')].filter((el) => coincide(el)).length"
+		>
+			<aside class="lg:sticky lg:top-6 lg:self-start">
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-5 sm:p-6">
+					<div class="flex items-center justify-between gap-3">
+						<h2 class="font-display text-xl font-bold">{tr('premios.filters')}</h2>
+						<button
+							type="button"
+							@click="limpia()"
+							x-show="activos > 0"
+							x-cloak
+							class="text-xs font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+						>
+							{tr('premios.reset')}
+						</button>
+					</div>
+
+					<div class="mt-5 space-y-4">
+						<div>
+							<label
+								for="premios-q"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.search')}</label
+							>
+							<input
+								id="premios-q"
+								type="search"
+								x-model.debounce.150ms="q"
+								placeholder={tr('premios.searchPlaceholder')}
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+							/>
+						</div>
+
+						<div>
+							<label
+								for="premios-lista"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.list')}</label
+							>
+							<select
+								id="premios-lista"
+								x-model="lista"
+								@change="cambioLista()"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{tr('premios.allLists')}</option>
+								{listas.map((item) => (
+									<option value={item.key}>{item.label[lang]}</option>
+								))}
+							</select>
+						</div>
+
+						<div>
+							<label
+								for="premios-pais"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.country')}</label
+							>
+							<select
+								id="premios-pais"
+								x-model="pais"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{tr('premios.allCountries')}</option>
+								{countries.map((country) => (
+									<option value={country}>{countryLabel(country, lang)}</option>
+								))}
+							</select>
+						</div>
+
+						<div>
+							<label
+								for="premios-region"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.region')}</label
+							>
+							<select
+								id="premios-region"
+								x-model="region"
+								:disabled="lista.startsWith('evooleum')"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400 disabled:cursor-not-allowed disabled:opacity-50"
+							>
+								<option value="">{tr('premios.allRegions')}</option>
+								{regions.map((region) => (
+									<option value={region}>{regionLabel(region, lang)}</option>
+								))}
+								<option value="__sin_zona">{tr('premios.noRegion')}</option>
+							</select>
+							<p class="mt-1 text-[10px] leading-snug text-cream-500">
+								{tr('premios.regionNote')}
+							</p>
+						</div>
+
+						<div>
+							<label
+								for="premios-variedad"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.variety')}</label
+							>
+							<select
+								id="premios-variedad"
+								x-model="variedad"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{tr('premios.allVarieties')}</option>
+								{varieties.map((variety) => (
+									<option value={variety}>{variety}</option>
+								))}
+							</select>
+						</div>
+
+						<div x-show="lista === 'wboo'" x-cloak>
+							<label
+								for="premios-wboo-tipo"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.wbooType')}</label
+							>
+							<select
+								id="premios-wboo-tipo"
+								x-model="wbooTipo"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{tr('premios.allWbooTypes')}</option>
+								{wbooTipos.map((tipo) => (
+									<option value={tipo}>{wbooTypeLabel(tipo, lang)}</option>
+								))}
+							</select>
+						</div>
+
+						<div
+							x-show="lista === 'esao' || lista === 'mario-solinas' || lista === 'flos-olei'"
+							x-cloak
+							class="space-y-4 rounded-2xl border border-white/10 bg-ink-950/30 p-3"
+						>
+							<div x-show="lista === 'esao'">
+								<label
+									for="premios-sello"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+									>{tr('premios.seal')}</label
+								>
+								<select
+									id="premios-sello"
+									x-model="sello"
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+								>
+									<option value="">{tr('premios.allSeals')}</option>
+									{seals.map((seal) => (
+										<option value={seal}>{sealLabel(seal, lang)}</option>
+									))}
+								</select>
+							</div>
+
+							<div>
+								<label
+									for="premios-programa"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+									>{tr('premios.program')}</label
+								>
+								<select
+									id="premios-programa"
+									x-model="programa"
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+								>
+									<option value="">{tr('premios.allPrograms')}</option>
+									{programs.map((program) => (
+										<option value={program}>{programLabel(program, lang)}</option>
+									))}
+								</select>
+							</div>
+
+							<div>
+								<label
+									for="premios-posicion"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+									>{tr('premios.position')}</label
+								>
+								<select
+									id="premios-posicion"
+									x-model="posicion"
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+								>
+									<option value="">{tr('premios.allPositions')}</option>
+									{positions.map((position) => (
+										<option value={position}>{positionLabel(position)}</option>
+									))}
+								</select>
+							</div>
+
+							<div>
+								<label
+									for="premios-categoria"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+									>{tr('premios.category')}</label
+								>
+								<select
+									id="premios-categoria"
+									x-model="categoria"
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+								>
+									<option value="">{tr('premios.allCategories')}</option>
+									{categories.map((category) => (
+										<option value={category}>{category}</option>
+									))}
+								</select>
+							</div>
+
+							<label
+								x-show="lista === 'esao'"
+								class="flex cursor-pointer items-center gap-3 rounded-2xl border border-white/10 bg-ink-950/50 px-4 py-3 text-sm text-cream-300"
+							>
+								<input
+									type="checkbox"
+									x-model="soloPremiados"
+									class="size-4 shrink-0 accent-[#addd10]"
+								/>
+								<span>{tr('premios.onlyAwarded')}</span>
+							</label>
+						</div>
+
+						<div
+							x-show="lista.startsWith('evooleum') && lista !== 'evooleum-healthy'"
+							x-cloak
+							class="rounded-2xl border border-white/10 bg-ink-950/30 p-3"
+						>
+							<label
+								for="premios-puntuacion"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.score')}</label
+							>
+							<select
+								id="premios-puntuacion"
+								x-model="puntuacion"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{tr('premios.allScores')}</option>
+								{scoreOptions.map((score) => (
+									<option value={String(score)}>{score}+ {tr('premios.points')}</option>
+								))}
+							</select>
+						</div>
+
+						<div
+							x-show="lista === 'evooleum-healthy'"
+							x-cloak
+							class="rounded-2xl border border-white/10 bg-ink-950/30 p-3"
+						>
+							<label
+								for="premios-polifenoles"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>{tr('premios.polyphenols')}</label
+							>
+							<select
+								id="premios-polifenoles"
+								x-model="polifenoles"
+								class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+							>
+								<option value="">{tr('premios.allPolyphenols')}</option>
+								{polyphenolOptions.map((value) => (
+									<option value={String(value)}>{value}+ {tr('premios.ppm')}</option>
+								))}
+							</select>
+						</div>
+					</div>
+				</div>
+			</aside>
+
+			<div class="mt-8 lg:mt-0">
+				<h2 class="sr-only">{tr('premios.results')}</h2>
+				<div
+					class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2"
+				>
+					<p class="text-sm text-cream-300" aria-live="polite">
+						<span
+							class="font-display text-2xl font-bold text-brand-300"
+							x-text="visible">{stats.total}</span
+						>{' '}
+						{tr('premios.of')} {stats.total} {tr('premios.records')}
+					</p>
+					<p class="text-xs text-cream-500">{tr('premios.sortNote')}</p>
+				</div>
+
+				<div class="mt-6 grid gap-4 md:grid-cols-2">
+					{entradas.map((entrada) => {
+						const imagen = imageFor(entrada.imagenId)
+						const esEsao = entrada.lista === 'esao'
+						const esHealthy = entrada.lista === 'evooleum-healthy'
+						const esWorldCup = entrada.lista === 'aove-world-cup'
+						const esMario = entrada.lista === 'mario-solinas'
+						const esWboo = entrada.lista === 'wboo'
+						const esFlos = entrada.lista === 'flos-olei'
+						const programas = [
+							...new Set(entrada.premios.map((premio) => premio.program))
+						]
+						const posiciones = [
+							...new Set(
+								entrada.premios.map((premio) => positionKey(premio))
+							)
+						]
+						const categorias = [
+							...new Set(entrada.premios.map((premio) => premio.category))
+						]
+						const fichaLabel = esEsao
+							? tr('premios.viewSheet')
+							: tr('premios.viewSource')
+
+						return (
+							<article
+								data-oil
+								data-lista={entrada.lista}
+								data-awarded={entrada.premios.length > 0 ? '1' : '0'}
+								data-country={entrada.pais}
+								data-region={entrada.region}
+								data-varieties={entrada.variedades.join('|')}
+								data-seals={entrada.sellos.join('|')}
+								data-programs={programas.join('|')}
+								data-positions={posiciones.join('|')}
+								data-categories={categorias.join('|')}
+								data-wboo-tipo={entrada.wbooTipo ?? ''}
+								data-score={entrada.puntuacion ?? ''}
+								data-polyphenols={entrada.polifenoles ?? ''}
+								data-search={entrada.search}
+								x-show="coincide($el)"
+								class="flex flex-col rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+							>
+								<div class="flex items-start gap-4">
+									{imagen && (
+										<div
+											class="shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-cream-50 p-1.5"
+										>
+											<Image
+												src={imagen}
+												alt={
+													lang === 'es'
+														? `Botella de ${entrada.nombre} de ${entrada.productor}`
+														: `Bottle of ${entrada.nombre} by ${entrada.productor}`
+												}
+												widths={[160, 240]}
+												sizes="80px"
+												loading="lazy"
+												decoding="async"
+												class="h-28 w-20 object-contain"
+											/>
+										</div>
+									)}
+									<div class="min-w-0 flex-1">
+										<div class="flex flex-wrap items-center gap-2">
+											<span
+												class="rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+											>
+												{listaLabel(entrada.lista, lang)}
+											</span>
+											<span
+												class="text-[10px] font-bold tracking-widest text-cream-500 uppercase"
+											>
+												{countryLabel(entrada.pais, lang)}
+												{entrada.region &&
+													` · ${regionLabel(entrada.region, lang)}`}
+											</span>
+										</div>
+										<h3
+											class="font-display mt-2 text-xl leading-snug font-bold text-cream-50"
+										>
+											{entrada.nombre}
+										</h3>
+										{entrada.productor && (
+											<p class="mt-1 text-sm text-cream-300">
+												{entrada.productor}
+											</p>
+										)}
+										{entrada.persona && (
+											<p class="mt-1 text-xs text-cream-500">
+												{tr('premios.person')}:{' '}
+												<span class="text-cream-300">
+													{entrada.persona}
+												</span>
+											</p>
+										)}
+										<div class="mt-2 flex flex-wrap items-center gap-2">
+											{esEsao ? (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{entrada.premios.length > 0 ? (
+														<>
+															{entrada.premios.length}{' '}
+															{entrada.premios.length === 1
+																? tr('premios.awardSingular')
+																: tr('premios.awardPlural')}
+														</>
+													) : (
+														tr('premios.noAwardShort')
+													)}
+												</span>
+											) : esHealthy ? (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{entrada.polifenoles} {tr('premios.ppm')}
+												</span>
+											) : esWorldCup ? (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{tr('premios.rank')} {entrada.puesto}
+												</span>
+											) : esMario ? (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{entrada.premios.length > 0
+														? positionLabel(positionKey(entrada.premios[0]))
+														: tr('premios.noAwardShort')}
+												</span>
+											) : esWboo ? (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{tr('premios.rank')} {entrada.puesto} ·{' '}
+													{entrada.puntuacion} {tr('premios.points')}
+												</span>
+											) : esFlos ? (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{entrada.categoria.split(' · ')[0]}
+												</span>
+											) : (
+												<span
+													class="inline-flex rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[10px] font-bold tracking-wider text-brand-300 uppercase"
+												>
+													{entrada.puntuacion} {tr('premios.points')}
+												</span>
+											)}
+										</div>
+									</div>
+								</div>
+
+								<div class="mt-4 flex flex-wrap gap-1.5">
+										{entrada.variedades.length > 0 ? (
+											entrada.variedades.map((variety) => (
+												<span class="rounded-full border border-white/10 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-300">
+													{variety}
+												</span>
+											))
+										) : (
+											<span class="rounded-full border border-white/5 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-500">
+												{tr('premios.noVariety')}
+											</span>
+										)}
+										{entrada.sellos.map((seal) => (
+											<span class="rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[11px] text-brand-200">
+												{sealLabel(seal, lang)}
+											</span>
+										))}
+									</div>
+
+								<div class="mt-4 space-y-2">
+									{entrada.premios.length > 0 ? (
+										entrada.premios.map((premio) => (
+											<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+												<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
+													{positionLabel(positionKey(premio))}
+												</p>
+												<p class="mt-1 text-sm leading-snug text-cream-100">
+													{premio.category}
+												</p>
+												<p class="mt-1 text-[11px] text-cream-500">
+													{programLabel(premio.program, lang)} · {premio.season}
+												</p>
+											</div>
+										))
+									) : entrada.logros.length > 0 ? (
+										entrada.logros.map((logro) => (
+											<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+												<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
+													{tr('premios.awardSingular')}
+												</p>
+												<p class="mt-1 text-sm leading-snug text-cream-100">
+													{localizedAward(logro, lang)}
+												</p>
+												<p class="mt-1 text-[11px] text-cream-500">
+													{listaLabel(entrada.lista, lang)}
+												</p>
+											</div>
+										))
+									) : (
+										<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+											<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
+												{esWboo
+													? wbooTypeLabel(entrada.wbooTipo, lang)
+													: entrada.categoria}
+											</p>
+											<p class="mt-1 text-sm leading-snug text-cream-100">
+												{listaLabel(entrada.lista, lang)}
+											</p>
+											<p class="mt-1 text-[11px] text-cream-500">
+												{esWboo
+													? `${tr('premios.rank')} ${entrada.puesto} · ${entrada.puntuacion} ${tr('premios.points')}`
+													: entrada.polifenoles != null
+														? `${entrada.polifenoles} ${tr('premios.ppm')}`
+														: entrada.puntuacion != null
+															? `${entrada.puntuacion} ${tr('premios.points')}`
+															: ''}
+											</p>
+										</div>
+									)}
+								</div>
+
+								<div class="mt-auto flex flex-wrap gap-x-4 gap-y-2 pt-4 text-sm">
+									{entrada.fichaUrl && (
+										<a
+											href={entrada.fichaUrl}
+											target="_blank"
+											rel="noopener"
+											data-track={
+												esEsao
+													? 'cta_premios_ficha'
+													: 'cta_premios_fuente'
+											}
+											class="font-bold text-brand-300 transition hover:text-brand-400"
+										>
+											{fichaLabel} →
+										</a>
+									)}
+									{entrada.productorUrl && (
+										<a
+											href={entrada.productorUrl}
+											target="_blank"
+											rel="noopener"
+											data-track="cta_premios_productor"
+											class="text-cream-500 transition hover:text-brand-300"
+										>
+											{tr('premios.producerWeb')} ↗
+										</a>
+									)}
+								</div>
+							</article>
+						)
+					})}
+				</div>
+
+				<div
+					x-show="visible === 0"
+					x-cloak
+					class="mt-6 rounded-3xl border border-dashed border-white/15 bg-ink-800/60 p-8 text-center"
+				>
+					<p class="font-display text-xl font-bold">
+						{tr('premios.noResults')}
+					</p>
+					<p class="mt-2 text-sm text-cream-300">
+						{tr('premios.noResultsText')}
+					</p>
+					<button
+						type="button"
+						@click="limpia()"
+						class="mt-4 rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{tr('premios.reset')}
+					</button>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+			<div
+				class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-ink-800 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
+			>
+				<div>
+					<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+						{tr('premios.storyEyebrow')}
+					</p>
+					<h2 class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">
+						{tr('premios.storyTitle')}
+					</h2>
+					<p class="mt-3 leading-relaxed text-cream-300">
+						{tr('premios.storyText')}
+					</p>
+				</div>
+				<div class="md:text-right">
+					<a
+						href={historiasPath}
+						data-track="cta_premios_historias"
+						class="inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{tr('premios.storyLink')} →
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+			<p class="text-xs leading-relaxed text-cream-500">
+				{tr('premios.sourceNote')}{' '}
+				{tr('premios.sourceLink')}:{' '}
+				<a
+					href={sourceEsao}
+					target="_blank"
+					rel="noopener"
+					class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+					>{tr('premios.sourceEsao')}</a
+				>{' '}
+				·{' '}
+				<a
+					href={sourceEvooleum}
+					target="_blank"
+					rel="noopener"
+					class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+					>{tr('premios.sourceEvooleum')}</a
+				>{' '}
+				·{' '}
+				<a
+					href={sourceAoveWorldCup}
+					target="_blank"
+					rel="noopener"
+					class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+					>{tr('premios.sourceAoveWorldCup')}</a
+				>{' '}
+				·{' '}
+				<a
+					href={sourceMarioSolinas}
+					target="_blank"
+					rel="noopener"
+					class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+					>{tr('premios.sourceMarioSolinas')}</a
+				>{' '}
+				·{' '}
+				<a
+					href={sourceWboo}
+					target="_blank"
+					rel="noopener"
+					class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+					>{tr('premios.sourceWboo')}</a
+				>{' '}
+				·{' '}
+				<a
+					href={sourceFlosOlei}
+					target="_blank"
+					rel="noopener"
+					class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+					>{tr('premios.sourceFlosOlei')}</a
+				>.
+				{' '}
+				{tr('premios.lastUpdate')}: {lastUpdate}.
+			</p>
+		</div>
+	</section>
+</main>

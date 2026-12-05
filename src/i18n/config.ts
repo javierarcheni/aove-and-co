@@ -19,6 +19,24 @@ export const routes = {
   home: { es: "/", en: "/en/" },
   oliva: { es: "/oli-va-market/", en: "/en/oli-va-market/" },
   encuentros: { es: "/encuentros/", en: "/en/encuentros/" },
+  premios: { es: "/aceites-premiados/", en: "/en/award-winning-olive-oils/" },
+  historias: { es: "/historias/", en: "/en/stories/" },
+  historiaCv: {
+    es: "/historias/mejores-aoves-comunitat-valenciana/",
+    en: "/en/stories/best-valencian-olive-oils/"
+  },
+  historiaAndalucia: {
+    es: "/historias/mejores-aoves-andalucia/",
+    en: "/en/stories/best-andalusian-olive-oils/"
+  },
+  historiaEspana: {
+    es: "/historias/mejores-aoves-espana/",
+    en: "/en/stories/best-spanish-olive-oils/"
+  },
+  historiaCastillaLaMancha: {
+    es: "/historias/mejores-aoves-castilla-la-mancha/",
+    en: "/en/stories/best-castilla-la-mancha-olive-oils/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

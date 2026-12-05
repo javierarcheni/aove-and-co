@@ -1,0 +1,1478 @@
+{
+ "list": "AOVE World Cup",
+ "count": 89,
+ "items": [
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Oleosubbética",
+   "producer": "Marín Serrano El Lagar, S.L.",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": "Carcabuey, Córdoba · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 1 (Campeón)",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 1 (Campeón)",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oleosubbetica",
+   "merge_key_producer": "marin serrano lagar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Rincón de la Subbética",
+   "producer": "Almazaras de la Subbética",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": "Carcabuey, Córdoba · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 2",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "rincon de la subbetica",
+   "merge_key_producer": "almazaras subbetica",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Jabalcuz Gran Selección",
+   "producer": "SCA Sierra de la Pandera",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Los Villares, Jaén · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 3",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "jabalcuz gran seleccion",
+   "merge_key_producer": "sierra pandera",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "AOVE Oro de Cánava",
+   "producer": "S.C.A. Nuestra Señora de los Remedios",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Jimena, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual del Mundo · Puesto 1",
+   "category": "Toro Bravo · Mejor Picual del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "aove oro de canava",
+   "merge_key_producer": "nuestra senora remedios",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Señorío de Camarasa",
+   "producer": "SCA Santa Isabel",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Torres, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual del Mundo · Puesto 2",
+   "category": "Toro Bravo · Mejor Picual del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "senorio de camarasa",
+   "merge_key_producer": "santa isabel",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Puerta de las Villas (Picual Ecológico)",
+   "producer": "S.C.A. San Vicente",
+   "varieties": [
+    "Picual ecológico"
+   ],
+   "origin": "Mogón, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual del Mundo · Puesto 3",
+   "category": "Toro Bravo · Mejor Picual del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "puerta de las villas picual ecologico",
+   "merge_key_producer": "san vicente",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "ULU",
+   "producer": "Oleum Laguna, S.L.",
+   "varieties": [
+    "Picual",
+    "Arbosana"
+   ],
+   "origin": "Villaconejos, Madrid · España",
+   "award": "Mejor AOVE Ecológico del Mundo · Puesto 1",
+   "category": "Mejor AOVE Ecológico del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "ulu",
+   "merge_key_producer": "oleum laguna",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Virrey Ecológico",
+   "producer": "Olivarera Ntra. Sra. de Guadalupe S.C.A.",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": "Baena, Córdoba · España",
+   "award": "Mejor AOVE Ecológico del Mundo · Puesto 2",
+   "category": "Mejor AOVE Ecológico del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "virrey ecologico",
+   "merge_key_producer": "olivarera ntra sra guadalupe",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Ypsilon Extra Virgin Olive Oil",
+   "producer": "Ypsilon EcoOlive Horizons SL",
+   "varieties": [
+    "Picual ecológico"
+   ],
+   "origin": "Sotillo de la Adrada, Ávila · España",
+   "award": "Mejor AOVE Ecológico del Mundo · Puesto 3",
+   "category": "Mejor AOVE Ecológico del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "ypsilon extra virgin olive oil",
+   "merge_key_producer": "ypsilon ecoolive horizons",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Mas de Castellans",
+   "producer": "Mas dels Castellans",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Calaceite, Teruel · España",
+   "award": "Mejor Empeltre del Mundo · Puesto 1",
+   "category": "Mejor Empeltre del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "mas de castellans",
+   "merge_key_producer": "mas dels castellans",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "4.Oleum",
+   "producer": "Sancho Solar, S.L.",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Torrecilla de Alcañiz, Teruel · España",
+   "award": "Mejor Empeltre del Mundo · Puesto 2",
+   "category": "Mejor Empeltre del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "4 oleum",
+   "merge_key_producer": "sancho solar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Molino Alfonso",
+   "producer": "Florentino Alfonso Casas",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Belchite, Zaragoza · España",
+   "award": "Mejor Empeltre del Mundo · Puesto 3",
+   "category": "Mejor Empeltre del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "molino alfonso",
+   "merge_key_producer": "florentino alfonso casas",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Dehesa de Almodóvar",
+   "producer": "Coop. Virgen del Carmen Covicar",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Almodóvar del Campo, Ciudad Real · España",
+   "award": "Mejor Cornicabra del Mundo · Puesto 1",
+   "category": "Mejor Cornicabra del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "dehesa de almodovar",
+   "merge_key_producer": "virgen carmen covicar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Al Alma Cornicabra Ecológico",
+   "producer": "Al Alma del Olivo, S.L.",
+   "varieties": [
+    "Cornicabra ecológico"
+   ],
+   "origin": "La Guardia, Toledo · España",
+   "award": "Mejor Cornicabra del Mundo · Puesto 2",
+   "category": "Mejor Cornicabra del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "al alma cornicabra ecologico",
+   "merge_key_producer": "al alma olivo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Olirrubia Cosecha Temprana",
+   "producer": "El Progreso Sdad. Coop. CLM",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Villarrubia de los Ojos, Ciudad Real · España",
+   "award": "Mejor Cornicabra del Mundo · Puesto 3",
+   "category": "Mejor Cornicabra del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "olirrubia cosecha temprana",
+   "merge_key_producer": "progreso",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Parqueoliva Serie Oro",
+   "producer": "Almazaras de la Subbética",
+   "varieties": [
+    "Picudo",
+    "Hojiblanca"
+   ],
+   "origin": "Carcabuey, Córdoba · España",
+   "award": "Mejor AOVE de Autor · Coupage del Mundo · Puesto 1",
+   "category": "Mejor AOVE de Autor · Coupage del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "parqueoliva serie oro",
+   "merge_key_producer": "almazaras subbetica",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Knolive Epicure",
+   "producer": "Knolive Oils, S.L.",
+   "varieties": [
+    "Hojiblanca",
+    "Picudo"
+   ],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Mejor AOVE de Autor · Coupage del Mundo · Puesto 2",
+   "category": "Mejor AOVE de Autor · Coupage del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "knolive epicure",
+   "merge_key_producer": "knolive oils",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Goldis",
+   "producer": "Aceites Lis",
+   "varieties": [
+    "Arbequina",
+    "Arbosana"
+   ],
+   "origin": "La Almunia de Doña Godina, Zaragoza · España",
+   "award": "Mejor AOVE de Autor · Coupage del Mundo · Puesto 3",
+   "category": "Mejor AOVE de Autor · Coupage del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "goldis",
+   "merge_key_producer": "aceites lis",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Aceite Trashumante \"La Oveja\"",
+   "producer": "Vida Trashumante",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Marmolejo, Jaén · España",
+   "award": "Series Limitadas · Puesto 1",
+   "category": "Series Limitadas",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "aceite trashumante la oveja",
+   "merge_key_producer": "vida trashumante",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Luz del Olivar",
+   "producer": "Olivasur Natural, S.L.",
+   "varieties": [
+    "Picual ecológico"
+   ],
+   "origin": "Arquillos, Jaén · España",
+   "award": "Series Limitadas · Puesto 2",
+   "category": "Series Limitadas",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "luz del olivar",
+   "merge_key_producer": "olivasur natural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Oli Oli Arroniz",
+   "producer": "Oli Oli Biodinámico, S.L.",
+   "varieties": [
+    "Arróniz"
+   ],
+   "origin": "Requena, Valencia · España",
+   "award": "Series Limitadas · Puesto 3",
+   "category": "Series Limitadas",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oli oli arroniz",
+   "merge_key_producer": "oli oli biodinamico",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Supremo Royal",
+   "producer": "Aceite Supremo, S.L.",
+   "varieties": [],
+   "origin": "Royal · Jaén · España",
+   "award": "Variedades Minoritarias · Mejor Royal del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Royal del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "supremo royal",
+   "merge_key_producer": "aceite supremo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Invicto AOVE Frantoio",
+   "producer": "Invicto AOVE, S.L.",
+   "varieties": [
+    "Frantoio"
+   ],
+   "origin": "Bailén, Jaén · España",
+   "award": "Variedades Minoritarias · Mejor Frantoio del Mundo · Puesto 2",
+   "category": "Variedades Minoritarias · Mejor Frantoio del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "invicto aove frantoio",
+   "merge_key_producer": "invicto aove",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Maar de Cervera (Molino de Piedra)",
+   "producer": "Encomienda Cervera, S.L.",
+   "varieties": [
+    "Frantoio ecológico"
+   ],
+   "origin": "Almagro, Ciudad Real · España",
+   "award": "Variedades Minoritarias · Frantoio Ecológico · Puesto 3",
+   "category": "Variedades Minoritarias · Frantoio Ecológico",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "maar de cervera molino de piedra",
+   "merge_key_producer": "encomienda cervera",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Monteoliva Oro Pajarero",
+   "producer": "SCA Sierra de Cabra",
+   "varieties": [
+    "Pajarero"
+   ],
+   "origin": "Cabra, Córdoba · España",
+   "award": "Variedades Minoritarias · Mejor Pajarero del Mundo · Puesto 3",
+   "category": "Variedades Minoritarias · Mejor Pajarero del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "monteoliva oro pajarero",
+   "merge_key_producer": "sierra cabra",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Casa de Abuelo",
+   "producer": "Hacienda Nuestra Señora de los Dolores, S.L.",
+   "varieties": [
+    "Verdial"
+   ],
+   "origin": "La Puebla de Cazalla, Sevilla · España",
+   "award": "Variedades Minoritarias · Mejor Verdial del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Verdial del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "casa de abuelo",
+   "merge_key_producer": "hacienda nuestra senora dolores",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Knolive Picudo",
+   "producer": "Knolive Oils, S.L.",
+   "varieties": [
+    "Picudo"
+   ],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Variedades Minoritarias · Mejor Picudo del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Picudo del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "knolive picudo",
+   "merge_key_producer": "knolive oils",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Vieiru Ecológico (DOP Gata-Hurdes)",
+   "producer": "Almazara As Pontis",
+   "varieties": [
+    "Manzanilla Cacereña"
+   ],
+   "origin": "Eljas, Cáceres · España",
+   "award": "Variedades Minoritarias · Mejor Manzanilla Cacereña del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Manzanilla Cacereña del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "vieiru ecologico dop gata hurdes",
+   "merge_key_producer": "almazara as pontis",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Mas Fuertes",
+   "producer": "Mas Fuertes Products",
+   "varieties": [
+    "Argudell"
+   ],
+   "origin": "La Bisbal d’Empordà, Girona · España",
+   "award": "Variedades Minoritarias · Mejor Argudell del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Argudell del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "mas fuertes",
+   "merge_key_producer": "mas fuertes products",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Oli Oli Arroniz",
+   "producer": "Oli Oli Biodinámico, S.L.",
+   "varieties": [
+    "Arróniz"
+   ],
+   "origin": "Requena, Valencia · España",
+   "award": "Variedades Minoritarias · Mejor Arróniz del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Arróniz del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oli oli arroniz",
+   "merge_key_producer": "oli oli biodinamico",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Invicto AOVE Arbosana",
+   "producer": "Invicto AOVE, S.L.",
+   "varieties": [],
+   "origin": "Bailén, Jaén · España",
+   "award": "Mejor Diseño de Packaging · Puesto 1",
+   "category": "Mejor Diseño de Packaging",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "invicto aove arbosana",
+   "merge_key_producer": "invicto aove",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Óleo Olivia",
+   "producer": "NaturAg Enterprises, S.L.",
+   "varieties": [],
+   "origin": "Lobón, Badajoz · España",
+   "award": "Mejor Diseño de Packaging · Puesto 2",
+   "category": "Mejor Diseño de Packaging",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oleo olivia",
+   "merge_key_producer": "naturag enterprises",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Oleum Laguna de Blas",
+   "producer": "Oleum Laguna, S.L.",
+   "varieties": [],
+   "origin": "Villaconejos, Madrid · España",
+   "award": "Mejor Diseño de Packaging · Puesto 3",
+   "category": "Mejor Diseño de Packaging",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oleum laguna de blas",
+   "merge_key_producer": "oleum laguna",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Azeite Porca de Murça Cobrançosa",
+   "producer": "Cooperativa dos Olivicultores de Murça",
+   "varieties": [],
+   "origin": "Cobrançosa · Portugal · Portugal",
+   "award": "Mejor AOVE no español · Puesto 1",
+   "category": "Mejor AOVE no español",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "azeite porca de murca cobrancosa",
+   "merge_key_producer": "dos olivicultores murca",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "Azeite Porca de Murça Biológico",
+   "producer": "Cooperativa dos Olivicultores de Murça",
+   "varieties": [],
+   "origin": "Portugal · Portugal",
+   "award": "Mejor AOVE no español · Puesto 2",
+   "category": "Mejor AOVE no español",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "azeite porca de murca biologico",
+   "merge_key_producer": "dos olivicultores murca",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "brand": "C Bio Jaoude",
+   "producer": "Charbel Abou Jaoude",
+   "varieties": [],
+   "origin": "Líbano · Líbano",
+   "award": "Mejor AOVE no español · Puesto 3",
+   "category": "Mejor AOVE no español",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "c bio jaoude",
+   "merge_key_producer": "charbel abou jaoude",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Knolive Epicure",
+   "producer": "Knolive Oils, S.L.",
+   "varieties": [],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 1 (Campeón)",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 1 (Campeón)",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "knolive epicure",
+   "merge_key_producer": "knolive oils",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Al Alma · Hojiblanca Eco",
+   "producer": "Al Alma del Olivo, S.L.",
+   "varieties": [
+    "Hojiblanca ecológico"
+   ],
+   "origin": "La Guardia, Toledo · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 2",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "al alma hojiblanca eco",
+   "merge_key_producer": "al alma olivo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Señorío de Camarasa",
+   "producer": "SCA Santa Isabel",
+   "varieties": [],
+   "origin": "Torres, Jaén · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 3",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "senorio de camarasa",
+   "merge_key_producer": "santa isabel",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Señorío de Camarasa",
+   "producer": "SCA Santa Isabel",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Torres, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual del Mundo · Puesto 1",
+   "category": "Toro Bravo · Mejor Picual del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "senorio de camarasa",
+   "merge_key_producer": "santa isabel",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Oro de Cánava",
+   "producer": "SCA Nuestra Señora de los Remedios",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Jimena, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual del Mundo · Puesto 2",
+   "category": "Toro Bravo · Mejor Picual del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oro de canava",
+   "merge_key_producer": "nuestra senora remedios",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Jabalcuz Gran Selección",
+   "producer": "S.C.A. Sierra de la Pandera",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Los Villares, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual del Mundo · Puesto 3",
+   "category": "Toro Bravo · Mejor Picual del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "jabalcuz gran seleccion",
+   "merge_key_producer": "sierra pandera",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Al Alma · Hojiblanca Eco",
+   "producer": "Al Alma del Olivo, S.L.",
+   "varieties": [
+    "Hojiblanca ecológico"
+   ],
+   "origin": "La Guardia, Toledo · España",
+   "award": "Mejor AOVE Ecológico del Mundo · Puesto 1",
+   "category": "Mejor AOVE Ecológico del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "al alma hojiblanca eco",
+   "merge_key_producer": "al alma olivo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "García de la Cruz",
+   "producer": "Aceites García de la Cruz, S.L.",
+   "varieties": [],
+   "origin": "Madridejos, Toledo · España",
+   "award": "Mejor AOVE Ecológico del Mundo · Puesto 2",
+   "category": "Mejor AOVE Ecológico del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "garcia de la cruz",
+   "merge_key_producer": "aceites garcia cruz",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Puerta de las Villas (Picual Ecológico)",
+   "producer": "S.C.A. San Vicente",
+   "varieties": [
+    "Picual ecológico"
+   ],
+   "origin": "Mogón, Jaén · España",
+   "award": "Mejor AOVE Ecológico del Mundo · Puesto 3",
+   "category": "Mejor AOVE Ecológico del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "puerta de las villas picual ecologico",
+   "merge_key_producer": "san vicente",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Dehesa El Molinillo",
+   "producer": "Nortia Agricultural S.A.",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Retuerta del Bullaque, Ciudad Real · España",
+   "award": "Mejor Empeltre del Mundo · Puesto 1",
+   "category": "Mejor Empeltre del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "dehesa el molinillo",
+   "merge_key_producer": "nortia agricultural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Al Alma · Cornicabra",
+   "producer": "Al Alma del Olivo, S.L.",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "La Guardia, Toledo · España",
+   "award": "Mejor Cornicabra del Mundo · Puesto 1",
+   "category": "Mejor Cornicabra del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "al alma cornicabra",
+   "merge_key_producer": "al alma olivo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Dehesa de Almodóvar",
+   "producer": "Coop. Virgen del Carmen Covicar",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Almodóvar del Campo, Ciudad Real · España",
+   "award": "Mejor Cornicabra del Mundo · Puesto 2",
+   "category": "Mejor Cornicabra del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "dehesa de almodovar",
+   "merge_key_producer": "virgen carmen covicar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Reserva de Familia Ecológico",
+   "producer": "Nortia Agricultural S.A.",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Retuerta del Bullaque, Ciudad Real · España",
+   "award": "Mejor Cornicabra del Mundo · Puesto 3",
+   "category": "Mejor Cornicabra del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "reserva de familia ecologico",
+   "merge_key_producer": "nortia agricultural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Knolive Epicure",
+   "producer": "Knolive Oils, S.L.",
+   "varieties": [],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Mejor Coupage · Autor del Mundo · Puesto 1",
+   "category": "Mejor Coupage · Autor del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "knolive epicure",
+   "merge_key_producer": "knolive oils",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Monteoliva Oro Coupage",
+   "producer": "Cooperativa Olivarera Virgen de la Sierra de Cabra S.C.A.",
+   "varieties": [],
+   "origin": "Cabra, Córdoba · España",
+   "award": "Mejor Coupage · Autor del Mundo · Puesto 2",
+   "category": "Mejor Coupage · Autor del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "monteoliva oro coupage",
+   "merge_key_producer": "olivarera virgen sierra cabra",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Un Olivo por la Paz",
+   "producer": "Oli Oli-Biodinámico SL",
+   "varieties": [],
+   "origin": "Requena, Valencia · España",
+   "award": "Series Limitadas · Pequeños Productores · Puesto 1",
+   "category": "Series Limitadas · Pequeños Productores",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "un olivo por la paz",
+   "merge_key_producer": "oli oli biodinamico",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Oro Picual",
+   "producer": "Familia Criado Melero",
+   "varieties": [],
+   "origin": "Arjona, Jaén · España",
+   "award": "Series Limitadas · Pequeños Productores · Puesto 2",
+   "category": "Series Limitadas · Pequeños Productores",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oro picual",
+   "merge_key_producer": "familia criado melero",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Oli Oli",
+   "producer": "Oli Oli-Biodinámico SL",
+   "varieties": [],
+   "origin": "Requena, Valencia · España",
+   "award": "Series Limitadas · Pequeños Productores · Puesto 3",
+   "category": "Series Limitadas · Pequeños Productores",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oli oli",
+   "merge_key_producer": "oli oli biodinamico",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Supremo Royal",
+   "producer": "Aceite Supremo SL (VM Royal)",
+   "varieties": [
+    "Royal"
+   ],
+   "origin": "Jaén, Jaén · España",
+   "award": "Variedades Minoritarias · Mejor Royal del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Royal del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "supremo royal",
+   "merge_key_producer": "aceite supremo vm royal",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Monovarietalis Verdial",
+   "producer": "Aceites Lis SL",
+   "varieties": [
+    "Verdial"
+   ],
+   "origin": "La Almunia de Doña Godina, Zaragoza · España",
+   "award": "Variedades Minoritarias · Mejor Verdial del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Verdial del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "monovarietalis verdial",
+   "merge_key_producer": "aceites lis",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Fuente Ribera",
+   "producer": "Manuel Molina Muñoz e Hijos SL",
+   "varieties": [
+    "Picudo"
+   ],
+   "origin": "Almedinilla, Córdoba · España",
+   "award": "Variedades Minoritarias · Mejor Picudo del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Picudo del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "fuente ribera",
+   "merge_key_producer": "manuel molina munoz e hijos",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Knolive Picudo",
+   "producer": "Knolive Oils, S.L.",
+   "varieties": [
+    "Picudo"
+   ],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Variedades Minoritarias · Mejor Picudo del Mundo · Puesto 2",
+   "category": "Variedades Minoritarias · Mejor Picudo del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "knolive picudo",
+   "merge_key_producer": "knolive oils",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Vieiru Ecológico DOP Gata-Hurdes",
+   "producer": "Almazara As Pontis · Agropecuaria Carrasco, S.L.",
+   "varieties": [
+    "Manzanilla Cacereña"
+   ],
+   "origin": "Eljas, Cáceres · España",
+   "award": "Variedades Minoritarias · Mejor Manzanilla Cacereña del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Manzanilla Cacereña del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "vieiru ecologico dop gata hurdes",
+   "merge_key_producer": "almazara as pontis agropecuaria carrasco",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Oli Oli",
+   "producer": "Oli Oli-Biodinámico SL",
+   "varieties": [
+    "Arróniz"
+   ],
+   "origin": "Requena, Valencia · España",
+   "award": "Variedades Minoritarias · Mejor Arróniz del Mundo · Puesto 1",
+   "category": "Variedades Minoritarias · Mejor Arróniz del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oli oli",
+   "merge_key_producer": "oli oli biodinamico",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Luz del Olivar",
+   "producer": "Olivasur Natural, S.L.",
+   "varieties": [
+    "El Porrosillo"
+   ],
+   "origin": "Arquillos, Jaén · España",
+   "award": "Mejor Packaging del Mundo · Puesto 1",
+   "category": "Mejor Packaging del Mundo",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "luz del olivar",
+   "merge_key_producer": "olivasur natural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Monilo Alfonso",
+   "producer": "Florentino Alfonso Casas",
+   "varieties": [],
+   "origin": "Belchite, Zaragoza · España",
+   "award": "Mejor Packaging del Mundo · Puesto 2",
+   "category": "Mejor Packaging del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "monilo alfonso",
+   "merge_key_producer": "florentino alfonso casas",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Suerte de Ariza",
+   "producer": "Suerte de Ariza, S.L.",
+   "varieties": [],
+   "origin": "Carmona, Sevilla · España",
+   "award": "Mejor Packaging del Mundo · Puesto 3",
+   "category": "Mejor Packaging del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "suerte de ariza",
+   "merge_key_producer": "suerte ariza",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "Rincón de la Subbética (DOP Priego de Córdoba)",
+   "producer": "Almazaras de la Subbética",
+   "varieties": [],
+   "origin": "Carcabuey, Córdoba · España",
+   "award": "Mayor Impacto Social · Puesto 1",
+   "category": "Mayor Impacto Social",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "rincon de la subbetica dop priego de cordoba",
+   "merge_key_producer": "almazaras subbetica",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2025",
+   "brand": "4.Oleum",
+   "producer": "Sancho Solar, SL",
+   "varieties": [],
+   "origin": "Torrecilla de Alcañiz, Teruel · España",
+   "award": "Mejor Proyecto de Producción Sostenible · Puesto 1",
+   "category": "Mejor Proyecto de Producción Sostenible",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "4 oleum",
+   "merge_key_producer": "sancho solar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Mas Montseny",
+   "producer": null,
+   "varieties": [],
+   "origin": "El Morell, Tarragona · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 1 (Campeón)",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 1 (Campeón)",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "mas montseny",
+   "merge_key_producer": "mas montseny",
+   "notes": "producer no mostrado en la web (brand es persona/empresa)"
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Oleum Laguna",
+   "producer": "Oleum Laguna, S.L.",
+   "varieties": [],
+   "origin": "Villaconejos, Madrid · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 2",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oleum laguna",
+   "merge_key_producer": "oleum laguna",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Almazaras de la Subbética",
+   "producer": "Almazaras de la Subbética",
+   "varieties": [],
+   "origin": "Carcabuey, Córdoba · España",
+   "award": "AOVE World Champion · Mejor AOVE del Mundo · Puesto 3",
+   "category": "AOVE World Champion · Mejor AOVE del Mundo",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "almazaras de la subbetica",
+   "merge_key_producer": "almazaras subbetica",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Knolive Oils",
+   "producer": "Knolive Oils, S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Toro Bravo · Mejor Picual · Puesto 1",
+   "category": "Toro Bravo · Mejor Picual",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "knolive oils",
+   "merge_key_producer": "knolive oils",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Santísimo Cristo de la Misericordia",
+   "producer": "Santísimo Cristo de la Misericordia S.C.A.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Jódar, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual · Puesto 2",
+   "category": "Toro Bravo · Mejor Picual",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "santisimo cristo de la misericordia",
+   "merge_key_producer": "santisimo cristo misericordia",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "S.C.A. Sierra de la Pandera",
+   "producer": "S.C.A. Sierra de la Pandera",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": "Los Villares, Jaén · España",
+   "award": "Toro Bravo · Mejor Picual · Puesto 3",
+   "category": "Toro Bravo · Mejor Picual",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "s c a sierra de la pandera",
+   "merge_key_producer": "sierra pandera",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Fuente del Rey",
+   "producer": "Muela - Olives, S.L.",
+   "varieties": [],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Mejor AOVE Ecológico · Puesto 1",
+   "category": "Mejor AOVE Ecológico",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "fuente del rey",
+   "merge_key_producer": "muela olives",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Almalma del Olivo",
+   "producer": "Almalma del Olivo S.L.",
+   "varieties": [],
+   "origin": "Alcorcón, Madrid · España",
+   "award": "Mejor AOVE Ecológico · Puesto 2",
+   "category": "Mejor AOVE Ecológico",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "almalma del olivo",
+   "merge_key_producer": "almalma olivo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Almazaras de la Subbética",
+   "producer": "Almazaras de la Subbética",
+   "varieties": [],
+   "origin": "Carcabuey, Córdoba · España",
+   "award": "Mejor AOVE Ecológico · Puesto 3",
+   "category": "Mejor AOVE Ecológico",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "almazaras de la subbetica",
+   "merge_key_producer": "almazaras subbetica",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Apadrina un Olivo",
+   "producer": "Apadrinaunolivo.org",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Oliete, Teruel · España",
+   "award": "Empeltre Aragón · Puesto 1",
+   "category": "Empeltre Aragón",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "apadrina un olivo",
+   "merge_key_producer": "apadrinaunolivo org",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Mas dels Castellans",
+   "producer": "Mas dels Castellans S.C.",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Calaceite, Teruel · España",
+   "award": "Empeltre Aragón · Puesto 2",
+   "category": "Empeltre Aragón",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "mas dels castellans",
+   "merge_key_producer": "mas dels castellans s c",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Sancho Solar",
+   "producer": "Sancho Solar, S.L.",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": "Torrecilla de Alcañiz, Teruel · España",
+   "award": "Empeltre Aragón · Puesto 3",
+   "category": "Empeltre Aragón",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "sancho solar",
+   "merge_key_producer": "sancho solar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Almalma del Olivo",
+   "producer": "Almalma del Olivo S.L.",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Alcorcón, Madrid · España",
+   "award": "Cornicabra Castilla-La Mancha · Puesto 1",
+   "category": "Cornicabra Castilla-La Mancha",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "almalma del olivo",
+   "merge_key_producer": "almalma olivo",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Nortia Agricultural",
+   "producer": "Nortia Agricultural S.A.",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Retuerta del Bullaque, Ciudad Real · España",
+   "award": "Cornicabra Castilla-La Mancha · Puesto 2",
+   "category": "Cornicabra Castilla-La Mancha",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "nortia agricultural",
+   "merge_key_producer": "nortia agricultural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "El Progreso",
+   "producer": "El Progreso Sdad. Coop. de CLM",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": "Villarrubia de los Ojos, Ciudad Real · España",
+   "award": "Cornicabra Castilla-La Mancha · Puesto 3",
+   "category": "Cornicabra Castilla-La Mancha",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "el progreso",
+   "merge_key_producer": "progreso",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Oleum Laguna",
+   "producer": "Oleum Laguna, S.L.",
+   "varieties": [],
+   "origin": "Villaconejos, Madrid · España",
+   "award": "Coupage · Autor · Puesto 1",
+   "category": "Coupage · Autor",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "oleum laguna",
+   "merge_key_producer": "oleum laguna",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Muela - Olives",
+   "producer": "Muela - Olives, S.L.",
+   "varieties": [],
+   "origin": "Priego de Córdoba, Córdoba · España",
+   "award": "Coupage · Autor · Puesto 2",
+   "category": "Coupage · Autor",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "muela olives",
+   "merge_key_producer": "muela olives",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Mas dels Castellans",
+   "producer": "Mas dels Castellans S.C.",
+   "varieties": [],
+   "origin": "Calaceite, Teruel · España",
+   "award": "Coupage · Autor · Puesto 3",
+   "category": "Coupage · Autor",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "mas dels castellans",
+   "merge_key_producer": "mas dels castellans s c",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Olivasur Natural",
+   "producer": "Olivasur Natural S.L.",
+   "varieties": [],
+   "origin": "El Porrosillo, Jaén · España",
+   "award": "Series Limitadas · Puesto 1",
+   "category": "Series Limitadas",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "olivasur natural",
+   "merge_key_producer": "olivasur natural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Javier Esteban Carbonell",
+   "producer": null,
+   "varieties": [],
+   "origin": "Alloza, Teruel · España",
+   "award": "Series Limitadas · Puesto 2",
+   "category": "Series Limitadas",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "javier esteban carbonell",
+   "merge_key_producer": "javier esteban carbonell",
+   "notes": "producer no mostrado en la web (brand es persona/empresa)"
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Sancho Solar",
+   "producer": "Sancho Solar, S.L.",
+   "varieties": [],
+   "origin": "Torrecilla de Alcañiz, Teruel · España",
+   "award": "Series Limitadas · Puesto 3",
+   "category": "Series Limitadas",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "sancho solar",
+   "merge_key_producer": "sancho solar",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "LOA 77",
+   "producer": "Oleum Laguna, S.L.",
+   "varieties": [],
+   "origin": "Villaconejos, Madrid · España",
+   "award": "Packaging · Puesto 1",
+   "category": "Packaging",
+   "rank": "Puesto 1",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "loa 77",
+   "merge_key_producer": "oleum laguna",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Luz del Olivar",
+   "producer": "Olivasur Natural S.L.",
+   "varieties": [],
+   "origin": "El Porrosillo, Jaén · España",
+   "award": "Packaging · Puesto 2",
+   "category": "Packaging",
+   "rank": "Puesto 2",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "luz del olivar",
+   "merge_key_producer": "olivasur natural",
+   "notes": null
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2024",
+   "brand": "Goldis",
+   "producer": "Aceites Lis",
+   "varieties": [],
+   "origin": "La Almunia de Doña Godina, Zaragoza · España",
+   "award": "Packaging · Puesto 3",
+   "category": "Packaging",
+   "rank": "Puesto 3",
+   "source_url": "https://aoveworldcup.com/palmares",
+   "merge_key_brand": "goldis",
+   "merge_key_producer": "aceites lis",
+   "notes": null
+  }
+ ],
+ "extra": [
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "award": "Menciones especiales (personas, no aceites)",
+   "text": "Trayectoria Empresarial y Defensa de la Salud: Aurelio Espinosa López · Encomienda de Cervera S.L.",
+   "source_url": "https://aoveworldcup.com/palmares"
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "award": "Menciones especiales (personas, no aceites)",
+   "text": "Excelencia Científico-Técnica y Cultura del AOVE: María Dolores Jaén Cañadas",
+   "source_url": "https://aoveworldcup.com/palmares"
+  },
+  {
+   "list": "AOVE World Cup",
+   "edition": "2026",
+   "award": "Menciones especiales (personas, no aceites)",
+   "text": "Espíritu Emprendedor y Pasión por el Olivar: Tomás-Isidro Madrid Fuentes · Al Alma del Olivo, S.L.",
+   "source_url": "https://aoveworldcup.com/palmares"
+  }
+ ]
+}

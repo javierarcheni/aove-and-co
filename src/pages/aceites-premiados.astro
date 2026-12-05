@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import PremiosPage from '../components/PremiosPage.astro'
+import { pathFor } from '../i18n/config'
+import { t } from '../i18n/ui'
+
+const lang = 'es'
+---
+
+<BaseLayout
+	title={t(lang, 'meta.premios.title')}
+	description={t(lang, 'meta.premios.description')}
+	ruta={pathFor('premios', lang)}
+>
+	<Navbar />
+	<PremiosPage lang={lang} />
+	<Footer />
+</BaseLayout>

@@ -6,6 +6,8 @@ const lang = getLangFromUrl(Astro.url)
 const tr = useTranslations(lang)
 const olivaPath = pathFor('oliva', lang)
 const encuentrosPath = pathFor('encuentros', lang)
+const premiosPath = pathFor('premios', lang)
+const historiasPath = pathFor('historias', lang)
 ---
 
 <footer class="border-t border-white/10">
@@ -39,6 +41,16 @@ const encuentrosPath = pathFor('encuentros', lang)
 		>
 			<a href={encuentrosPath} class="text-cream-300 hover:text-brand-300"
 				>{tr('nav.encuentros')}</a
+			>
+			<a
+				href={premiosPath}
+				data-track="cta_footer_premios"
+				class="text-cream-300 hover:text-brand-300">{tr('footer.premios')}</a
+			>
+			<a
+				href={historiasPath}
+				data-track="cta_footer_historias"
+				class="text-cream-300 hover:text-brand-300">{tr('footer.historias')}</a
 			>
 			<a href={olivaPath} class="text-brand-300 hover:text-brand-400"
 				>Oli va! · 2027</a

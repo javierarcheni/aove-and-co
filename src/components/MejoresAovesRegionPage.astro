@@ -1,0 +1,420 @@
+---
+import type { Lang, PageId } from '../i18n/config'
+import { pathFor } from '../i18n/config'
+import { useTranslations } from '../i18n/ui'
+import type { HistoriaRegionContent } from '../data/historias'
+import {
+	entradas,
+	sourceEsao,
+	sourceEvooleum,
+	sourceAoveWorldCup,
+	sourceMarioSolinas,
+	extracted,
+	positionKey
+} from '../data/premios'
+import { agruparEntradas } from '../data/historias-data'
+import HistoriaAoveItem from './HistoriaAoveItem.astro'
+
+type Props = {
+	lang: Lang
+	pageId: PageId
+	region: string
+	copy: HistoriaRegionContent
+}
+
+const { lang, pageId, region, copy } = Astro.props
+const tr = useTranslations(lang)
+
+const homePath = pathFor('home', lang)
+const historiasPath = pathFor('historias', lang)
+const guidePath = pathFor('premios', lang)
+const encuentrosPath = pathFor('encuentros', lang)
+const olivePath = pathFor('oliva', lang)
+const currentPath = pathFor(pageId, lang)
+
+const cv = agruparEntradas(
+	entradas.filter(
+		(entrada) =>
+			entrada.region === region &&
+			entrada.lista !== 'wboo' &&
+			entrada.lista !== 'flos-olei'
+	)
+)
+
+const first = cv.filter(
+	(grupo) =>
+		grupo.premios.some(
+			(premio) => positionKey(premio) === 'first'
+		) || grupo.awoPuesto === 1
+)
+const firstSet = new Set(first)
+
+const secondThird = cv.filter(
+	(grupo) =>
+		!firstSet.has(grupo) &&
+		(grupo.premios.some((premio) =>
+			['second', 'third', 'exaequo'].includes(
+				positionKey(premio)
+			)
+		) ||
+			grupo.awoPuesto === 2 ||
+			grupo.awoPuesto === 3)
+)
+const podiumSet = new Set([...first, ...secondThird])
+
+const finalists = cv.filter(
+	(grupo) =>
+		!podiumSet.has(grupo) &&
+		grupo.premios.some(
+			(premio) => positionKey(premio) === 'finalist'
+		)
+)
+const awardedSet = new Set([...first, ...secondThird, ...finalists])
+const others = cv.filter((grupo) => !awardedSet.has(grupo))
+
+const awardedCount =
+	first.length + secondThird.length + finalists.length
+const podiumCount = first.length + secondThird.length
+const compactSecond = secondThird.length > 6
+
+function counted(values: string[]) {
+	const counts = new Map<string, number>()
+	for (const value of values) {
+		if (!value) continue
+		counts.set(value, (counts.get(value) ?? 0) + 1)
+	}
+	return [...counts.entries()].sort(
+		(a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es')
+	)
+}
+
+const topVarieties = counted(
+	cv
+		.flatMap((grupo) => grupo.variedades)
+		.filter((variety) => !/^(coupage|blend)$/i.test(variety))
+).slice(0, 12)
+
+const dateFormatter = new Intl.DateTimeFormat(
+	lang === 'es' ? 'es-ES' : 'en-GB',
+	{ day: 'numeric', month: 'long', year: 'numeric' }
+)
+const lastUpdate = dateFormatter.format(
+	new Date(`${extracted}T00:00:00`)
+)
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Article',
+			headline: copy.h1,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			dateModified: extracted,
+			author: {
+				'@type': 'Organization',
+				name: 'AOVE & Co'
+			},
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com'
+			},
+			mainEntityOfPage: `https://aoveyco.com${currentPath}`,
+			about: {
+				'@type': 'Thing',
+				name: copy.about
+			}
+		},
+		{
+			'@type': 'ItemList',
+			name: copy.h1,
+			numberOfItems: cv.length,
+			itemListElement: cv.map((grupo, index) => ({
+				'@type': 'ListItem',
+				position: index + 1,
+				name: grupo.nombre,
+				url:
+					grupo.entradas.find((entrada) => entrada.fichaUrl)
+						?.fichaUrl ??
+					grupo.entradas[0]?.fuenteUrl
+			}))
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: copy.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.q,
+				acceptedAnswer: {
+					'@type': 'Answer',
+					text: item.a
+				}
+			}))
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{
+					'@type': 'ListItem',
+					position: 1,
+					name: copy.breadcrumbHome,
+					item: `https://aoveyco.com${homePath}`
+				},
+				{
+					'@type': 'ListItem',
+					position: 2,
+					name: copy.breadcrumbHistorias,
+					item: `https://aoveyco.com${historiasPath}`
+				},
+				{
+					'@type': 'ListItem',
+					position: 3,
+					name: copy.breadcrumbCurrent,
+					item: `https://aoveyco.com${currentPath}`
+				}
+			]
+		}
+	]
+}
+---
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6 md:py-16">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<a href={historiasPath} class="hover:text-brand-300">{copy.breadcrumbHistorias}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+
+			<p class="mt-8 text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.eyebrow}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl"
+			>
+				{copy.h1}
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+
+			<div class="mt-8 grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4">
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">{cv.length}</p>
+					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.stats.references}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">{awardedCount}</p>
+					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.stats.awarded}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">{finalists.length}</p>
+					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.stats.finalists}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">{podiumCount}</p>
+					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.stats.podiums}
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto grid max-w-5xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.1fr_0.9fr]">
+			<div class="space-y-4 leading-relaxed text-cream-100">
+				{copy.intro.map((paragraph) => <p>{paragraph}</p>)}
+			</div>
+			<aside class="rounded-3xl border border-brand-400/20 bg-ink-800 p-6">
+				<h2 class="font-display text-xl font-bold">{copy.methodologyTitle}</h2>
+				<div class="mt-4 space-y-3 text-sm leading-relaxed text-cream-300">
+					{copy.methodology.map((paragraph) => <p>{paragraph}</p>)}
+				</div>
+				<div class="mt-5 border-t border-white/10 pt-4">
+					<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.sourcesTitle}
+					</p>
+					<ul class="mt-2 space-y-1.5 text-sm">
+						<li>
+							<a
+								href={sourceEsao}
+								target="_blank"
+								rel="noopener"
+								class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+							>
+								{copy.sources.esao} ↗
+							</a>
+						</li>
+						<li>
+							<a
+								href={sourceAoveWorldCup}
+								target="_blank"
+								rel="noopener"
+								class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+							>
+								{copy.sources.awo} ↗
+							</a>
+						</li>
+						<li>
+							<a
+								href={sourceEvooleum}
+								target="_blank"
+								rel="noopener"
+								class="text-cream-500 underline decoration-white/20 underline-offset-4 hover:text-brand-300"
+							>
+								{copy.sources.evooleum} ↗
+							</a>
+						</li>
+						<li>
+							<a
+								href={sourceMarioSolinas}
+								target="_blank"
+								rel="noopener"
+								class="text-cream-500 underline decoration-white/20 underline-offset-4 hover:text-brand-300"
+							>
+								{copy.sources.mario} ↗
+							</a>
+						</li>
+					</ul>
+					<p class="mt-3 text-[11px] text-cream-500">
+						{copy.updated}: {lastUpdate}.
+					</p>
+				</div>
+			</aside>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.sectionFirstTitle}</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.sectionFirstText}</p>
+			<div class="mt-8 grid gap-4 md:grid-cols-2">
+				{first.map((grupo) => (
+					<HistoriaAoveItem grupo={grupo} lang={lang} />
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.sectionSecondTitle}</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.sectionSecondText}</p>
+			{compactSecond ? (
+				<div class="mt-8">
+					{secondThird.map((grupo) => (
+						<HistoriaAoveItem grupo={grupo} lang={lang} compact />
+					))}
+				</div>
+			) : (
+				<div class="mt-8 grid gap-4 md:grid-cols-2">
+					{secondThird.map((grupo) => (
+						<HistoriaAoveItem grupo={grupo} lang={lang} />
+					))}
+				</div>
+			)}
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.sectionFinalistsTitle}</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.sectionFinalistsText}</p>
+			<div class="mt-8">
+				{finalists.map((grupo) => (
+					<HistoriaAoveItem grupo={grupo} lang={lang} compact />
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.sectionOthersTitle}</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.sectionOthersText}</p>
+			<div class="mt-8">
+				{others.map((grupo) => (
+					<HistoriaAoveItem grupo={grupo} lang={lang} compact />
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto grid max-w-5xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2">
+			<div>
+				<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.sectionVarietiesTitle}</h2>
+				<p class="mt-3 leading-relaxed text-cream-300">{copy.sectionVarietiesText}</p>
+				<div class="mt-5 flex flex-wrap gap-2">
+					{topVarieties.map(([variety, count]) => (
+						<span class="rounded-full border border-white/10 bg-ink-800 px-3 py-1.5 text-xs text-cream-300">
+							{variety} <span class="text-cream-500">· {count}</span>
+						</span>
+					))}
+				</div>
+			</div>
+			<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+				<h2 class="font-display text-xl font-bold">{copy.sectionReadTitle}</h2>
+				<p class="mt-3 leading-relaxed text-cream-300">{copy.sectionReadText}</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
+			<div class="mt-8 space-y-6">
+				{copy.faq.map((item) => (
+					<div>
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.q}</h3>
+						<p class="mt-2 leading-relaxed text-cream-300">{item.a}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 text-center sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.ctaTitle}</h2>
+			<p class="mx-auto mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.ctaText}</p>
+			<div class="mt-6 flex flex-wrap justify-center gap-3">
+				<a
+					href={guidePath}
+					data-track="cta_historia_cv_guia"
+					class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.guideCta} →
+				</a>
+				<a
+					href={encuentrosPath}
+					data-track="cta_historia_cv_encuentros"
+					class="rounded-full border border-brand-400/40 px-5 py-2.5 text-sm font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
+				>
+					{copy.encuentrosCta}
+				</a>
+				<a
+					href={olivePath}
+					data-track="cta_historia_cv_oliva"
+					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.oliveCta}
+				</a>
+			</div>
+		</div>
+	</section>
+</main>

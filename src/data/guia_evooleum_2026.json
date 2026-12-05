@@ -1,0 +1,1931 @@
+{
+  "guide": "EVOOLEUM",
+  "edition": "EVOOLEUM Awards 2026 (11th edition), campaign 2025/26",
+  "extracted_at": "2026-12-05",
+  "sources": [
+    "https://www.evooleum.com/evooleum-top100/",
+    "https://www.evooleum.com/top20/",
+    "https://www.evooleum.com/mejor-de-cada-categoria/",
+    "https://www.mercacei.com/noticia/65010/actualidad/evooleum-desvela-los-100-mejores-aoves-del-mundo-de-la-campana-2025/26.html"
+  ],
+  "notes": [
+    "TOP100 and TOP20 scores/countries/companies extracted from the official EVOOLEUM site DOM (verified live on extraction date).",
+    "Varieties and awards come from the official \"Mejor de cada categoria\" tables; only award winners have an official variety there. For all other oils varieties is [] (the EVOOLEUM site does not publish per-oil variety outside the winners tables).",
+    "merge_key_brand / merge_key_producer are normalized keys (lowercase, no accents, legal suffixes stripped on producer) to join with the ESAO guide JSON.",
+    "Country given in English; original site shows Spanish names."
+  ],
+  "top100": [
+    {
+      "brand": "ACCADEMIA OLEARIA GRAN RISERVA FRUTTATO VERDE",
+      "company": "ACCADEMIA OLEARIA, S.r.l.",
+      "varieties": [],
+      "country": "Italy",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.accademiaolearia.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/01_accademia-olearia-gran-riserva-fruttato-verde.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "accademia olearia gran riserva fruttato verde",
+      "merge_key_producer": "accademia olearia"
+    },
+    {
+      "brand": "ACEITES NAVARRO GARCÍA PICUAL",
+      "company": "ACEITES NAVARRO GARCÍA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.aceitesnavarrogarcia.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/02_aceites-navarro-garcia-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "aceites navarro garcia picual",
+      "merge_key_producer": "navarro garcia"
+    },
+    {
+      "brand": "AL ALMA DEL OLIVO HOJIBLANCA ECOLÓGICO",
+      "company": "AL ALMA DEL OLIVO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.alalmadelolivo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/03_al-alma-del-olivo-hojiblanca-ecologico.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "al alma del olivo hojiblanca ecologico",
+      "merge_key_producer": "al alma olivo"
+    },
+    {
+      "brand": "ALMAZARAS DE LA SUBBÉTICA BIO",
+      "company": "ALMAZARAS DE LA SUBBÉTICA, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.almazarasdelasubbetica.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/04_almazaras-de-la-subbetica-bio.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "almazaras de la subbetica bio",
+      "merge_key_producer": "almazaras subbetica"
+    },
+    {
+      "brand": "ARTAJO 10 ARBEQUINA BIO",
+      "company": "S. AGROEBRO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.artajo.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/05_artajo-10-arbequina-bio.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "artajo 10 arbequina bio",
+      "merge_key_producer": "s agroebro"
+    },
+    {
+      "brand": "ARTAJO 10 COUPAGE BIO",
+      "company": "S. AGROEBRO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.artajo.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/06_artajo-10-coupage-bio.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "artajo 10 coupage bio",
+      "merge_key_producer": "s agroebro"
+    },
+    {
+      "brand": "AZEITE SABIÁ ARBEQUINA",
+      "company": "FAZENDAS DO AZEITE SABIÁ, Ltda.",
+      "varieties": [],
+      "country": "Brazil",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.azeitesabia.com.br/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/07_azeite-sabia-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "azeite sabia arbequina",
+      "merge_key_producer": "fazendas do azeite sabia"
+    },
+    {
+      "brand": "AZEITE SABIÁ BLEND DE TERROIR",
+      "company": "FAZENDAS DO AZEITE SABIÁ, Ltda.",
+      "varieties": [],
+      "country": "Brazil",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.azeitesabia.com.br/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/08_azeite-sabia-blend-de-terroir.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "azeite sabia blend de terroir",
+      "merge_key_producer": "fazendas do azeite sabia"
+    },
+    {
+      "brand": "BIKURIM SIERRA LAS VILLAS",
+      "company": "S.C.A. SAN FRANCISCO",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.sierralasvillas.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/09_bikurim-sierra-las-villas.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "bikurim sierra las villas",
+      "merge_key_producer": "san francisco"
+    },
+    {
+      "brand": "BRAVOLEUM SELECCIÓN ESPECIAL ACEITES HACIENDA EL PALO-VARIEDAD PICUAL",
+      "company": "ACEITES HACIENDA EL PALO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.bravoleum.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/10_bravoleum-seleccion-especial-aceites-hacienda-el-palo-variedad-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "bravoleum seleccion especial aceites hacienda el palo variedad picual",
+      "merge_key_producer": "hacienda palo"
+    },
+    {
+      "brand": "CAMPOS DE BIATIA LA DAMA ÍBERA EDICIÓN LIMITADA",
+      "company": "S.C.A. OLEÍCOLA BAEZA",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.camposdebaeza.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/11_campos-de-biatia-la-dama-ibera-edicion-limitada.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "campos de biatia la dama ibera edicion limitada",
+      "merge_key_producer": "oleicola baeza"
+    },
+    {
+      "brand": "CIELO Y TIERRA COSECHA TEMPRANA",
+      "company": "CIELO Y TIERRA OLIVE, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.cieloytierraolive.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/12_cielo-y-tierra-cosecha-temprana.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "cielo y tierra cosecha temprana",
+      "merge_key_producer": "cielo tierra olive"
+    },
+    {
+      "brand": "DE RUSTICA ESTATE COLLECTION CORATINA",
+      "company": "DE RUSTICA OLIVE ESTATE",
+      "varieties": [
+        "Coratina"
+      ],
+      "country": "South Africa",
+      "score": 94,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "BEST FROM SOUTH AFRICA / MEJOR DE SUDÁFRICA"
+      ],
+      "producer_url": "http://www.derustica.co.za/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/13_de-rustica-estate-collection-coratina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "de rustica estate collection coratina",
+      "merge_key_producer": "rustica olive estate"
+    },
+    {
+      "brand": "DEHESA EL MOLINILLO CORATINA",
+      "company": "NORTIA AGRICULTURAL, S.A.",
+      "varieties": [
+        "Coratina"
+      ],
+      "country": "Spain",
+      "score": 95,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10"
+      ],
+      "producer_url": "http://www.dehesaelmolinillo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/14_dehesa-el-molinillo-coratina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "dehesa el molinillo coratina",
+      "merge_key_producer": "nortia agricultural"
+    },
+    {
+      "brand": "DEHESA EL MOLINILLO TRADICIÓN CORNICABRA",
+      "company": "NORTIA AGRCULTURAL, S.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.dehesaelmolinillo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/15_dehesa-el-molinillo-tradicion-cornicabra.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "dehesa el molinillo tradicion cornicabra",
+      "merge_key_producer": "nortia agrcultural"
+    },
+    {
+      "brand": "DI MOLFETTTA FRANTOIANI DI CORATINA",
+      "company": "DI MOLFETTA PANTALEO & C., S.n.c.",
+      "varieties": [
+        "Coratina"
+      ],
+      "country": "Italy",
+      "score": 97,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM 2026 ABSOLUTE BEST / MEJOR ABSOLUTO EVOOLEUM 2026",
+        "EVOOLEUM TOP 10",
+        "BEST MONOVARIETAL / MEJOR MONOVARIETAL",
+        "BEST GREEN FRUITY / MEJOR FRUTADO VERDE",
+        "BEST FROM ITALY / MEJOR DE ITALIA",
+        "BEST CORATINA / MEJOR CORATINA"
+      ],
+      "producer_url": "http://www.dimolfettafrantoiani.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/16_di-molfettta-frantoiani-di-coratina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "di molfettta frantoiani di coratina",
+      "merge_key_producer": "di molfetta pantaleo c"
+    },
+    {
+      "brand": "DOMAINE DE PANÉRY ARBÉQUINE",
+      "company": "SAS VINS ET HUILES DE PANERY",
+      "varieties": [
+        "Arbequina"
+      ],
+      "country": "France",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM FRANCE / MEJOR DE FRANCIA"
+      ],
+      "producer_url": "http://www.panery.fr/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/17_domaine-de-panery-arbequine.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "domaine de panery arbequine",
+      "merge_key_producer": "sas vins et huiles panery"
+    },
+    {
+      "brand": "DON GIOACCHINO",
+      "company": "AZIENDA AGRICOLA SABINO LEONE",
+      "varieties": [],
+      "country": "Italy",
+      "score": 94,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.sabinoleone.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/18_don-gioacchino.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "don gioacchino",
+      "merge_key_producer": "sabino leone"
+    },
+    {
+      "brand": "ECOLEUS",
+      "company": "ALMAZARA RIOJANA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.almazarariojana.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/19_ecoleus.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "ecoleus",
+      "merge_key_producer": "almazara riojana"
+    },
+    {
+      "brand": "EL EMPIEDRO",
+      "company": "S.C.A. OLIVARERA LA PURÍSIMA",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.coopurisimapriego.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/20_el-empiedro.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "el empiedro",
+      "merge_key_producer": "olivarera purisima"
+    },
+    {
+      "brand": "EL SANTUARIO DE MÁGINA SELECCIÓN TEMPRANA",
+      "company": "S.C.A. SAN ISIDRO LABRADOR",
+      "varieties": [
+        "Picual"
+      ],
+      "country": "Spain",
+      "score": 95,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "BEST PICUAL / MEJOR PICUAL"
+      ],
+      "producer_url": "http://www.scasanisidro.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/21_el-santuario-de-magina-seleccion-temprana.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "el santuario de magina seleccion temprana",
+      "merge_key_producer": "san isidro labrador"
+    },
+    {
+      "brand": "ELOGIO PREMIUM",
+      "company": "INNOVARTIA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.elogiopremium.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/22_elogio-premium.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "elogio premium",
+      "merge_key_producer": "innovartia"
+    },
+    {
+      "brand": "FIDELCO GOLD ARBEQUINA",
+      "company": "ACEITES DELGADO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.aceitesdelgado.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/23_fidelco-gold-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "fidelco gold arbequina",
+      "merge_key_producer": "delgado"
+    },
+    {
+      "brand": "FINCA BADENES COSECHA TEMPRANA PICUAL",
+      "company": "AIRES DE JAÉN, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.airesdejaen.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/24_finca-badenes-cosecha-temprana-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "finca badenes cosecha temprana picual",
+      "merge_key_producer": "aires jaen"
+    },
+    {
+      "brand": "GALLO BIO SABOR FRUTADO",
+      "company": "GALLO WORLDWIDE",
+      "varieties": [],
+      "country": "Portugal",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.galloportugal.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/25_gallo-bio-sabor-frutado.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "gallo bio sabor frutado",
+      "merge_key_producer": "gallo worldwide"
+    },
+    {
+      "brand": "GALLO RESERVA",
+      "company": "GALLO WORLDWIDE",
+      "varieties": [],
+      "country": "Portugal",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.galloportugal.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/26_gallo-reserva-.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "gallo reserva",
+      "merge_key_producer": "gallo worldwide"
+    },
+    {
+      "brand": "GOYA ORGANICS",
+      "company": "GOYA EN ESPAÑA, S.A.U",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.goyaspain.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/27_goya-organics.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "goya organics",
+      "merge_key_producer": "goya en espana"
+    },
+    {
+      "brand": "GUGLIELMI PIETRA ESSENZIALE",
+      "company": "GUGLIELMI SAVERIO, S.n.c.",
+      "varieties": [],
+      "country": "Italy",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.olioguglielmi.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/28_guglielmi-pietra-essenziale.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "guglielmi pietra essenziale",
+      "merge_key_producer": "guglielmi saverio"
+    },
+    {
+      "brand": "HISPASUR GOLD",
+      "company": "KNOLIVE OILS, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.hispasuraceites.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/29_hispasur-gold.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "hispasur gold",
+      "merge_key_producer": "knolive oils"
+    },
+    {
+      "brand": "JABALCUZ GRAN SELECCIÓN",
+      "company": "S.C.A. SIERRA DE LA PANDERA",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.aovejabalcuz.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/30_jabalcuz-gran-seleccion.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "jabalcuz gran seleccion",
+      "merge_key_producer": "sierra pandera"
+    },
+    {
+      "brand": "JANIROC ARBEQUINA",
+      "company": "EUROALIMENT PAC, S.L.U.",
+      "varieties": [
+        "Arbequina"
+      ],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [
+        "BEST ARBEQUINA / MEJOR ARBEQUINA"
+      ],
+      "producer_url": "http://www.pons1945.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/31_janiroc-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "janiroc arbequina",
+      "merge_key_producer": "euroaliment pac"
+    },
+    {
+      "brand": "KNOLIVE EPICURE",
+      "company": "KNOLIVE OILS, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.knolive.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/32_knolive-epicure.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "knolive epicure",
+      "merge_key_producer": "knolive oils"
+    },
+    {
+      "brand": "L’UOMO DI FERRO",
+      "company": "AZIENDA AGRICOLA MARINA PALUSCI",
+      "varieties": [
+        "Dritta"
+      ],
+      "country": "Italy",
+      "score": 94,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "BEST MIXTURE GREEN AND MATURE FRUITY / MEJOR MEZCLA DE VERDE-MADURO",
+        "BEST DRITTA / MEJOR DRITTA"
+      ],
+      "producer_url": "http://www.olivetopependone.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/33_luomo-di-ferro.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "l uomo di ferro",
+      "merge_key_producer": "marina palusci"
+    },
+    {
+      "brand": "LA LAGUNA SELECTA",
+      "company": "SUCESORES DE HERMANOS LÓPEZ, S.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.aceiteshl.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/34_la-laguna-selecta.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "la laguna selecta",
+      "merge_key_producer": "sucesores hermanos lopez"
+    },
+    {
+      "brand": "LA M’NÈNN",
+      "company": "AZIENDA AGRICOLA SABINO LEONE",
+      "varieties": [
+        "Frantoio"
+      ],
+      "country": "Italy",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST FRANTOIO / MEJOR FRANTOIO"
+      ],
+      "producer_url": "http://www.sabinoleone.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/35_la-mnenn.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "la m nenn",
+      "merge_key_producer": "sabino leone"
+    },
+    {
+      "brand": "LA QUINTA ESENCIA COSECHA TEMPRANA",
+      "company": "STMO. CRISTO DE LA MISERICORDIA, S.C.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.laquintaesencia.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/36_la-quinta-esencia-cosecha-temprana.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "la quinta esencia cosecha temprana",
+      "merge_key_producer": "stmo cristo misericordia"
+    },
+    {
+      "brand": "LAGAR DO SOBRADO ARBEQUINA",
+      "company": "LAGAR DO SOBRADO, Lda.",
+      "varieties": [],
+      "country": "Portugal",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.lagardosobrado.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/37_lagar-do-sobrado-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "lagar do sobrado arbequina",
+      "merge_key_producer": "lagar do sobrado"
+    },
+    {
+      "brand": "LOA 77",
+      "company": "OLEUM LAGUNA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.loa77.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/38_loa-77.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "loa 77",
+      "merge_key_producer": "oleum laguna"
+    },
+    {
+      "brand": "LUCENTINA ECOLÓGICO",
+      "company": "COOPERATIVA OLIVARERA DE LUCENA, S.C.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.cooperativalucena.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/39_lucentina-ecologico.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "lucentina ecologico",
+      "merge_key_producer": "olivarera lucena"
+    },
+    {
+      "brand": "MAEVA BIO",
+      "company": "ACEITES MAEVA, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.aceitesmaeva.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/40_maeva-bio.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "maeva bio",
+      "merge_key_producer": "maeva"
+    },
+    {
+      "brand": "MANTIKIR SUMMIT PREMIUM",
+      "company": "ESSENZA AGROECOLOGICO, Ltda.",
+      "varieties": [
+        "Arbequina",
+        "Coratina",
+        "Grappolo",
+        "Koroneiki"
+      ],
+      "country": "Brazil",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM BRAZIL / MEJOR DE BRASIL"
+      ],
+      "producer_url": "https://www.essenzastore.com.br/?utm_source=SiteEvooleum",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/41_mantikir-summit-premium.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "mantikir summit premium",
+      "merge_key_producer": "essenza agroecologico"
+    },
+    {
+      "brand": "MARTÍN DE PRADO MANZANILLA PRIMICIA",
+      "company": "PRISMA INICIATIVAS GOURMETS EXTREMEÑAS, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.martindeprado.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/42_martin-de-prado-manzanilla-primicia.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "martin de prado manzanilla primicia",
+      "merge_key_producer": "prisma iniciativas gourmets extremenas"
+    },
+    {
+      "brand": "MATE TIMBRO ISTRIANO",
+      "company": "ORNA d.o.o.",
+      "varieties": [],
+      "country": "Croatia",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.mateoliveoil.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/43_mate-timbro-istriano.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "mate timbro istriano",
+      "merge_key_producer": "orna"
+    },
+    {
+      "brand": "MOLINO DEL GENIL PREMIUM ARBEQUINA",
+      "company": "MOLINO DEL GENIL, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.molinodelgenil.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/44_molino-del-genil-premium-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "molino del genil premium arbequina",
+      "merge_key_producer": "molino genil"
+    },
+    {
+      "brand": "MONINI MONOCULTIVAR CORATINA BIO",
+      "company": "MONINI, S.p.A.",
+      "varieties": [
+        "Coratina"
+      ],
+      "country": "Italy",
+      "score": 96,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "TOP 3 ORGANIC FARMING PRODUCTION / MEJORES 3 DE PRODUCCIÓN ECOLÓGICA"
+      ],
+      "producer_url": "http://www.monini.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/45_monini-monocultivar-coratina-bio.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "monini monocultivar coratina bio",
+      "merge_key_producer": "monini"
+    },
+    {
+      "brand": "MONTE ROSSO GRAND SELECTION",
+      "company": "MONTE ROSSO d.o.o.",
+      "varieties": [
+        "Bianchera Istriana",
+        "Leccino"
+      ],
+      "country": "Croatia",
+      "score": 95,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "BEST FROM CROATIA / MEJOR DE CROACIA"
+      ],
+      "producer_url": "http://www.monterossoistra.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/46_monte-rosso-grand-selection.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "monte rosso grand selection",
+      "merge_key_producer": "monte rosso"
+    },
+    {
+      "brand": "MONTETUCCI PREMIUM",
+      "company": "MONTETUCCI, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.montetucci.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/47_montetucci-premium.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "montetucci premium",
+      "merge_key_producer": "montetucci"
+    },
+    {
+      "brand": "NATYOURE BIO ESTRATTO CON ULTRASUONI",
+      "company": "FRANTOIO OLEARIO MOSSA DOMENICA",
+      "varieties": [],
+      "country": "Italy",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.natyoure.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/48_natyoure-bio-estratto-con-ultrasuoni.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "natyoure bio estratto con ultrasuoni",
+      "merge_key_producer": "frantoio oleario mossa domenica"
+    },
+    {
+      "brand": "NOBLEZA DEL SUR ECOLÓGICO DAY",
+      "company": "ACEITES CASTELLAR, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.noblezadelsur.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/49_nobleza-del-sur-ecologico-day.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "nobleza del sur ecologico day",
+      "merge_key_producer": "castellar"
+    },
+    {
+      "brand": "NOVAVERA MEMECIK",
+      "company": "NOVAVERA GIDA VE TARIM SAN.TİC.A.Ş.",
+      "varieties": [
+        "Memecik"
+      ],
+      "country": "Turkey",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM TURKEY / MEJOR DE TURQUÍA",
+        "BEST MEMECIK / MEJOR MEMECIK"
+      ],
+      "producer_url": "http://www.novavera.com.tr/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/50_novavera-memecik.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "novavera memecik",
+      "merge_key_producer": "novavera gida ve tarim san tic a s"
+    },
+    {
+      "brand": "OIO VIVO VODNJANSKA BUŽA",
+      "company": "OLEUM MARIS d.o.o.",
+      "varieties": [
+        "Vodnjanska Buža"
+      ],
+      "country": "Croatia",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [
+        "BEST PDO FROM CROATIA / MEJOR DOP DE CROACIA"
+      ],
+      "producer_url": "http://www.oio-vivo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/51_oio-vivo-vodnjanska-buza.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oio vivo vodnjanska buza",
+      "merge_key_producer": "oleum maris"
+    },
+    {
+      "brand": "OLEÍCOLA JAÉN ESPECIAL PICUAL",
+      "company": "OLEÍCOLA JAÉN, S.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.oleicolajaen.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/52_oleicola-jaen-especial-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oleicola jaen especial picual",
+      "merge_key_producer": "oleicola jaen"
+    },
+    {
+      "brand": "OLEÍCOLA JAÉN PICUAL ECOLÓGICO",
+      "company": "OLEÍCOLA JAÉN, S.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.oleicolajaen.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/53_oleicola-jaen-picual-ecologico.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oleicola jaen picual ecologico",
+      "merge_key_producer": "oleicola jaen"
+    },
+    {
+      "brand": "OLEO PEPILLO PICUAL RESERVA DE FAMILIA FINCA CASTELLANOS",
+      "company": "OLEO PEPILLO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.oleopepillo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/54_oleo-pepillo-picual-reserva-de-familia-finca-castellanos.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oleo pepillo picual reserva de familia finca castellanos",
+      "merge_key_producer": "oleo pepillo"
+    },
+    {
+      "brand": "OLEO SUBBÉTICA",
+      "company": "MARÍN SERRANO EL LAGAR, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.ellagar.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/55_oleo-subbetica.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oleo subbetica",
+      "merge_key_producer": "marin serrano lagar"
+    },
+    {
+      "brand": "OLEUM HISPANIA NATURE PREMIUM PAJARERA",
+      "company": "HISPANIA FOOD COMPANY XXI, S.L.",
+      "varieties": [
+        "Pajarera"
+      ],
+      "country": "Spain",
+      "score": 96,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "BEST FROM SPAIN / MEJOR DE ESPAÑA",
+        "BEST PAJARERA / MEJOR PAJARERA"
+      ],
+      "producer_url": "http://www.oleumhispania.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/56_oleum-hispania-nature-premium-pajarera.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oleum hispania nature premium pajarera",
+      "merge_key_producer": "hispania food company xxi"
+    },
+    {
+      "brand": "OLEUM LAGUNA DE BLAS ARBEQUINA",
+      "company": "OLEUM LAGUNA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.loa77.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/57_oleum-laguna-de-blas-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oleum laguna de blas arbequina",
+      "merge_key_producer": "oleum laguna"
+    },
+    {
+      "brand": "OLIBAEZA PREMIUM PICUAL",
+      "company": "S.C.A. DEL CAMPO EL ALCÁZAR",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.olibaeza.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/58_olibaeza-premium-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "olibaeza premium picual",
+      "merge_key_producer": "campo alcazar"
+    },
+    {
+      "brand": "OLISIERRA COSECHA TEMPRANA",
+      "company": "S.C.A. NTRA. SRA. DE LA FUENSANTA",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.olisierra.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/59_olisierra-cosecha-temprana.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "olisierra cosecha temprana",
+      "merge_key_producer": "ntra sra fuensanta"
+    },
+    {
+      "brand": "OLIVARJONA",
+      "company": "S.C.A. SAN FERNANDO",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.olivarjona.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/60_olivarjona.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "olivarjona",
+      "merge_key_producer": "san fernando"
+    },
+    {
+      "brand": "OLIVEIRA DA SERRA GOURMET",
+      "company": "SOVENA CONSUMER GOODS, S.A.",
+      "varieties": [
+        "Sikitita",
+        "Koroneiki"
+      ],
+      "country": "Portugal",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM PORTUGAL / MEJOR DE PORTUGAL"
+      ],
+      "producer_url": "http://www.oliveiradaserra.pt/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/61_oliveira-da-serra-gourmet.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oliveira da serra gourmet",
+      "merge_key_producer": "sovena consumer goods"
+    },
+    {
+      "brand": "ORO BAILÉN PICUAL",
+      "company": "ACEITES ORO BAILÉN GALGÓN 99, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.orobailen.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/62_oro-bailen-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oro bailen picual",
+      "merge_key_producer": "oro bailen galgon 99"
+    },
+    {
+      "brand": "ORO BAILÉN PICUAL BIO",
+      "company": "ACEITES ORO BAILÉN GALGÓN 99, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.orobailen.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/63_oro-bailen-picual-bio.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oro bailen picual bio",
+      "merge_key_producer": "oro bailen galgon 99"
+    },
+    {
+      "brand": "ORO DE CÁNAVA SELECCIÓN COSECHA TEMPRANA",
+      "company": "S.C.A. NUESTRA SEÑORA DE LOS REMEDIOS",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.orodecanava.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/64_oro-de-canava-seleccion-cosecha-temprana.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oro de canava seleccion cosecha temprana",
+      "merge_key_producer": "nuestra senora los remedios"
+    },
+    {
+      "brand": "ORO DEL DESIERTO COUPAGE",
+      "company": "RAFAEL ALONSO AGUILERA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.orodeldesierto.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/65_oro-del-desierto-coupage.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oro del desierto coupage",
+      "merge_key_producer": "rafael alonso aguilera"
+    },
+    {
+      "brand": "ORO DEL DESIERTO PICUAL",
+      "company": "RAFAEL ALONSO AGUILERA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.orodeldesierto.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/66_oro-del-desierto-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oro del desierto picual",
+      "merge_key_producer": "rafael alonso aguilera"
+    },
+    {
+      "brand": "ORO LA SENDA ALMAZARA COSECHA TEMPRANA EDICIÓN LIMITADA",
+      "company": "ALMAZARA HERMANOS JAIME 2021, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.almazaralasenda.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/67_oro-la-senda-almazara-cosecha-temprana-edicion-limitada.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "oro la senda almazara cosecha temprana edicion limitada",
+      "merge_key_producer": "almazara hermanos jaime 2021"
+    },
+    {
+      "brand": "PADRÍ",
+      "company": "MAS MONTSENY, S.C.P.",
+      "varieties": [
+        "Arbequina"
+      ],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST MATURE FRUITY / MEJOR FRUTADO MADURO"
+      ],
+      "producer_url": "http://www.masmontseny.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/68_padri.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "padri",
+      "merge_key_producer": "mas montseny"
+    },
+    {
+      "brand": "PAGO DE ESPEJO PICUAL",
+      "company": "PAGO DE ESPEJO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.pagodeespejo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/69_pago-de-espejo-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "pago de espejo picual",
+      "merge_key_producer": "pago espejo"
+    },
+    {
+      "brand": "PALACIO DE LOS OLIVOS PICUAL",
+      "company": "OLIVAPALACIOS, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.olivapalacios.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/70_palacio-de-los-olivos-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "palacio de los olivos picual",
+      "merge_key_producer": "olivapalacios"
+    },
+    {
+      "brand": "PANTALEO IGP OLIO DI PUGLIA",
+      "company": "NICOLA PANTALEO, S.p.A.",
+      "varieties": [],
+      "country": "Italy",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.pantaleo.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/71_pantaleo-igp-olio-di-puglia.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "pantaleo igp olio di puglia",
+      "merge_key_producer": "nicola pantaleo"
+    },
+    {
+      "brand": "PANTALEO SELEZIONE ORO",
+      "company": "NICOLA PANTALEO, S.p.A.",
+      "varieties": [],
+      "country": "Italy",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.pantaleo.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/72_pantaleo-selezione-oro.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "pantaleo selezione oro",
+      "merge_key_producer": "nicola pantaleo"
+    },
+    {
+      "brand": "PARQUEOLIVA SERIE ORO",
+      "company": "ALMAZARAS DE LA SUBBÉTICA, S.L.U.",
+      "varieties": [
+        "Picuda",
+        "Hojiblanca"
+      ],
+      "country": "Spain",
+      "score": 96,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "BEST BLEND / MEJOR COUPAGE",
+        "BEST PDO FROM SPAIN / MEJOR DOP DE ESPAÑA"
+      ],
+      "producer_url": "http://www.almazarasdelasubbetica.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/73_parqueoliva-serie-oro.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "parqueoliva serie oro",
+      "merge_key_producer": "almazaras subbetica"
+    },
+    {
+      "brand": "PETRA BALADI",
+      "company": "RBK HOLDING, L.L.C.",
+      "varieties": [
+        "Baladi"
+      ],
+      "country": "Jordan",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM JORDAN / MEJOR DE JORDANIA",
+        "BEST BALADI / MEJOR BALADI"
+      ],
+      "producer_url": "http://www.petraoliveoil.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/74_petra-baladi.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "petra baladi",
+      "merge_key_producer": "rbk holding l l c"
+    },
+    {
+      "brand": "PETRA CROSODI",
+      "company": "RBK HOLDING, L.L.C.",
+      "varieties": [],
+      "country": "Jordan",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.petraoliveoil.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/75_petra-crosodi.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "petra crosodi",
+      "merge_key_producer": "rbk holding l l c"
+    },
+    {
+      "brand": "PRIORDEI 1789 ARBEQUINA",
+      "company": "AGRO FOODS & COMMERCE, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.priordei.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/76_priordei-1789-arbequina-.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "priordei 1789 arbequina",
+      "merge_key_producer": "agro foods commerce"
+    },
+    {
+      "brand": "PRIORDEI 1789 ROJAL",
+      "company": "AGRO FOODS & COMMERCE, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.priordei.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/77_priordei-1789-rojal.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "priordei 1789 rojal",
+      "merge_key_producer": "agro foods commerce"
+    },
+    {
+      "brand": "PROLÓGO PICUAL TEMPRANO",
+      "company": "S.C.A. JAENCOOP",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.jaencoop.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/78_prologo-picual-temprano.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "prologo picual temprano",
+      "merge_key_producer": "jaencoop"
+    },
+    {
+      "brand": "PUERTA DE LAS VILLAS TEMPRANO",
+      "company": "S.C.A SAN VICENTE",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.puertadelasvillas.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/79_puerta-de-las-villas-temprano.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "puerta de las villas temprano",
+      "merge_key_producer": "san vicente"
+    },
+    {
+      "brand": "PUERTA DE LAS VILLAS TEMPRANO ECOLÓGICO",
+      "company": "S.C.A SAN VICENTE",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.puertadelasvillas.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/80_puerta-de-las-villas-temprano-ecologico.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "puerta de las villas temprano ecologico",
+      "merge_key_producer": "san vicente"
+    },
+    {
+      "brand": "QUATTROCIOCCHI OLIVASTRO",
+      "company": "QUATTROCIOCCHI AMERICO",
+      "varieties": [
+        "Itrana"
+      ],
+      "country": "Italy",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [
+        "BEST ITRANA / MEJOR ITRANA"
+      ],
+      "producer_url": "http://www.olioquattrociocchi.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/81_quattrociocchi-olivastro.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "quattrociocchi olivastro",
+      "merge_key_producer": "quattrociocchi americo"
+    },
+    {
+      "brand": "RINCÓN DE LA SUBBÉTICA",
+      "company": "ALMAZARAS DE LA SUBBÉTICA, S.L.U.",
+      "varieties": [
+        "Hojiblanca"
+      ],
+      "country": "Spain",
+      "score": 94,
+      "category": "TOP100",
+      "awards": [
+        "EVOOLEUM TOP 10",
+        "TOP 3 ORGANIC FARMING PRODUCTION / MEJORES 3 DE PRODUCCIÓN ECOLÓGICA",
+        "BEST HOJIBLANCA / MEJOR HOJIBLANCA"
+      ],
+      "producer_url": "http://www.almazarasdelasubbetica.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/82_rincon-de-la-subbetica-.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "rincon de la subbetica",
+      "merge_key_producer": "almazaras subbetica"
+    },
+    {
+      "brand": "SAN GIULIANO PRIMÉR",
+      "company": "DOMENICO MANCA, S.p.A.",
+      "varieties": [],
+      "country": "Italy",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.sangiuliano.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/83_san-giuliano-primer.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "san giuliano primer",
+      "merge_key_producer": "domenico manca"
+    },
+    {
+      "brand": "SIERRA SANTO TOMÉ PICUAL TEMPRANO",
+      "company": "S.C.A. SANTO TOMÁS APOSTOL",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.aovesantotome.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/84_sierra-santo-tome-picual-temprano.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "sierra santo tome picual temprano",
+      "merge_key_producer": "santo tomas apostol"
+    },
+    {
+      "brand": "SUPREMO ROYAL",
+      "company": "ACEITE SUPREMO, S.L.",
+      "varieties": [
+        "Royal"
+      ],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [
+        "BEST ROYAL / MEJOR ROYAL"
+      ],
+      "producer_url": "http://www.aceitesupremo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/85_supremo-royal.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "supremo royal",
+      "merge_key_producer": "aceite supremo"
+    },
+    {
+      "brand": "TERRA CRETA GRAND CRU KORONEIKI",
+      "company": "MELISSA-KIKIZAS, S.A.",
+      "varieties": [
+        "Koroneiki"
+      ],
+      "country": "Greece",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM GREECE / MEJOR DE GRECIA",
+        "BEST KORONEIKI / MEJOR KORONEIKI"
+      ],
+      "producer_url": "http://www.terracreta.gr/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/86_terra-creta-grand-cru-koroneiki-.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "terra creta grand cru koroneiki",
+      "merge_key_producer": "melissa kikizas"
+    },
+    {
+      "brand": "TIERRAS DE TAVARA PREMIUM",
+      "company": "OLEOFER, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.tierrasdetavara.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/87_tierras-de-tavara-premium.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "tierras de tavara premium",
+      "merge_key_producer": "oleofer"
+    },
+    {
+      "brand": "TREURER",
+      "company": "CASTELLITX AGRÍCOLA, SAT",
+      "varieties": [],
+      "country": "Spain",
+      "score": 89,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.treurer.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/88_treurer.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "treurer",
+      "merge_key_producer": "castellitx"
+    },
+    {
+      "brand": "U’ CIURI",
+      "company": "MICELI&SENSAT AZIENDA AGRICOLA BIOLOGICA",
+      "varieties": [
+        "Nocellara Del Belice"
+      ],
+      "country": "Italy",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [
+        "BEST NOCELLARA / MEJOR NOCELLARA"
+      ],
+      "producer_url": "http://www.miceliandsensat.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/89_u-ciuri.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "u ciuri",
+      "merge_key_producer": "miceli sensat biologica"
+    },
+    {
+      "brand": "ULU ENIGMÁTICO",
+      "company": "OLEUM LAGUNA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.loa77.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/90_ulu-enigmatico.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "ulu enigmatico",
+      "merge_key_producer": "oleum laguna"
+    },
+    {
+      "brand": "UNICO",
+      "company": "MICELI&SENSAT AZIENDA AGRICOLA BIOLOGICA",
+      "varieties": [
+        "Picual"
+      ],
+      "country": "Italy",
+      "score": 94,
+      "category": "TOP100",
+      "awards": [
+        "TOP 3 ORGANIC FARMING PRODUCTION / MEJORES 3 DE PRODUCCIÓN ECOLÓGICA",
+        "BEST PDO FROM ITALY / MEJOR DOP DE ITALIA"
+      ],
+      "producer_url": "http://www.miceliandsensat.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/91_unico.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "unico",
+      "merge_key_producer": "miceli sensat biologica"
+    },
+    {
+      "brand": "UNOLIVO ECOLÓGICO PREMIUM",
+      "company": "N.E. NUEVOS ESPACIOS, S.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.unolivo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/92_unolivo-ecologico-premium.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "unolivo ecologico premium",
+      "merge_key_producer": "n e nuevos espacios"
+    },
+    {
+      "brand": "VALDENVERO ARBEQUINA",
+      "company": "SOCIEDAD COOPERATIVA OLIVARERA DE VALDEPEÑAS (COLIVAL)",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.colival.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/93_valdenvero-arbequina.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "valdenvero arbequina",
+      "merge_key_producer": "olivarera valdepenas colival"
+    },
+    {
+      "brand": "VALDENVERO CORNICABRA",
+      "company": "SOCIEDAD COOPERATIVA OLIVARERA DE VALDEPEÑAS (COLIVAL)",
+      "varieties": [
+        "Cornicabra"
+      ],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [
+        "BEST CORNICABRA / MEJOR CORNICABRA"
+      ],
+      "producer_url": "http://www.colival.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/94_valdenvero-cornicabra.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "valdenvero cornicabra",
+      "merge_key_producer": "olivarera valdepenas colival"
+    },
+    {
+      "brand": "VALDENVERO PICUAL",
+      "company": "SOCIEDAD COOPERATIVA OLIVARERA DE VALDEPEÑAS (COLIVAL)",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.colival.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/95_valdenvero-picual.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "valdenvero picual",
+      "merge_key_producer": "olivarera valdepenas colival"
+    },
+    {
+      "brand": "VERDE",
+      "company": "MICELI&SENSAT AZIENDA AGRICOLA BIOLOGICA",
+      "varieties": [
+        "Cerasuola"
+      ],
+      "country": "Italy",
+      "score": 93,
+      "category": "TOP100",
+      "awards": [
+        "BEST CERASUOLA / MEJOR CERASUOLA"
+      ],
+      "producer_url": "http://www.miceliandsensat.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/96_verde.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "verde",
+      "merge_key_producer": "miceli sensat biologica"
+    },
+    {
+      "brand": "VIEIRU ECOLÓGICO DOP GATA-HURDES",
+      "company": "ALMAZARA AS PONTIS - AGROPECUARIA CARRASCO, S.L.",
+      "varieties": [
+        "Manzanilla Cacereña"
+      ],
+      "country": "Spain",
+      "score": 91,
+      "category": "TOP100",
+      "awards": [
+        "BEST MANZANILLA CACEREÑA / MEJOR MANZANILLA CACEREÑA"
+      ],
+      "producer_url": "http://www.aspontis.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/97_vieiru-ecologico-dop-gata-hurdes.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "vieiru ecologico dop gata hurdes",
+      "merge_key_producer": "almazara as pontis agropecuaria carrasco"
+    },
+    {
+      "brand": "VIRREY DEL PINO SELECCIÓN",
+      "company": "OLIVARERA NTRA. SRA. DE GUADALUPE, S.C.A.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.cooperativadeguadalupe.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/98_virrey-del-pino-seleccion.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "virrey del pino seleccion",
+      "merge_key_producer": "olivarera ntra sra guadalupe"
+    },
+    {
+      "brand": "XAVE PICUAL ECOLÓGICO COSECHA TEMPRANA",
+      "company": "S.C.A. CIUDAD DE JAÉN",
+      "varieties": [],
+      "country": "Spain",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [],
+      "producer_url": "http://www.jaenxave.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/99_xave-picual-ecologico-cosecha-temprana.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "xave picual ecologico cosecha temprana",
+      "merge_key_producer": "ciudad jaen"
+    },
+    {
+      "brand": "ZOUITINA PRESTIGE",
+      "company": "OLEA TRADING",
+      "varieties": [
+        "Picholine Marocaine"
+      ],
+      "country": "Morocco",
+      "score": 90,
+      "category": "TOP100",
+      "awards": [
+        "BEST FROM MOROCCO / MEJOR DE MARRUECOS",
+        "BEST PICHOLINE / MEJOR PICHOLINE"
+      ],
+      "producer_url": "http://www.zouitina.com/eng/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/07/100_zouitina-prestige.jpg",
+      "source_url": "https://www.evooleum.com/evooleum-top100/",
+      "merge_key_brand": "zouitina prestige",
+      "merge_key_producer": "olea trading"
+    }
+  ],
+  "top20_produccion_limitada": [
+    {
+      "brand": "AL ALMA DEL OLIVO PICUAL ECOLÓGICO",
+      "company": "AL ALMA DEL OLIVO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.alalmadelolivo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/101_al-alma-del-olivo-picual-ecologico.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "al alma del olivo picual ecologico",
+      "merge_key_producer": "al alma olivo"
+    },
+    {
+      "brand": "ALAUDA PRIMER DÍA DE COSECHA",
+      "company": "ALAUDA OLIVE OIL",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.alaudaoliveoil.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/102_alauda-primer-dia-de-cosecha.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "alauda primer dia de cosecha",
+      "merge_key_producer": "alauda olive oil"
+    },
+    {
+      "brand": "ALTIPLANO",
+      "company": "OLIVARES DEL ALTIPLANO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.aceitedelaltiplano.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/103_altiplano.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "altiplano",
+      "merge_key_producer": "olivares altiplano"
+    },
+    {
+      "brand": "ES BOUER DE BINIDALÍ VELL",
+      "company": "ES BOUER DE BINIDALÍ VELL, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": null,
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/104_es-bouer-de-binidali-vell.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "es bouer de binidali vell",
+      "merge_key_producer": "es bouer binidali vell"
+    },
+    {
+      "brand": "F.R.A. MOLINO DON FÉLIX HOJIBLANCA",
+      "company": "FERNÁNDEZ RUIZ Y AGUILAR, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.molinodonfelix.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/105_f.r.a.-molino-don-felix-hojiblanca.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "f r a molino don felix hojiblanca",
+      "merge_key_producer": "fernandez ruiz aguilar"
+    },
+    {
+      "brand": "FIOROLIO",
+      "company": "AZIENDA AGRICOLA 5F DI GERINI SABRINA",
+      "varieties": [],
+      "country": "Italy",
+      "score": 91,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.azienda-agricola5f.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/106_fiorolio.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "fiorolio",
+      "merge_key_producer": "5f di gerini sabrina"
+    },
+    {
+      "brand": "HERRIZA DE LA LOBILLA HOJIBLANCA COSECHA TEMPRANA",
+      "company": "OLEICO PALLARÉS, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.lalobilla.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/107_herriza-de-la-lobilla-hojiblanca-cosecha-temprana.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "herriza de la lobilla hojiblanca cosecha temprana",
+      "merge_key_producer": "oleico pallares"
+    },
+    {
+      "brand": "JANIROC LECCIANA",
+      "company": "EUROALIMENT PAC, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.pons1945.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/108_janiroc-lecciana.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "janiroc lecciana",
+      "merge_key_producer": "euroaliment pac"
+    },
+    {
+      "brand": "LONGEVO TOP QUALITY",
+      "company": "FRANTOIO OLEARIO DE PALMA DOMENICO, S.r.l.",
+      "varieties": [],
+      "country": "Italy",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.oliolongevo.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/109_longevo-top-quality.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "longevo top quality",
+      "merge_key_producer": "frantoio oleario palma domenico"
+    },
+    {
+      "brand": "MANTIKIR GRAPPOLO",
+      "company": "ESSENZA AGROECOLOGICO, Ltda.",
+      "varieties": [],
+      "country": "Brazil",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "https://www.essenzastore.com.br/?utm_source=SiteEvooleum",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/110_mantikir-grappolo.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "mantikir grappolo",
+      "merge_key_producer": "essenza agroecologico"
+    },
+    {
+      "brand": "MASELLI MONOVARIETALE CORATINA",
+      "company": "AZIENDA AGRICOLA MASELLI",
+      "varieties": [],
+      "country": "Italy",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.oliomaselli.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/111_maselli-monovarietale-coratina.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "maselli monovarietale coratina",
+      "merge_key_producer": "maselli"
+    },
+    {
+      "brand": "OCTUBRE 6",
+      "company": "HABITAT AOVE",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.habitataove.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/112_octubre-6.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "octubre 6",
+      "merge_key_producer": "habitat aove"
+    },
+    {
+      "brand": "OLEO PEPILLO CORNICABRA",
+      "company": "OLEO PEPILLO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.oleopepillo.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/113_oleo-pepillo-cornicabra.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "oleo pepillo cornicabra",
+      "merge_key_producer": "oleo pepillo"
+    },
+    {
+      "brand": "OLIO VIBES WILD",
+      "company": "AZIENDA AGRICOLA FUCCI",
+      "varieties": [],
+      "country": "Italy",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.oliovibes.it/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/114_olio-vibes-wild.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "olio vibes wild",
+      "merge_key_producer": "fucci"
+    },
+    {
+      "brand": "OLÍRIC KORONEIKI",
+      "company": "CAN TORRES AGROECO, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 94,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.oliric.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/115_oliric-koroneiki.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "oliric koroneiki",
+      "merge_key_producer": "can torres agroeco"
+    },
+    {
+      "brand": "ORO BAILÉN HOJIBLANCA",
+      "company": "ACEITES ORO BAILÉN GALGÓN 99, S.L.U.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.orobailen.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/116_oro-bailen-hojiblanca.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "oro bailen hojiblanca",
+      "merge_key_producer": "oro bailen galgon 99"
+    },
+    {
+      "brand": "ORO DI MILAS RESERVE",
+      "company": "EMINEMS OLIVE OIL, CO.",
+      "varieties": [],
+      "country": "Turkey",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.orodimilas.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/117_oro-di-milas-reserve.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "oro di milas reserve",
+      "merge_key_producer": "eminems olive oil"
+    },
+    {
+      "brand": "PAGO FRANCISCO GÓMEZ LECCIANA",
+      "company": "HACIENDA LA SERRATA, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 92,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.bodegasfranciscogomez.es/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/118_pago-francisco-gomez-lecciana.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "pago francisco gomez lecciana",
+      "merge_key_producer": "hacienda serrata"
+    },
+    {
+      "brand": "TORCLVM OLI VERD",
+      "company": "TORCLVM, S.L.",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.torclum.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/119_torclvm-oli-verd.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "torclvm oli verd",
+      "merge_key_producer": "torclvm"
+    },
+    {
+      "brand": "VALDENVERO LECCIANA",
+      "company": "SOCIEDAD COOPERATIVA OLIVARERA DE VALDEPEÑAS (COLIVAL)",
+      "varieties": [],
+      "country": "Spain",
+      "score": 93,
+      "category": "TOP20_PRODUCCION_LIMITADA",
+      "awards": [],
+      "producer_url": "http://www.colival.com/",
+      "image_url": "https://www.evooleum.com/wp-content/uploads/2026/08/120_valdenvero-lecciana.jpg",
+      "source_url": "https://www.evooleum.com/top20/",
+      "merge_key_brand": "valdenvero lecciana",
+      "merge_key_producer": "olivarera valdepenas colival"
+    }
+  ],
+  "top_healthy_2026": [
+    {
+      "brand": "DI MOLFETTTA FRANTOIANI DI CORATINA",
+      "company": "DI MOLFETTA PANTALEO & C., S.n.c.",
+      "variety": "CORATINA",
+      "polyphenols_ppm": 1000.1,
+      "country": "Italy"
+    },
+    {
+      "brand": "DEHESA EL MOLINILLO CORATINA",
+      "company": "NORTIA AGRICULTURAL, S.A.",
+      "variety": "CORATINA",
+      "polyphenols_ppm": 940.6,
+      "country": "Spain"
+    },
+    {
+      "brand": "DON GIOACCHINO",
+      "company": "AZIENDA AGRICOLA SABINO LEONE",
+      "variety": "CORATINA",
+      "polyphenols_ppm": 850.1,
+      "country": "Italy"
+    },
+    {
+      "brand": "DEHESA EL MOLINILLO TRADICIÓN CORNICABRA",
+      "company": "NORTIA AGRICULTURAL, S.A.",
+      "variety": "CORNICABRA",
+      "polyphenols_ppm": 841.4,
+      "country": "Spain"
+    },
+    {
+      "brand": "UNOLIVO ECOLÓGICO PREMIUM",
+      "company": "N.E. NUEVOS ESPACIOS, S.A.",
+      "variety": "PICUAL",
+      "polyphenols_ppm": 833.3,
+      "country": "Spain"
+    },
+    {
+      "brand": "PUERTA DE LAS VILLAS TEMPRANO ECOLÓGICO",
+      "company": "S.C.A SAN VICENTE",
+      "variety": "PICUAL",
+      "polyphenols_ppm": 744.9,
+      "country": "Spain"
+    },
+    {
+      "brand": "GUGLIELMI PIETRA ESSENZIALE",
+      "company": "GUGLIELMI SAVERIO, S.n.c.",
+      "variety": "CORATINA",
+      "polyphenols_ppm": 731.9,
+      "country": "Italy"
+    },
+    {
+      "brand": "MONINI MONOCULTIVAR CORATINA BIO",
+      "company": "MONINI, S.p.A.",
+      "variety": "Coratina",
+      "polyphenols_ppm": 721.5,
+      "country": "Italy"
+    },
+    {
+      "brand": "MATE TIMBRO ISTRIANO",
+      "company": "ORNA d.o.o.",
+      "variety": "FRANTOIO",
+      "polyphenols_ppm": 698.1,
+      "country": "Croatia"
+    },
+    {
+      "brand": "OLEO PEPILLO PICUAL RESERVA DE FAMILIA FINCA CASTELLANOS",
+      "company": "OLEO PEPILLO, S.L.",
+      "variety": "PICUAL",
+      "polyphenols_ppm": 687.7,
+      "country": "Spain"
+    }
+  ],
+  "people_awards": [
+    {
+      "award": "BEST FEMALE PRODUCER / MEJOR MUJER PRODUCTORA",
+      "brand": "DI MOLFETTTA FRANTOIANI DI CORATINA",
+      "company": "DI MOLFETTA PANTALEO & C., S.n.c.",
+      "person": "LUCIA DI MOLFETTA",
+      "country": "Italy",
+      "score": 97
+    },
+    {
+      "award": "BEST MASTER MILLER FROM AEMODA / MEJOR MAESTRO DE ALMAZARA DE AEMODA",
+      "brand": "PARQUEOLIVA SERIE ORO",
+      "company": "ALMAZARAS DE LA SUBBÉTICA, S.L.U.",
+      "person": "MIGUEL ÁNGEL ORTIZ",
+      "country": "Spain",
+      "score": 96
+    }
+  ]
+}

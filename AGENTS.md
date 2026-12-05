@@ -124,3 +124,8 @@ Backend `netlify/functions/`:
 - No poner `x-data` en `<form>`.
 - No publicar ediciones de prueba: con array vacío el hub ya muestra estado “preparando” y `getStaticPaths` genera 0 fichas.
 - No montar backend propio/Laravel para 15 plazas: Blobs + Functions + Stripe cubren. Laravel solo si >50–100 tickets/mes o CRM propio.
+
+## 12. Incidencias conocidas (red, no código)
+
+- Si `aoveyco.com` da timeout solo desde España (sin página de error de Cloudflare) y el build es correcto: sospechar **bloqueo de LaLiga a IPs de Cloudflare** (`188.114.96.5` / `188.114.97.5`, plan gratuito). Ocurre en ventanas de partidos (fines de semana, martes/miércoles europeos). Comprobar desde otra red (móvil vs wifi, WARP) o vía proxy externo (p. ej. `r.jina.ai/https://aoveyco.com/`). El deploy de Netlify sigue sirviendo bien fuera del bloqueo.
+- Fix duradero si se repite: pasar el DNS en Cloudflare a solo-DNS (nube gris) apuntando directo a Netlify (apex `75.2.60.5` + `www` CNAME al sitio), y que Netlify gestione TLS. Solo entonces tocar DNS; nunca “arreglar” código por este síntoma.

@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import Navbar from '../../../components/Navbar.astro'
+import Footer from '../../../components/Footer.astro'
+import MejoresAovesRegionPage from '../../../components/MejoresAovesRegionPage.astro'
+import { pathFor } from '../../../i18n/config'
+import { mejoresAovesCv } from '../../../data/historias'
+
+const lang = 'en'
+const copy = mejoresAovesCv[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaCv', lang)}
+>
+	<Navbar />
+	<MejoresAovesRegionPage
+		lang={lang}
+		pageId="historiaCv"
+		region="Comunitat Valenciana"
+		copy={copy}
+	/>
+	<Footer />
+</BaseLayout>

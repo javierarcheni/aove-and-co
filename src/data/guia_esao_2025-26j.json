@@ -1,0 +1,6204 @@
+{
+ "source": "https://info.esao.es/guia",
+ "edition": "ESAO Awards 2025/26",
+ "extracted": "2026-12-04",
+ "count": 217,
+ "oils": [
+  {
+   "id": "H133",
+   "name": "Mantikir Summit Blend",
+   "producer": "Essenza Agroecológico LTDA",
+   "varieties": [
+    "Arbequina",
+    "Coratina",
+    "Grappolo",
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H133",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H133.png",
+   "producer_web": "https://essenzastore.com.br/azeite/"
+  },
+  {
+   "id": "H130",
+   "name": "Señorío de Mesia Ecológico",
+   "producer": "SCA San Sebastian",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H130",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H130.png",
+   "producer_web": "http://senoriodemesia.es"
+  },
+  {
+   "id": "H078",
+   "name": "Oro Bailén Frantoio",
+   "producer": "Aceites Oro Bailén Galgón 99 SLU",
+   "varieties": [
+    "Frantoio"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "Kosher"
+   ],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H078",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H078.png",
+   "producer_web": "https://orobailen.com/"
+  },
+  {
+   "id": "H178",
+   "name": "Legado Ortega Pallarés desde 1895",
+   "producer": "Ortega Pallarés",
+   "varieties": [
+    "Picudo"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H178",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H178.png",
+   "producer_web": "https://ortegapallares.com"
+  },
+  {
+   "id": "H135",
+   "name": "Potenza Intenso",
+   "producer": "Fazenda Serra dos Tapes Indústria e Comércio de Azeite de Oliva LTDA",
+   "varieties": [
+    "Coupage",
+    "Frantoio",
+    "Koroneiki",
+    "Picual"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H135",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H135.png",
+   "producer_web": "https://fazendaserradostapes.com.br/"
+  },
+  {
+   "id": "H126",
+   "name": "Estância das Oliveiras Arbequina",
+   "producer": "Quinta da Estância",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H126",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H126.png",
+   "producer_web": "https://quintadaestancia.com.br"
+  },
+  {
+   "id": "H033",
+   "name": "Oli d'Oliva Arbequina 100%",
+   "producer": "Mas Fuertes Products, S.L.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H033",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H033.png",
+   "producer_web": "https://masfuertes.com"
+  },
+  {
+   "id": "H105",
+   "name": "Parqueoliva Serie Oro (DOP Priego de Córdoba)",
+   "producer": "Almazaras de la Subbética SCA",
+   "varieties": [
+    "Hojiblanca",
+    "Picuda"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "Kosher",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    },
+    {
+     "position": "Premio",
+     "position_number": null,
+     "finalist": false,
+     "category": "Frutado Verde Dulce",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Premio Frutado Verde Dulce - Alimentos de España 25/26"
+    },
+    {
+     "position": "Estrella",
+     "position_number": null,
+     "finalist": false,
+     "category": "Estrella ESAO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Estrella ESAO 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H105",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H105.png",
+   "producer_web": "https://almazarasdelasubbetica.com/"
+  },
+  {
+   "id": "H132",
+   "name": "Mantikir Grappolo",
+   "producer": "Essenza Agroecológico LTDA",
+   "varieties": [
+    "Grappolo"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H132",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H132.png",
+   "producer_web": "https://essenzastore.com.br/azeite/"
+  },
+  {
+   "id": "H063",
+   "name": "Patio de los Leones",
+   "producer": "Torres Morente S.A - Aceites Maeva",
+   "varieties": [
+    "Hojiblanca",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H063",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H063.png",
+   "producer_web": "https://aceitesmaeva.com/"
+  },
+  {
+   "id": "H010",
+   "name": "Virrey del Pino",
+   "producer": "Olivarera Ntra. Sra. de Guadalupe, S.C.A",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Frutado Verde Dulce",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Frutado Verde Dulce - Alimentos de España 25/26"
+    },
+    {
+     "position": "Tercer premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Verde medio",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Tercer premio Verde medio - COI 25-26"
+    },
+    {
+     "position": "Estrella",
+     "position_number": null,
+     "finalist": false,
+     "category": "Estrella ESAO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Estrella ESAO 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H010",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H010.png",
+   "producer_web": "https://cooperativadeguadalupe.es/"
+  },
+  {
+   "id": "H077",
+   "name": "Oro Bailén Picual",
+   "producer": "Aceites Oro Bailén Galgón 99 SLU",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "Kosher"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Spain",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Spain - ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Frutado Verde Amargo",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Frutado Verde Amargo - Alimentos de España 25/26"
+    },
+    {
+     "position": "Primer premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Envasadores",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Primer premio Envasadores - COI 25-26"
+    },
+    {
+     "position": "Estrella",
+     "position_number": null,
+     "finalist": false,
+     "category": "Estrella ESAO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Estrella ESAO 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H077",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H077.png",
+   "producer_web": "https://orobailen.com/"
+  },
+  {
+   "id": "H107",
+   "name": "San Giuliano Bio",
+   "producer": "Domenico Manca S.P.A. - Oleificio San Giuliano",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H107",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H107.png",
+   "producer_web": "https://sangiuliano.it"
+  },
+  {
+   "id": "H121",
+   "name": "Petra - Baladi",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Baladi"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Best International EVOO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Best International EVOO - ESAO Awards 25/26"
+    },
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Jordan",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Jordan - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H121",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H121.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H044",
+   "name": "GOYA® Premium Unico Extra Virgin Olive Oil",
+   "producer": "Goya España",
+   "varieties": [
+    "Hojiblanca",
+    "Picuda"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher"
+   ],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H044",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H044.png",
+   "producer_web": "https://goyaspain.com/"
+  },
+  {
+   "id": "H198",
+   "name": "QO | Azeite Virgem Extra 100% Galega Bio",
+   "producer": "Quinta do Olival - Vila Viçosa",
+   "varieties": [
+    "Galega"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H198",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H198.png",
+   "producer_web": "https://qolival.pt/loja/"
+  },
+  {
+   "id": "H144",
+   "name": "Virgin Valley 淡路阿利布",
+   "producer": "Harvest farm inc.",
+   "varieties": [
+    "Frantoio"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Japan",
+    "raw": "Japan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Japan",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Japan - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H144",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H144.png",
+   "producer_web": "http://harvest-farm.co.jp"
+  },
+  {
+   "id": "H149",
+   "name": "Oleo Pepillo 100% Sikitita",
+   "producer": "Oleo Pepillo SL",
+   "varieties": [
+    "Chiquitita / Sikitita"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H149",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H149.png",
+   "producer_web": "https://oleopepillo.com"
+  },
+  {
+   "id": "H162",
+   "name": "Dominus Cosecha Temprana",
+   "producer": "Monva, S.L",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IFS",
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H162",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H162.png",
+   "producer_web": "https://monva.es/"
+  },
+  {
+   "id": "H173",
+   "name": "Casa de Abuelo Verdial",
+   "producer": "Hacienda Nuestra Señora de los Dolores SL",
+   "varieties": [
+    "Verdial"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H173",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H173.png",
+   "producer_web": "https://aovecasadeabuelo.com/"
+  },
+  {
+   "id": "H023",
+   "name": "AOVE Picual Cosecha Propia",
+   "producer": "AHERCA 2020, S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H023",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H023.png",
+   "producer_web": "http://pagosdeaherca.com"
+  },
+  {
+   "id": "H119",
+   "name": "Petra - Special Blend",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Baladi",
+    "Barnea K18"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Jordan",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Jordan - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H119",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H119.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H099",
+   "name": "Gallo Socalcos do Norte",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Cordovil",
+    "Verdeal",
+    "Cobrançosa"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H099",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H099.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H038",
+   "name": "Valdenvero Hojiblanco",
+   "producer": "Cooperativa Olivarera de Valdepeñas (COLIVAL)",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla La Mancha Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Castilla La Mancha Cooperativa ESAO Awards 25/26"
+    },
+    {
+     "position": "Tercer premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Verde intenso",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Tercer premio Verde intenso - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H038",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H038.png",
+   "producer_web": "https://colival.com/"
+  },
+  {
+   "id": "H120",
+   "name": "Petra - k18",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Barnea K18"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Jordan",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Jordan - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H120",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H120.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H140",
+   "name": "Oleosubbética (DOP Priego de Córdoba)",
+   "producer": "Marín Serrano El Lagar, S.L.",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H140",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H140.png",
+   "producer_web": "https://ellagar.es/"
+  },
+  {
+   "id": "H142",
+   "name": "Palacio de los Olivos - Arbequina",
+   "producer": "Olivapalacios, SL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H142",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H142.png",
+   "producer_web": "https://olivapalacios.es/"
+  },
+  {
+   "id": "H027",
+   "name": "Anna Colecció la 13",
+   "producer": "La Xerona",
+   "varieties": [
+    "Vera del Vallés"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H027",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H027.png",
+   "producer_web": "http://laxerona.com"
+  },
+  {
+   "id": "H062",
+   "name": "Maeva Bio",
+   "producer": "Torres Morente S.A - Aceites Maeva",
+   "varieties": [
+    "Picual",
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H062",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H062.png",
+   "producer_web": "https://aceitesmaeva.com/"
+  },
+  {
+   "id": "H087",
+   "name": "Dehesa el Molinillo Coratina",
+   "producer": "Dehesa el Molinillo",
+   "varieties": [
+    "Coratina"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H087",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H087.png",
+   "producer_web": "https://dehesaelmolinillo.com"
+  },
+  {
+   "id": "H139",
+   "name": "El Empiedro (DOP Priego de Córdoba)",
+   "producer": "S.C.A. Olivarera La Purísima",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H139",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H139.png",
+   "producer_web": "https://coopurisimapriego.com/"
+  },
+  {
+   "id": "H174",
+   "name": "Casa de Abuelo Hojiblanca",
+   "producer": "Hacienda Nuestra Señora de los Dolores SL",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H174",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H174.png",
+   "producer_web": "https://aovecasadeabuelo.com/"
+  },
+  {
+   "id": "H021",
+   "name": "AOVE Qualis Oliva Hojiblanca",
+   "producer": "Premium Organics S.L",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "País Vasco",
+    "country": "España",
+    "raw": "País Vasco, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H021",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H021.png",
+   "producer_web": "https://qualisoliva.com/"
+  },
+  {
+   "id": "H067",
+   "name": "Magia de Penyagolosa Arbequina",
+   "producer": "Cooperativa Agrícola Sant Bertomeu d'Atzeneta Coop.V",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H067",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H067.png",
+   "producer_web": "https://depenyagolosa.com/"
+  },
+  {
+   "id": "H098",
+   "name": "Gallo Bio",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H098",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H098.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H116",
+   "name": "Valle de Ricote Picual",
+   "producer": "Alimentos Valle de Ricote SL",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Región de Murcia",
+    "country": "España",
+    "raw": "Región de Murcia, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Murcia Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Murcia Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H116",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H116.png",
+   "producer_web": "http://aceitevalledericote.com"
+  },
+  {
+   "id": "H039",
+   "name": "Valdenvero Cornicabra",
+   "producer": "Cooperativa Olivarera de Valdepeñas (COLIVAL)",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla La Mancha Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Castilla La Mancha Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H039",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H039.png",
+   "producer_web": "https://colival.com/"
+  },
+  {
+   "id": "H141",
+   "name": "Palacio de los Olivos - Picual",
+   "producer": "Olivapalacios, SL",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H141",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H141.png",
+   "producer_web": "https://olivapalacios.es/"
+  },
+  {
+   "id": "H194",
+   "name": "Puerta de las Villas Picual Temprano",
+   "producer": "S.C.A San Vicente",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IFS",
+    "ISO",
+    "IGP \"Aceite de Jaén\""
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H194",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H194.png",
+   "producer_web": "https://puertadelasvillas.com/tienda/"
+  },
+  {
+   "id": "H110",
+   "name": "San Giuliano Bosana Monocultivar",
+   "producer": "Domenico Manca S.P.A. - Oleificio San Giuliano",
+   "varieties": [
+    "Bosana"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H110",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H110.png",
+   "producer_web": "https://sangiuliano.it"
+  },
+  {
+   "id": "H181",
+   "name": "Pobill Ecologics Arbequina",
+   "producer": "Pobill Ecologics",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H181",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H181.png",
+   "producer_web": "https://pobillecologics.com/"
+  },
+  {
+   "id": "H183",
+   "name": "Riserva Produttore DOP Sardegna",
+   "producer": "Accademia Olearia SRL",
+   "varieties": [
+    "Bosana",
+    "Semidana"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H183",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H183.png",
+   "producer_web": "https://accademiaolearia.com/"
+  },
+  {
+   "id": "H041",
+   "name": "Valdenvero Arbosana",
+   "producer": "Cooperativa Olivarera de Valdepeñas (COLIVAL)",
+   "varieties": [
+    "Arbosana"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla La Mancha Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Castilla La Mancha Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H041",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H041.png",
+   "producer_web": "https://colival.com/"
+  },
+  {
+   "id": "H169",
+   "name": "Azeite Porca de Murça Cobrançosa",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Cobrançosa"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H169",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H169.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H170",
+   "name": "Azeite Porca de Murça Madural",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Madural"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H170",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H170.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H195",
+   "name": "Puerta de las Villas Picual Temprano Ecológico",
+   "producer": "S.C.A San Vicente",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "IFS",
+    "ISO",
+    "IGP \"Aceite de Jaén\""
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H195",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H195.png",
+   "producer_web": "https://puertadelasvillas.com/tienda/"
+  },
+  {
+   "id": "H199",
+   "name": "12+1",
+   "producer": "Emán Vara Gourmet S.L.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Castilla y León",
+    "country": "España",
+    "raw": "Castilla y León, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Castilla y León Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Castilla y León Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H199",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H199.png",
+   "producer_web": "https://emanvara.com"
+  },
+  {
+   "id": "H072",
+   "name": "1993 Fuente Oro",
+   "producer": "Cortafuegos del Levante SL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H072",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H072.png",
+   "producer_web": "https://cortafuegosdelevante.com/"
+  },
+  {
+   "id": "H095",
+   "name": "Gallo Clássico",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Cobrançosa",
+    "Verdeal",
+    "Cordovil",
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H095",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H095.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H006",
+   "name": "Octobris Verde Bio Cabaret",
+   "producer": "Aceites Montaña, S.L",
+   "varieties": [
+    "Cabaret"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Local Variety",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Local Variety - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H006",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H006.png",
+   "producer_web": "https://octobris.es/"
+  },
+  {
+   "id": "H009",
+   "name": "Verdóleo by Sola Romero",
+   "producer": "Aceites Sola Romero",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IGP de Cazorla"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H009",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H009.png",
+   "producer_web": "https://aceitessolaromero.es"
+  },
+  {
+   "id": "H022",
+   "name": "AOVE Qualis Oliva",
+   "producer": "Premium Organics S.L",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "País Vasco",
+    "country": "España",
+    "raw": "País Vasco, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H022",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H022.png",
+   "producer_web": "https://qualisoliva.com/"
+  },
+  {
+   "id": "H036",
+   "name": "Lo Canetà Canetera",
+   "producer": "Marti Roca Ecologic S.C.P",
+   "varieties": [
+    "Canetera / Nana"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H036",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H036.png",
+   "producer_web": "https://locaneta.com/"
+  },
+  {
+   "id": "H040",
+   "name": "Valdenvero Lecciana",
+   "producer": "Cooperativa Olivarera de Valdepeñas (COLIVAL)",
+   "varieties": [
+    "Lecciana"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H040",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H040.png",
+   "producer_web": "https://colival.com/"
+  },
+  {
+   "id": "H104",
+   "name": "Rincón de la Subbética (DOP Priego de Córdoba)",
+   "producer": "Almazaras de la Subbética SCA",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "BRC",
+    "IFS",
+    "Kosher",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    },
+    {
+     "position": "Premio",
+     "position_number": null,
+     "finalist": false,
+     "category": "Producción Ecológica",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Premio Producción Ecológica - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H104",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H104.png",
+   "producer_web": "https://almazarasdelasubbetica.com/"
+  },
+  {
+   "id": "H118",
+   "name": "Petra - Nabali",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Nabali"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Jordan",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Jordan - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Local Variety",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Local Variety - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H118",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H118.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H127",
+   "name": "Estância das Oliveiras Blend Exclusivo",
+   "producer": "Quinta da Estância",
+   "varieties": [
+    "Arbequina",
+    "Arbosana",
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H127",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H127.png",
+   "producer_web": "https://quintadaestancia.com.br"
+  },
+  {
+   "id": "H160",
+   "name": "Knolive Epicure",
+   "producer": "Knolive Oils, S.L",
+   "varieties": [
+    "Hojiblanca",
+    "Picuda"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Verde intenso",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Finalista Verde intenso - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H160",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H160.png",
+   "producer_web": "https://knolive.com/"
+  },
+  {
+   "id": "H012",
+   "name": "565 MSNM",
+   "producer": "Diego Barquero Pérez",
+   "varieties": [
+    "Alfafarenca",
+    "Arbequina",
+    "Blanqueta",
+    "Villalonga"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H012",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H012.png",
+   "producer_web": "https://565msnm.com/"
+  },
+  {
+   "id": "H128",
+   "name": "Estância das Oliveiras Koroneiki",
+   "producer": "Quinta da Estância",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H128",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H128.png",
+   "producer_web": "https://quintadaestancia.com.br"
+  },
+  {
+   "id": "H134",
+   "name": "Mantikir Arbequina",
+   "producer": "Essenza Agroecológico LTDA",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Brasil",
+    "raw": "Brasil"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Brasil",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Brasil - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H134",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H134.png",
+   "producer_web": "https://essenzastore.com.br/azeite/"
+  },
+  {
+   "id": "H161",
+   "name": "Hispasur Gold",
+   "producer": "Knolive Oils, S.L",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H161",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H161.png",
+   "producer_web": "https://knolive.com/"
+  },
+  {
+   "id": "H179",
+   "name": "Monteoliva Oro Pajarero",
+   "producer": "Cooperativa Olivarera Virgen de la Sierra de Cabra SCA",
+   "varieties": [
+    "Pajarero"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IFS"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H179",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H179.png",
+   "producer_web": "https://monteoliva.com/"
+  },
+  {
+   "id": "H191",
+   "name": "Depósito 13",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Cano, CRL",
+   "varieties": [
+    "Cobrançosa",
+    "Cordovil",
+    "Picual"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H191",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H191.png",
+   "producer_web": "https://caocazeite.pt"
+  },
+  {
+   "id": "H016",
+   "name": "Bayyasi",
+   "producer": "Bayyasi",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H016",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H016.png",
+   "producer_web": "https://bayyasi.com"
+  },
+  {
+   "id": "H029",
+   "name": "Pagos del Guerrer Grossal",
+   "producer": "Cooperativa Agrícola V del Camp Sant Pere",
+   "varieties": [
+    "Grossal"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H029",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H029.png",
+   "producer_web": "https://coopmoixent.com/"
+  },
+  {
+   "id": "H003",
+   "name": "Sueño de Oro",
+   "producer": "Sueño de Oro",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H003",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H003.png",
+   "producer_web": "http://aceitesuenodeoro.es"
+  },
+  {
+   "id": "H018",
+   "name": "Oleum Flumen",
+   "producer": "Agroalbium, S.L.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H018",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H018.png",
+   "producer_web": "https://albium.cat/"
+  },
+  {
+   "id": "H031",
+   "name": "Ouro de Quiroga",
+   "producer": "Ouro de Quiroga SL",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Galicia",
+    "country": "España",
+    "raw": "Galicia, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Galicia Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Galicia Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H031",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H031.png",
+   "producer_web": "https://ourodequiroga.com/"
+  },
+  {
+   "id": "H109",
+   "name": "San Giuliano L'Originale",
+   "producer": "Domenico Manca S.P.A. - Oleificio San Giuliano",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H109",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H109.png",
+   "producer_web": "https://sangiuliano.it"
+  },
+  {
+   "id": "H150",
+   "name": "Oleo Pepillo Picual Reserva de Familia",
+   "producer": "Oleo Pepillo SL",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H150",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H150.png",
+   "producer_web": "https://oleopepillo.com"
+  },
+  {
+   "id": "H106",
+   "name": "San Giuliano Fruttato",
+   "producer": "Domenico Manca S.P.A. - Oleificio San Giuliano",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H106",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H106.png",
+   "producer_web": "https://sangiuliano.it"
+  },
+  {
+   "id": "H182",
+   "name": "Gran Riserva Fruttato Verde",
+   "producer": "Accademia Olearia SRL",
+   "varieties": [
+    "Bosana",
+    "Semidana"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H182",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H182.png",
+   "producer_web": "https://accademiaolearia.com/"
+  },
+  {
+   "id": "H189",
+   "name": "Elixir Oliana de Marsala",
+   "producer": "Marsala Hacienda Agrícola SL",
+   "varieties": [
+    "Oliana"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H189",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H189.png",
+   "producer_web": "https://compraraceitevirgenextra.com/"
+  },
+  {
+   "id": "H056",
+   "name": "El Campiñero Monovarietal Arbequina",
+   "producer": "Campoenguera, COOP.V.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "IFS"
+   ],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H056",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H056.png",
+   "producer_web": "https://campoenguera.es/"
+  },
+  {
+   "id": "H002",
+   "name": "Lirias",
+   "producer": "Cooperativa de Llíria",
+   "varieties": [
+    "Picual",
+    "Villalonga"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H002",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H002.png",
+   "producer_web": "https://lliria.coop"
+  },
+  {
+   "id": "H004",
+   "name": "Bikurim-Sierrra las Villas",
+   "producer": "S.C.A. San Francisco",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "ISO",
+    "IGP \"Aceite de Jaén\""
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H004",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H004.png",
+   "producer_web": "http://sierralasvillas.com/"
+  },
+  {
+   "id": "H005",
+   "name": "RH Gourmet Seleccion Aove Premium",
+   "producer": "Almazara Molero Maza - Agroavia S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Extremadura",
+    "country": "España",
+    "raw": "Extremadura, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Extremadura Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Extremadura Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H005",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H005.png",
+   "producer_web": "https://amoleromaza.com/"
+  },
+  {
+   "id": "H008",
+   "name": "Mi Chiquilla",
+   "producer": "Aceites Mi Chiquilla",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H008",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H008.png",
+   "producer_web": "http://aceitesmichiquilla.com"
+  },
+  {
+   "id": "H045",
+   "name": "GOYA® Premium Organics Extra Virgin Olive Oil",
+   "producer": "Goya España",
+   "varieties": [
+    "Hojiblanca",
+    "Picuda"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H045",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H045.png",
+   "producer_web": "https://goyaspain.com/"
+  },
+  {
+   "id": "H069",
+   "name": "Jordan Bio Olivenöl - nativ extra",
+   "producer": "Jordan Olivenöl GmbH",
+   "varieties": [
+    "Adramitiani",
+    "Kolovi"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "Ecológico",
+    "IFS",
+    "ISO",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Greece - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Local Variety",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Local Variety - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H069",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H069.png",
+   "producer_web": "https://jordanolivenoel.de/"
+  },
+  {
+   "id": "H093",
+   "name": "Lagrima Dorada Arbequina Cosecha Temprana",
+   "producer": "Bodegas Llano y Monte S.L.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Región de Murcia",
+    "country": "España",
+    "raw": "Región de Murcia, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Murcia Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Murcia Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H093",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H093.png",
+   "producer_web": "https://bodegasllanoymonte.com/"
+  },
+  {
+   "id": "H108",
+   "name": "San Giuliano Primér",
+   "producer": "Domenico Manca S.P.A. - Oleificio San Giuliano",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Italy",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Italy - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H108",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H108.png",
+   "producer_web": "https://sangiuliano.it"
+  },
+  {
+   "id": "H136",
+   "name": "1er Día de Cosecha Agatha Ruiz de la Prada by Señoríos de Relleu",
+   "producer": "Señorios de Relleu SL",
+   "varieties": [
+    "Alfafara",
+    "Arbequina",
+    "Blanqueta",
+    "Changlot real",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H136",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H136.png",
+   "producer_web": "http://senoriosderelleu.es"
+  },
+  {
+   "id": "H145",
+   "name": "Altiplano",
+   "producer": "Olivares del Altiplano SL",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H145",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H145.png",
+   "producer_web": "https://aceitedelaltiplano.com/"
+  },
+  {
+   "id": "H055",
+   "name": "Escornalbou",
+   "producer": "Agrícola i S.C. de Riudecanyes, SCCL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Cataluña Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Cataluña Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H055",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H055.png",
+   "producer_web": "https://escornalbougourmet.com/"
+  },
+  {
+   "id": "H090",
+   "name": "Dehesa el Molinillo Reserva de Familia",
+   "producer": "Dehesa el Molinillo",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H090",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H090.png",
+   "producer_web": "https://dehesaelmolinillo.com"
+  },
+  {
+   "id": "H156",
+   "name": "Terra Creta Grand Cru Koroneiki EVOO",
+   "producer": "Terra Creta",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Greece - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H156",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H156.png",
+   "producer_web": "http://terracreta.com"
+  },
+  {
+   "id": "H188",
+   "name": "Alauda Primer Día de Cosecha",
+   "producer": "Alauda Olive Oil",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H188",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H188.png",
+   "producer_web": "http://alaudaoliveoil.com"
+  },
+  {
+   "id": "H001",
+   "name": "San Diego",
+   "producer": "Almazara San Diego, S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Región de Murcia",
+    "country": "España",
+    "raw": "Región de Murcia, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Murcia Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Murcia Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H001",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H001.png",
+   "producer_web": "http://almazarasandiego.com"
+  },
+  {
+   "id": "H054",
+   "name": "El Campiñero Alfafara",
+   "producer": "Campoenguera, COOP.V.",
+   "varieties": [
+    "Alfafara"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H054",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H054.png",
+   "producer_web": "https://campoenguera.es/"
+  },
+  {
+   "id": "H151",
+   "name": "Olivarjona Cosecha Temprana",
+   "producer": "Olivarjona",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IGP \"Aceite de Jaén\""
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H151",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H151.png",
+   "producer_web": "http://olivarjona.es"
+  },
+  {
+   "id": "H158",
+   "name": "Terra Creta PGI Chania Crete EVOO",
+   "producer": "Terra Creta",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Greece - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H158",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H158.png",
+   "producer_web": "http://terracreta.com"
+  },
+  {
+   "id": "H007",
+   "name": "Octobris Verde Bio",
+   "producer": "Aceites Montaña, S.L",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H007",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H007.png",
+   "producer_web": "https://octobris.es/"
+  },
+  {
+   "id": "H017",
+   "name": "Albium Verge Extra Edició Especial",
+   "producer": "Agroalbium, S.L.",
+   "varieties": [
+    "Arbequina",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H017",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H017.png",
+   "producer_web": "https://albium.cat/"
+  },
+  {
+   "id": "H032",
+   "name": "Oli d'Oliva Argudell 100%",
+   "producer": "Mas Fuertes Products, S.L.",
+   "varieties": [
+    "Argudell"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H032",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H032.png",
+   "producer_web": "https://masfuertes.com"
+  },
+  {
+   "id": "H050",
+   "name": "Masolea",
+   "producer": "Masolea",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H050",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H050.png",
+   "producer_web": "https://masolea.com"
+  },
+  {
+   "id": "H057",
+   "name": "El Campiñero Monovarietal Villalonga",
+   "producer": "Campoenguera, COOP.V.",
+   "varieties": [
+    "Villalonga"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H057",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H057.png",
+   "producer_web": "https://campoenguera.es/"
+  },
+  {
+   "id": "H059",
+   "name": "Soberbio Manzanilla",
+   "producer": "Oleand Manzanilla Olive S.Coop.And.",
+   "varieties": [
+    "Manzanilla"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "BRC",
+    "IFS",
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H059",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H059.png",
+   "producer_web": "https://oleand.es/"
+  },
+  {
+   "id": "H175",
+   "name": "Casa de Abuelo Arbequina",
+   "producer": "Hacienda Nuestra Señora de los Dolores SL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H175",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H175.png",
+   "producer_web": "https://aovecasadeabuelo.com/"
+  },
+  {
+   "id": "H019",
+   "name": "Primer día de Cosecha",
+   "producer": "Finca Las Malezas",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H019",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H019.png",
+   "producer_web": "http://fincalasmalezas.com"
+  },
+  {
+   "id": "H101",
+   "name": "Rossio de Abrantes Frutado",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Cobrançosa",
+    "Picual",
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H101",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H101.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H171",
+   "name": "Azeite Porca de Murça DOP",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Cobrançosa",
+    "Cordovil",
+    "Madural",
+    "Verdeal"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H171",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H171.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H187",
+   "name": "Alauda Cosecha Temprana",
+   "producer": "Alauda Olive Oil",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H187",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H187.png",
+   "producer_web": "http://alaudaoliveoil.com"
+  },
+  {
+   "id": "H066",
+   "name": "Magia de Penyagolosa Canetera",
+   "producer": "Cooperativa Agrícola Sant Bertomeu d'Atzeneta Coop.V",
+   "varieties": [
+    "Canetera / Nana"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H066",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H066.png",
+   "producer_web": "https://depenyagolosa.com/"
+  },
+  {
+   "id": "H094",
+   "name": "Gallo Ancestral",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Picual",
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H094",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H094.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H102",
+   "name": "Orovalle",
+   "producer": "San Roque S.C.A",
+   "varieties": [
+    "Lechín de Granada"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H102",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H102.png",
+   "producer_web": "https://aceiteorovalle.com/"
+  },
+  {
+   "id": "H137",
+   "name": "Señorios de Relleu Organic Coupage",
+   "producer": "Señorios de Relleu SL",
+   "varieties": [
+    "Alfafara",
+    "Arbequina",
+    "Changlot real"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H137",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H137.png",
+   "producer_web": "http://senoriosderelleu.es"
+  },
+  {
+   "id": "H167",
+   "name": "Azeite Porca de Murça Biológico",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Cobrançosa",
+    "Cordovil",
+    "Madural",
+    "Verdeal"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H167",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H167.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H024",
+   "name": "AOVE Arbequina Cosecha Propia",
+   "producer": "AHERCA 2020, S.L.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H024",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H024.png",
+   "producer_web": "http://pagosdeaherca.com"
+  },
+  {
+   "id": "H088",
+   "name": "Dehesa el Molinillo Tradición",
+   "producer": "Dehesa el Molinillo",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H088",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H088.png",
+   "producer_web": "https://dehesaelmolinillo.com"
+  },
+  {
+   "id": "H138",
+   "name": "Eoloe",
+   "producer": "Eoloe",
+   "varieties": [
+    "Pajarero"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H138",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H138.png",
+   "producer_web": "https://eoloe.es"
+  },
+  {
+   "id": "H034",
+   "name": "Suo Tempore by Raig d’Arbeca",
+   "producer": "Graell Ecològics 17-19 SL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H034",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H034.png",
+   "producer_web": "https://raigdarbeca.com"
+  },
+  {
+   "id": "H064",
+   "name": "Kallas Extra Virgin Olive Oil",
+   "producer": "Natura Rodos",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Greece - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H064",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H064.png",
+   "producer_web": "https://naturarodos.gr"
+  },
+  {
+   "id": "H089",
+   "name": "Dehesa el Molinilo Empeltre",
+   "producer": "Dehesa el Molinillo",
+   "varieties": [
+    "Empeltre"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H089",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H089.png",
+   "producer_web": "https://dehesaelmolinillo.com"
+  },
+  {
+   "id": "H092",
+   "name": "Lagrima Dorada Picual Selección Especial",
+   "producer": "Bodegas Llano y Monte S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Región de Murcia",
+    "country": "España",
+    "raw": "Región de Murcia, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Murcia Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Murcia Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H092",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H092.png",
+   "producer_web": "https://bodegasllanoymonte.com/"
+  },
+  {
+   "id": "H096",
+   "name": "Gallo Reserva",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Cobrançosa",
+    "Picual",
+    "Cordovil",
+    "Verdeal"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H096",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H096.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H186",
+   "name": "Leyenda de Olivo Milenario Edición Limitada",
+   "producer": "Leyenda de Olivo, S.C.",
+   "varieties": [
+    "Farga"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H186",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H186.png",
+   "producer_web": "https://leyendadeolivo.com"
+  },
+  {
+   "id": "H184",
+   "name": "La Osera Variedad Picual",
+   "producer": "Jesús Peña Rodríguez",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H184",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H184.png",
+   "producer_web": "http://laoseraaove.es"
+  },
+  {
+   "id": "H015",
+   "name": "Origen AOVE Primer Día de Cosecha",
+   "producer": "Aceites Verde Íbero S.L",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H015",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H015.png",
+   "producer_web": "https://verdeibero.com"
+  },
+  {
+   "id": "H030",
+   "name": "Pagos del Guerrer Coratina",
+   "producer": "Cooperativa Agrícola V del Camp Sant Pere",
+   "varieties": [
+    "Coratina"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE C. Valenciana Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE C. Valenciana Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H030",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H030.png",
+   "producer_web": "https://coopmoixent.com/"
+  },
+  {
+   "id": "H068",
+   "name": "Jordan Olivenöl - nativ extra",
+   "producer": "Jordan Olivenöl GmbH",
+   "varieties": [
+    "Adramitiani",
+    "Kolovi"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "IFS",
+    "ISO",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Greece - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Local Variety",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Local Variety - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H068",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H068.png",
+   "producer_web": "https://jordanolivenoel.de/"
+  },
+  {
+   "id": "H114",
+   "name": "Rosmaninho Praemium",
+   "producer": "Cooperativa de Olivicultores de Valpaços, CRL",
+   "varieties": [
+    "Cobrançosa",
+    "Madural",
+    "Verdeal"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H114",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H114.png",
+   "producer_web": "https://azeite-valpacos.com/en/"
+  },
+  {
+   "id": "H131",
+   "name": "Valle de Ricote Coupage",
+   "producer": "Alimentos Valle de Ricote SL",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Región de Murcia",
+    "country": "España",
+    "raw": "Región de Murcia, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Murcia Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Murcia Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H131",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H131.png",
+   "producer_web": "http://aceitevalledericote.com"
+  },
+  {
+   "id": "H146",
+   "name": "Aove Premier",
+   "producer": "S. Coop. And. Ntra. Sra. del Castillo",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H146",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H146.png",
+   "producer_web": "https://aceitejarabancil.com"
+  },
+  {
+   "id": "H185",
+   "name": "Montes Norte",
+   "producer": "Grupo Montes Norte",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H185",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H185.png",
+   "producer_web": "https://grupomontesnorte.com/"
+  },
+  {
+   "id": "H196",
+   "name": "Oro de Baeza Picual",
+   "producer": "Oleandaluza, S.A.T.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IGP \"Aceite de Jaén\""
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H196",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H196.png",
+   "producer_web": "http://oleandaluza.com"
+  },
+  {
+   "id": "H042",
+   "name": "Masía Vilaplana",
+   "producer": "Masía Vilaplana",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H042",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H042.png",
+   "producer_web": "http://masiavilaplana.es"
+  },
+  {
+   "id": "H083",
+   "name": "1º Cortijero",
+   "producer": "Viñaoliva Sociedad Cooperativa",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Extremadura",
+    "country": "España",
+    "raw": "Extremadura, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Extremadura Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Extremadura Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H083",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H083.png",
+   "producer_web": "https://vinaoliva.com/"
+  },
+  {
+   "id": "H117",
+   "name": "Señorío de Camarasa",
+   "producer": "SCA Santa Isabel de Torres",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Andalucía Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Andalucía Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H117",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H117.png",
+   "producer_web": "https://santaisabeldetorres.com/"
+  },
+  {
+   "id": "H058",
+   "name": "Soberbio Hojiblanca",
+   "producer": "Oleand Manzanilla Olive S.Coop.And.",
+   "varieties": [
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "BRC",
+    "IFS",
+    "ISO"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H058",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H058.png",
+   "producer_web": "https://oleand.es/"
+  },
+  {
+   "id": "H037",
+   "name": "Lo Canetà Regués",
+   "producer": "Marti Roca Ecologic S.C.P",
+   "varieties": [
+    "Reguès / Morrut"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H037",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H037.png",
+   "producer_web": "https://locaneta.com/"
+  },
+  {
+   "id": "H100",
+   "name": "Rossio de Abrantes Verde",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Picual",
+    "Cobrançosa",
+    "Arbosana"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H100",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H100.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H190",
+   "name": "Elixir Picual de Marsala",
+   "producer": "Marsala Hacienda Agrícola SL",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H190",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H190.png",
+   "producer_web": "https://compraraceitevirgenextra.com/"
+  },
+  {
+   "id": "H103",
+   "name": "Ayozar Temprano",
+   "producer": "Froilán Albacete S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H103",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H103.png",
+   "producer_web": "https://aceitesayozar.com/"
+  },
+  {
+   "id": "H129",
+   "name": "Lagarices",
+   "producer": "Lagarices - Azeites do Alentejo, LDA",
+   "varieties": [
+    "Blanqueta",
+    "Galega",
+    "Picual"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Portugal",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Portugal - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H129",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H129.png",
+   "producer_web": "http://lagarices.pt"
+  },
+  {
+   "id": "H051",
+   "name": "Aceite de Oliva Virgen Extra Gourmet Lechín",
+   "producer": "Península Hacienda el Tesorito",
+   "varieties": [
+    "Lechín"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H051",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H051.png",
+   "producer_web": "https://peninsula.com.es/index-es.html"
+  },
+  {
+   "id": "H060",
+   "name": "Soberbio Picual",
+   "producer": "Oleand Manzanilla Olive S.Coop.And.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "BRC",
+    "IFS",
+    "ISO"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H060",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H060.png",
+   "producer_web": "https://oleand.es/"
+  },
+  {
+   "id": "H074",
+   "name": "Oli d'Onil Alfafarenca",
+   "producer": "Cooperativa Agrícola Virgen de la Salud",
+   "varieties": [
+    "Alfafarenca"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H074",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H074.png",
+   "producer_web": "http://olideonil.com/"
+  },
+  {
+   "id": "H080",
+   "name": "1921",
+   "producer": "Camp de Bellaguarda SCCL (Olis Bellaguarda)",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Cataluña Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Cataluña Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H080",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H080.png",
+   "producer_web": "https://olisbellaguarda.com/es/"
+  },
+  {
+   "id": "H168",
+   "name": "Azeite Porca de Murça Cordovil",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Cordovil"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H168",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H168.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H177",
+   "name": "Quinta do Javali",
+   "producer": "Sociedade Agrícola Quinta do Javali, LDA",
+   "varieties": [
+    "Cobrançosa",
+    "Cordovil",
+    "Madural",
+    "Verdeal"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H177",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H177.png",
+   "producer_web": "https://olisfoga.com/"
+  },
+  {
+   "id": "H013",
+   "name": "Tío Raimundo Sapena ( Oligarum • Elixir de Vida)",
+   "producer": "Oligarum • Elixir de Vida",
+   "varieties": [
+    "Picual",
+    "Villalonga"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H013",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H013.png",
+   "producer_web": "https://olidexabia.com/"
+  },
+  {
+   "id": "H020",
+   "name": "Oliova",
+   "producer": "MK Danismanlik Egitim Tibbi Urunler Ltd. Sti.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Turquía",
+    "raw": "Turquía"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Mejor AOVE Turquia",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Mejor AOVE Turquia - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H020",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H020.png",
+   "producer_web": "https://www.herbafarm.com.tr/oliova"
+  },
+  {
+   "id": "H049",
+   "name": "Olirrubia",
+   "producer": "El Progreso Sociedad Cooperativa de Castilla La Mancha",
+   "varieties": [
+    "Cornicabra"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Castilla La Mancha Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Castilla La Mancha Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H049",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H049.png",
+   "producer_web": "https://bodegaselprogreso.com/"
+  },
+  {
+   "id": "H113",
+   "name": "Radix Nostra Milenario",
+   "producer": "Oli de Sant Jordi S.L",
+   "varieties": [
+    "Farga"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H113",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H113.png",
+   "producer_web": "https://radixnostra.com/"
+  },
+  {
+   "id": "H180",
+   "name": "Monteoliva Oro Ecológico",
+   "producer": "Cooperativa Olivarera Virgen de la Sierra de Cabra SCA",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H180",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H180.png",
+   "producer_web": "https://monteoliva.com/"
+  },
+  {
+   "id": "H097",
+   "name": "Gallo Gold Selection",
+   "producer": "Gallo Worldwide",
+   "varieties": [
+    "Cobrançosa",
+    "Picual",
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE de Envasador/Comercializador",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE de Envasador/Comercializador - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H097",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H097.png",
+   "producer_web": "https://galloportugal.com/"
+  },
+  {
+   "id": "H112",
+   "name": "Radix Nostra Nana",
+   "producer": "Oli de Sant Jordi S.L",
+   "varieties": [
+    "Canetera / Nana"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H112",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H112.png",
+   "producer_web": "https://radixnostra.com/"
+  },
+  {
+   "id": "H115",
+   "name": "Τέχνη Ελαίας",
+   "producer": "Τέχνη Ελαίας",
+   "varieties": [
+    "Manaki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Greece - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Innovation",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Innovation - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H115",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H115.png",
+   "producer_web": "http://artistryofoliveoil.com/"
+  },
+  {
+   "id": "H122",
+   "name": "Petra - Crosodi",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Crosodi"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Jordan",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Jordan - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H122",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H122.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H124",
+   "name": "Petra - Mandarin",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Nabali",
+    "Baladi",
+    "Barnea K18"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "1.º premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "1.º premio Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H124",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H124.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H046",
+   "name": "GOYA® Robusto Extra Virgin Olive Oil",
+   "producer": "Goya España",
+   "varieties": [
+    "Arbequina",
+    "Hojiblanca"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H046",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H046.png",
+   "producer_web": "https://goyaspain.com/"
+  },
+  {
+   "id": "H153",
+   "name": "Terra Creta Infusions Basil, Extra Virgin Olive Oil naturally infused with fresh basil",
+   "producer": "Terra Creta",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "IFS"
+   ],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H153",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H153.png",
+   "producer_web": "http://terracreta.com"
+  },
+  {
+   "id": "H157",
+   "name": "Terra Creta 42 premium blend EVOO",
+   "producer": "Terra Creta",
+   "varieties": [
+    "Adramitiani",
+    "Arbequina",
+    "Arbosana",
+    "Coratina",
+    "Cornicabra",
+    "Frantoio",
+    "Hojiblanca",
+    "Kolovi",
+    "Koroneiki",
+    "Manaki",
+    "Manzanilla",
+    "Nocellara del belice",
+    "Picual",
+    "Picuda",
+    "Souri"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Greece - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Local Variety",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Local Variety - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H157",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H157.png",
+   "producer_web": "http://terracreta.com"
+  },
+  {
+   "id": "H192",
+   "name": "Lagrimas de San Roque",
+   "producer": "Grupo Olivareros SL",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H192",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H192.png",
+   "producer_web": "https://grupoolivareros.com"
+  },
+  {
+   "id": "H011",
+   "name": "Oliquina",
+   "producer": "Oliquina",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H011",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H011.png",
+   "producer_web": "https://masencalma.com/oliquina/"
+  },
+  {
+   "id": "H052",
+   "name": "Amalia Morena",
+   "producer": "Amalia Morena",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H052",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H052.png",
+   "producer_web": "http://elaceite.es/"
+  },
+  {
+   "id": "H065",
+   "name": "Magia de Penyagolosa Selección",
+   "producer": "Cooperativa Agrícola Sant Bertomeu d'Atzeneta Coop.V",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H065",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H065.png",
+   "producer_web": "https://depenyagolosa.com/"
+  },
+  {
+   "id": "H075",
+   "name": "Oli d'Onil Cuquillo",
+   "producer": "Cooperativa Agrícola Virgen de la Salud",
+   "varieties": [
+    "Lechín de Granada"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H075",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H075.png",
+   "producer_web": "http://olideonil.com/"
+  },
+  {
+   "id": "H085",
+   "name": "El Henazar Selección Temprana",
+   "producer": "Cooperativa Olivarera Ntra. Sra. de la Consolación,S.C.A.",
+   "varieties": [
+    "Picudo"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "IFS"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H085",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H085.png",
+   "producer_web": "https://elhenazar.es"
+  },
+  {
+   "id": "H111",
+   "name": "Agricola I Secio de Credit de Riudoms SCCL",
+   "producer": "Agrícola i Secció de Crèdit de Riudoms S.C.C.L.",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Cataluña Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Cataluña Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H111",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H111.png",
+   "producer_web": "https://cooperativariudoms.com"
+  },
+  {
+   "id": "H123",
+   "name": "Petra - Chili",
+   "producer": "Petra Olive",
+   "varieties": [
+    "Nabali",
+    "Baladi",
+    "Barnea K18"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Jordan",
+    "raw": "Jordan"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H123",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H123.png",
+   "producer_web": "http://petraolive.com"
+  },
+  {
+   "id": "H079",
+   "name": "D’Argila",
+   "producer": "D'Argila Alimentación SL",
+   "varieties": [
+    "Blanqueta",
+    "Cornicabra",
+    "Mançanella",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H079",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H079.png",
+   "producer_web": "http://fincadargila.com"
+  },
+  {
+   "id": "H154",
+   "name": "Terra Creta Infusions Garlic, Extra Virgin Olive Oil naturally infused with garlic",
+   "producer": "Terra Creta",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H154",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H154.png",
+   "producer_web": "http://terracreta.com"
+  },
+  {
+   "id": "H026",
+   "name": "Habitat AOVE Ecológico y Regenerativo",
+   "producer": "Habitat Aove",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H026",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H026.png",
+   "producer_web": "http://habitataove.com"
+  },
+  {
+   "id": "H028",
+   "name": "An Alfarara En Verde",
+   "producer": "AN Polop Martinez s.c",
+   "varieties": [
+    "Alfafarenca"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H028",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H028.png",
+   "producer_web": null
+  },
+  {
+   "id": "H073",
+   "name": "Oli d'Onil Blanqueta",
+   "producer": "Cooperativa Agrícola Virgen de la Salud",
+   "varieties": [
+    "Blanqueta"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H073",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H073.png",
+   "producer_web": "http://olideonil.com/"
+  },
+  {
+   "id": "H159",
+   "name": "MariOli (Condimento de aove, pebrella y agua de mar)",
+   "producer": "SAT Agrofruit",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H159",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H159.png",
+   "producer_web": "https://castelldelacosturera.com"
+  },
+  {
+   "id": "H070",
+   "name": "Jordan Olivenöl - Bambatsa - nativ extra",
+   "producer": "Jordan Olivenöl GmbH",
+   "varieties": [
+    "Adramitiani",
+    "Kolovi"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "IFS",
+    "ISO",
+    "Halal"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Greece",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Greece - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Local Variety",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Local Variety - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H070",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H070.png",
+   "producer_web": "https://jordanolivenoel.de/"
+  },
+  {
+   "id": "H155",
+   "name": "Terra Creta Infusions Lemon, Extra Virgin Olive Oil naturally infused with lemon",
+   "producer": "Terra Creta",
+   "varieties": [
+    "Koroneiki"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Grecia",
+    "raw": "Grecia"
+   },
+   "seals": [
+    "IFS"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H155",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H155.png",
+   "producer_web": "http://terracreta.com"
+  },
+  {
+   "id": "H152",
+   "name": "Olibeas",
+   "producer": "OLIBEAS",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H152",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H152.png",
+   "producer_web": "http://olibeas.com"
+  },
+  {
+   "id": "H164",
+   "name": "28 Gold Envero",
+   "producer": "28 Gold",
+   "varieties": [
+    "Manzanilla Cacereña"
+   ],
+   "origin": {
+    "region": "Extremadura",
+    "country": "España",
+    "raw": "Extremadura, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "2.º premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Mejor AOVE Extremadura Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "2.º premio Mejor AOVE Extremadura Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H164",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H164.png",
+   "producer_web": "https://instagram.com/aove_28_gold/"
+  },
+  {
+   "id": "H165",
+   "name": "Azeite Porca de Murça Cacau",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Cordovil"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Condimento de Aceite de oliva - ESAO Awards 25/26"
+    },
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Innovation",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Innovation - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H165",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H165.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H147",
+   "name": "Oliart",
+   "producer": "Oliart",
+   "varieties": [
+    "Coupage"
+   ],
+   "origin": {
+    "region": "Illes Balears",
+    "country": "España",
+    "raw": "Illes Balears, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Islas Baleares Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Islas Baleares Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H147",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H147.png",
+   "producer_web": "https://oliart.es/"
+  },
+  {
+   "id": "H053",
+   "name": "De la Lola",
+   "producer": "De la Lola",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H053",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H053.png",
+   "producer_web": "http://delalola.es"
+  },
+  {
+   "id": "H014",
+   "name": "Verde Íbero",
+   "producer": "Aceites Verde Íbero S.L",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H014",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H014.png",
+   "producer_web": "https://verdeibero.com"
+  },
+  {
+   "id": "H035",
+   "name": "Zangaria",
+   "producer": "Geoterme Gestão de Activos, Lda.",
+   "varieties": [
+    "Galega"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H035",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H035.png",
+   "producer_web": "https://zangaria.pt/"
+  },
+  {
+   "id": "H043",
+   "name": "GOYA® Extra Virgin Olive Oil",
+   "producer": "Goya España",
+   "varieties": [
+    "Arbequina",
+    "Hojiblanca",
+    "Manzanilla",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H043",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H043.png",
+   "producer_web": "https://goyaspain.com/"
+  },
+  {
+   "id": "H125",
+   "name": "Zailea Oro",
+   "producer": "Cooperativa Santa Mónica",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H125",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H125.png",
+   "producer_web": "https://cooperativasantamonica.com"
+  },
+  {
+   "id": "H163",
+   "name": "28 Gold Cosecha Temprana",
+   "producer": "28 Gold",
+   "varieties": [
+    "Manzanilla Cacereña"
+   ],
+   "origin": {
+    "region": "Extremadura",
+    "country": "España",
+    "raw": "Extremadura, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "3.º premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Mejor AOVE Extremadura Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "3.º premio Mejor AOVE Extremadura Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H163",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H163.png",
+   "producer_web": "https://instagram.com/aove_28_gold/"
+  },
+  {
+   "id": "H176",
+   "name": "Tessara",
+   "producer": "Finca Molí Coloma SL",
+   "varieties": [
+    "Coriana"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Cataluña Productor",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Cataluña Productor ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H176",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H176.png",
+   "producer_web": "https://molicoloma.com/"
+  },
+  {
+   "id": "H193",
+   "name": "D. Manuel Premium DOP 100% Galega",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Cano, CRL",
+   "varieties": [
+    "Galega"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H193",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H193.png",
+   "producer_web": "https://caocazeite.pt"
+  },
+  {
+   "id": "H197",
+   "name": "Óleo Victoria G.R.",
+   "producer": "Óleo Victoria G.R.",
+   "varieties": [
+    "Hojiblanca",
+    "Picual",
+    "Picuda"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H197",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H197.png",
+   "producer_web": null
+  },
+  {
+   "id": "H048",
+   "name": "GOYA® Garlic Extra Virgin Olive Oil",
+   "producer": "Goya España",
+   "varieties": [
+    "Arbequina",
+    "Hojiblanca",
+    "Manzanilla",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Condimento de Aceite de oliva",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Condimento de Aceite de oliva - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H048",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H048.png",
+   "producer_web": "https://goyaspain.com/"
+  },
+  {
+   "id": "H091",
+   "name": "Racó de Payá",
+   "producer": "Racó de paya",
+   "varieties": [
+    "Alfafarenca"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H091",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H091.png",
+   "producer_web": "https://racodepaya.es/"
+  },
+  {
+   "id": "H025",
+   "name": "Prophenoil Skin Care",
+   "producer": "Herriza de la Lobilla (Oleico Pallarés SL)",
+   "varieties": [],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "EX-AEQUO",
+     "position_number": null,
+     "finalist": false,
+     "category": "Innovation",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "EX-AEQUO Innovation - ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H025",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H025.png",
+   "producer_web": "https://prophenoil.com/"
+  },
+  {
+   "id": "H061",
+   "name": "Olibest",
+   "producer": "Olibest, Gestão Agrícola Lda",
+   "varieties": [
+    "Cobrançosa"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [
+    "IFS"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H061",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H061.png",
+   "producer_web": "https://olibest.pt/"
+  },
+  {
+   "id": "H071",
+   "name": "Pilares P",
+   "producer": "Pilares Aceite de Autor",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico",
+    "Demeter"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H071",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H071.png",
+   "producer_web": "http://pilaresaceitedeautor.com"
+  },
+  {
+   "id": "H076",
+   "name": "Seleção - Cooperativa Agrícola de Moura e Barrancos",
+   "producer": "Cooperativa Agrícola de Moura e Barrancos",
+   "varieties": [
+    "Arbequina",
+    "Cobrançosa",
+    "Picual"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H076",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H076.png",
+   "producer_web": "http://coopmourabarrancos.com/"
+  },
+  {
+   "id": "H082",
+   "name": "Quiviroliva - San Ildefonso Lechín Ecológico - Almodovar del Río",
+   "producer": "Aceite San Ildefonso",
+   "varieties": [
+    "Lechín"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H082",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H082.png",
+   "producer_web": "https://aceitesanildefonso.es"
+  },
+  {
+   "id": "H084",
+   "name": "AOVE Sin Filtrar Valdequemao Gold",
+   "producer": "Soc. Coop. San Isidro (Valdequemao Vides & Vinos)",
+   "varieties": [
+    "Manzanilla"
+   ],
+   "origin": {
+    "region": "Extremadura",
+    "country": "España",
+    "raw": "Extremadura, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Mejor AOVE Extremadura Cooperativa",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Finalista Mejor AOVE Extremadura Cooperativa ESAO Awards 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H084",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H084.png",
+   "producer_web": "https://cooperativasanisidro.com/"
+  },
+  {
+   "id": "H086",
+   "name": "Les Oliveres",
+   "producer": "Les OLiveres",
+   "varieties": [
+    "Vera del Vallés"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H086",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H086.png",
+   "producer_web": "https://lesoliveres.eu/"
+  },
+  {
+   "id": "H143",
+   "name": "Azeite Mendes - Jóia",
+   "producer": "Agri-Mendes - Agricultura e Comércio, Lda",
+   "varieties": [
+    "Cobrançosa",
+    "Picual"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H143",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H143.png",
+   "producer_web": "https://agrimendes.com/"
+  },
+  {
+   "id": "H148",
+   "name": "Masía La Mota",
+   "producer": "Masía La Mota",
+   "varieties": [
+    "Alfafarenca"
+   ],
+   "origin": {
+    "region": "Comunitat Valenciana",
+    "country": "España",
+    "raw": "Comunitat Valenciana, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H148",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H148.png",
+   "producer_web": "http://masialamota.com"
+  },
+  {
+   "id": "H172",
+   "name": "Azeite Porca de Murça Verdeal",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Verdeal"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H172",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H172.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H047",
+   "name": "GOYA® Truffle Extra Virgin Olive Oil",
+   "producer": "Goya España",
+   "varieties": [
+    "Arbequina",
+    "Hojiblanca",
+    "Manzanilla",
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "BRC",
+    "IFS",
+    "ISO",
+    "Kosher"
+   ],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H047",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H047.png",
+   "producer_web": "https://goyaspain.com/"
+  },
+  {
+   "id": "H081",
+   "name": "Aceite de oliva aromatizado con trufa",
+   "producer": "Camp de Bellaguarda SCCL (Olis Bellaguarda)",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H081",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H081.png",
+   "producer_web": "https://olisbellaguarda.com/es/"
+  },
+  {
+   "id": "H166",
+   "name": "Azeite Porca de Murça Castanha Judia",
+   "producer": "Cooperativa Agrícola dos Olivicultores de Murça, CRL",
+   "varieties": [
+    "Cordovil"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Portugal",
+    "raw": "Portugal"
+   },
+   "seals": [],
+   "awards": [],
+   "bottle_page_url": "https://info.esao.es/producto?p=H166",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H166.png",
+   "producer_web": "https://caom.pt/coop/index.php"
+  },
+  {
+   "id": "H200",
+   "name": "Don Gioacchino DOP '25/'26",
+   "producer": "Sabino Leone",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Primer premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Verde intenso",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Primer premio Verde intenso - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H200",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H200.png",
+   "producer_web": "https://www.sabinoleone.it/"
+  },
+  {
+   "id": "H201",
+   "name": "Oleoestepa",
+   "producer": "S.C.A. Nuestra Señora de la Fuensanta de Oleoestepa",
+   "varieties": [],
+   "origin": {
+    "region": "",
+    "country": "España",
+    "raw": "España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Primer premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Verde medio",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Primer premio Verde medio - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H201",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H201.png",
+   "producer_web": "https://www.oleoestepa.com/"
+  },
+  {
+   "id": "H203",
+   "name": "Mestral",
+   "producer": "Cooperativa Agrícola de Cambrils SCCL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "",
+    "country": "España",
+    "raw": "España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Primer premio",
+     "position_number": 1,
+     "finalist": false,
+     "category": "Maduro",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Primer premio Maduro - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H203",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H203.png",
+   "producer_web": "http://coopcambrils.com"
+  },
+  {
+   "id": "H206",
+   "name": "O-Med",
+   "producer": "O-Med/Venchipa S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Frutado Verde Dulce",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Frutado Verde Dulce - Alimentos de España 25/26"
+    },
+    {
+     "position": "Segundo premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "1º Verde medio",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Segundo premio 1º Verde medio - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H206",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H206.png",
+   "producer_web": "https://www.omedoil.com/es/"
+  },
+  {
+   "id": "H207",
+   "name": "Oro de Cánava",
+   "producer": "Oro de Cánava - Nuestra Señora de los Remedios",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "ISO"
+   ],
+   "awards": [
+    {
+     "position": "Segundo premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "2º Verde medio",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Segundo premio 2º Verde medio - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H207",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H207.png",
+   "producer_web": "https://www.orodecanava.com/"
+  },
+  {
+   "id": "H208",
+   "name": "Pago de Valdecuerdas",
+   "producer": "Grupo Valdecuevas Agro S.L.U",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Castilla y León",
+    "country": "España",
+    "raw": "Castilla y León, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Segundo premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Verde ligero",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Segundo premio Verde ligero - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H208",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H208.png",
+   "producer_web": "https://tienda.grupovaldecuevas.es/producto/aceite-de-oliva-virgen-extra-arbequina-500-ml/"
+  },
+  {
+   "id": "H209",
+   "name": "Natyoure",
+   "producer": "Frantoio Oleario Mossa Domenica",
+   "varieties": [],
+   "origin": {
+    "region": "",
+    "country": "Italia",
+    "raw": "Italia"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Segundo premio",
+     "position_number": 2,
+     "finalist": false,
+     "category": "Pequeños productores",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Segundo premio Pequeños productores - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H209",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H209.png",
+   "producer_web": "https://www.natyoure.it/product-category/extra-vergine-di-oliva/"
+  },
+  {
+   "id": "H210",
+   "name": "Olivasur Natural",
+   "producer": "Olivasur Natural, S.L.",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Tercer premio",
+     "position_number": 3,
+     "finalist": false,
+     "category": "Pequeños productores",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Tercer premio Pequeños productores - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H210",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H210.png",
+   "producer_web": null
+  },
+  {
+   "id": "H211",
+   "name": "Olibaeza",
+   "producer": "S.C.A. del Campo El Alcázar",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Verde medio",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Finalista Verde medio - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H211",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H211.png",
+   "producer_web": "https://www.olibaeza.com/"
+  },
+  {
+   "id": "H212",
+   "name": "Picualia",
+   "producer": "Agrícola de Bailén Virgen de Zocueca S.COOP.AND",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Premio",
+     "position_number": null,
+     "finalist": false,
+     "category": "Frutado Verde Amargo",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Premio Frutado Verde Amargo - Alimentos de España 25/26"
+    },
+    {
+     "position": "Premio",
+     "position_number": null,
+     "finalist": false,
+     "category": "Especial Mejor AOVE",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Premio Especial Mejor AOVE - Alimentos de España 25/26"
+    },
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Verde medio",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Finalista Verde medio - COI 25-26"
+    },
+    {
+     "position": "Estrella",
+     "position_number": null,
+     "finalist": false,
+     "category": "Estrella ESAO",
+     "program": "ESAO Awards",
+     "season": "25/26",
+     "raw": "Estrella ESAO 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H212",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H212.png",
+   "producer_web": "https://www.picualia.com/"
+  },
+  {
+   "id": "H214",
+   "name": "Almagre",
+   "producer": "Petra Villaescusa Arreaza / Aceites Almagre",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Castilla-La Mancha",
+    "country": "España",
+    "raw": "Castilla-La Mancha, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Pequeños productores",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Finalista Pequeños productores - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H214",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H214.png",
+   "producer_web": "https://www.aceitesalmagre.com/"
+  },
+  {
+   "id": "H215",
+   "name": "555",
+   "producer": "Terraverne 2020, S.L.",
+   "varieties": [],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Pequeños productores",
+     "program": "COI",
+     "season": "25/26",
+     "raw": "Finalista Pequeños productores - COI 25-26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H215",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H215.png",
+   "producer_web": "https://www.terraverne.com/"
+  },
+  {
+   "id": "H216",
+   "name": "Ceolpe",
+   "producer": "Centre Oleícola del Penedés, SCCL",
+   "varieties": [],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Premio",
+     "position_number": null,
+     "finalist": false,
+     "category": "Frutado Maduro",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Premio Frutado Maduro - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H216",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H216.png",
+   "producer_web": "https://ceolpe.com/"
+  },
+  {
+   "id": "H217",
+   "name": "Finca Badenes, Cosecha Temprana Picual",
+   "producer": "Aires de Jaén, SA",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Frutado Verde Amargo",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Frutado Verde Amargo - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H217",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H217.png",
+   "producer_web": "https://www.airesdejaen.com/"
+  },
+  {
+   "id": "H218",
+   "name": "Mas Tarrés",
+   "producer": "Olis Solé, SL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Frutado Maduro",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Frutado Maduro - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H218",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H218.png",
+   "producer_web": "https://www.olissole.com/"
+  },
+  {
+   "id": "H219",
+   "name": "Montebrione",
+   "producer": "Agrícola de Montbrío del Camp, SCCL",
+   "varieties": [
+    "Arbequina"
+   ],
+   "origin": {
+    "region": "Cataluña",
+    "country": "España",
+    "raw": "Cataluña, España"
+   },
+   "seals": [],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Frutado Maduro",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Frutado Maduro - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H219",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H219.png",
+   "producer_web": "https://www.montebrione.cat/ca/"
+  },
+  {
+   "id": "H220",
+   "name": "Oro Bailen Ecológico",
+   "producer": "Aceites Oro Bailén Galgón 99, SL",
+   "varieties": [
+    "Picual"
+   ],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Producción Ecológica",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Producción Ecológica - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H220",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H220.png",
+   "producer_web": "https://www.orobailen.com/"
+  },
+  {
+   "id": "H221",
+   "name": "Finca La Torre",
+   "producer": "Aceites Finca la Torre, SLU",
+   "varieties": [],
+   "origin": {
+    "region": "Andalucía",
+    "country": "España",
+    "raw": "Andalucía, España"
+   },
+   "seals": [
+    "Ecológico"
+   ],
+   "awards": [
+    {
+     "position": "Finalista",
+     "position_number": null,
+     "finalist": true,
+     "category": "Producción Ecológica",
+     "program": "Alimentos de España",
+     "season": "25/26",
+     "raw": "Finalista Producción Ecológica - Alimentos de España 25/26"
+    }
+   ],
+   "bottle_page_url": "https://info.esao.es/producto?p=H221",
+   "image_url": "https://info.esao.es/hubfs/fotos-premios-2025-26/H221.png",
+   "producer_web": "https://fincalatorre.com/"
+  }
+ ]
+}
