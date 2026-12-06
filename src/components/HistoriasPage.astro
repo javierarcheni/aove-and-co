@@ -15,10 +15,27 @@ const copy = historiasHub[lang]
 
 const guidePath = pathFor('premios', lang)
 const variedadesPath = pathFor('variedades', lang)
+const etiquetasPath = pathFor('historiaEtiquetas', lang)
+const controlesPath = pathFor('historiaControles', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
 	new Intl.NumberFormat(lang === 'es' ? 'es-ES' : 'en-GB').format(value)
+const contentItems = [
+	{
+		pageId: copy.featured.pageId,
+		title: copy.featured.title
+	},
+	...copy.cards.map((card) => ({
+		pageId: card.pageId,
+		title: card.title
+	})),
+	{ pageId: 'premios' as const, title: copy.premiosTitle },
+	{ pageId: 'variedades' as const, title: copy.variedadesTitle },
+	{ pageId: 'historiaEtiquetas' as const, title: copy.etiquetasTitle },
+	{ pageId: 'historiaControles' as const, title: copy.controlesTitle }
+]
+const site = Astro.site?.origin ?? 'https://aoveyco.com'
 
 const imagenes = {
 	H067: cvImage,
@@ -29,6 +46,28 @@ const imagenes = {
 ---
 
 <main>
+	<script
+		type="application/ld+json"
+		set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'CollectionPage',
+			name: copy.metaTitle,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			isPartOf: { '@id': `${site}/#website` },
+			mainEntity: {
+				'@type': 'ItemList',
+				numberOfItems: contentItems.length,
+				itemListElement: contentItems.map((item, index) => ({
+					'@type': 'ListItem',
+					position: index + 1,
+					name: item.title,
+					url: `${site}${pathFor(item.pageId, lang)}`
+				}))
+			}
+		})}
+	/>
+
 	<section class="relative overflow-hidden">
 		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
 			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
@@ -192,6 +231,42 @@ const imagenes = {
 						</h3>
 						<p class="mt-2 text-sm leading-relaxed text-cream-300">
 							{copy.variedadesText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={etiquetasPath}
+						data-track="cta_historias_etiquetas"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.etiquetasTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.etiquetasText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={controlesPath}
+						data-track="cta_historias_controles"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.controlesTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.controlesText}
 						</p>
 						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
 							→

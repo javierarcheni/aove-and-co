@@ -46,6 +46,14 @@ export const routes = {
     es: "/historias/lo-que-un-palmares-no-te-cuenta/",
     en: "/en/stories/what-an-awards-list-doesnt-tell-you/"
   },
+  historiaEtiquetas: {
+    es: "/historias/etiquetas-aceite-oliva-sin-mitos/",
+    en: "/en/stories/olive-oil-labels-without-myths/"
+  },
+  historiaControles: {
+    es: "/historias/controles-calidad-aceite-almazara/",
+    en: "/en/stories/olive-oil-quality-controls-mill/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

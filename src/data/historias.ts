@@ -39,6 +39,10 @@ export const historiasHub: Record<
 		premiosText: string;
 		variedadesTitle: string;
 		variedadesText: string;
+		etiquetasTitle: string;
+		etiquetasText: string;
+		controlesTitle: string;
+		controlesText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -100,13 +104,19 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Dos recursos para consultar cuando quieras: los aceites premiados de la campaña y las variedades que hay detrás.",
+			"Cuatro recursos para consultar cuando quieras: premios, variedades y dos guías para entender la etiqueta y los controles de almazara.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
 		variedadesTitle: "Variedades de aceituna",
 		variedadesText:
 			"Las 24 variedades principales para AOVE, ordenadas por superficie destinada a aceite.",
+		etiquetasTitle: "La etiqueta sin mitos",
+		etiquetasText:
+			"Virgen extra, prensado en frío y primera presión: qué significan de verdad y qué mirar en 10 segundos.",
+		controlesTitle: "Controles de almazara en llano",
+		controlesText:
+			"Acidez, peróxidos y cata explicados sin laboratorio, más tu mini-control en casa.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -168,13 +178,19 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Two resources to come back to: the season's awarded oils and the varieties behind them.",
+			"Four resources to come back to: awards, varieties and two guides to understand labels and mill controls.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
 		variedadesTitle: "Olive varieties",
 		variedadesText:
 			"The 24 main varieties for EVOO, ordered by the area destined for oil.",
+		etiquetasTitle: "Labels without myths",
+		etiquetasText:
+			"Extra virgin, cold pressed and first press: what they really mean and what to check in 10 seconds.",
+		controlesTitle: "Mill controls, plainly",
+		controlesText:
+			"Acidity, peroxides and tasting with no lab coat, plus your mini-check at home.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",
@@ -234,7 +250,7 @@ export interface HistoriaRegionContent {
 export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 	es: {
 		metaTitle:
-			"Mejores AOVEs de la Comunitat Valenciana 2025/26 (según premios) | AOVE & Co",
+			"AOVEs de la Comunitat Valenciana 2025/26 | AOVE & Co",
 		metaDescription:
 			"35 AOVEs valencianos en las listas de premios 2025/26: podios, finalistas y referencias de ESAO y AOVE World Cup, con enlaces a las fuentes originales.",
 		eyebrow: "Historias · Comunitat Valenciana",
@@ -409,7 +425,7 @@ export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 		metaTitle:
 			"Mejores AOVEs de Andalucía 2025/26 (según premios) | AOVE & Co",
 		metaDescription:
-			"87 AOVEs andaluces en las listas de premios 2025/26: podios, finalistas y referencias de ESAO, AOVE World Cup y Mario Solinas, con enlaces a las fuentes originales.",
+			"87 AOVEs andaluces en premios 2025/26: podios y finalistas de ESAO, AOVE World Cup y Mario Solinas. Cada ficha enlaza a su fuente.",
 		eyebrow: "Historias · Andalucía",
 		h1: "Los AOVEs andaluces más premiados de 2025/26",
 		lead: "Una selección construida a partir de ESAO 2025/26 y AOVE World Cup 2026. 87 referencias andaluzas, 58 con premio y 27 finalistas. Sin rankings inventados: cada ficha enlaza a su fuente original.",
@@ -804,9 +820,9 @@ export const mejoresAovesCastillaLaMancha: Record<
 > = {
 	es: {
 		metaTitle:
-			"Mejores AOVEs de Castilla-La Mancha 2025/26 (según premios) | AOVE & Co",
+			"AOVEs premiados de Castilla-La Mancha 2025/26 | AOVE & Co",
 		metaDescription:
-			"25 AOVEs de Castilla-La Mancha en las listas de premios 2025/26: podios, finalistas y referencias de ESAO, AOVE World Cup y Mario Solinas, con enlaces a las fuentes originales.",
+			"25 AOVEs de Castilla-La Mancha en premios 2025/26: podios, finalistas y referencias de ESAO, AOVE World Cup y Mario Solinas, con enlaces a las fuentes.",
 		eyebrow: "Historias · Castilla-La Mancha",
 		h1: "Los AOVEs manchegos más premiados de 2025/26",
 		lead: "Una selección construida a partir de ESAO 2025/26, AOVE World Cup 2026 y Mario Solinas 2026. 25 referencias manchegas, 21 con premio y 10 finalistas. Sin rankings inventados: cada ficha enlaza a su fuente original.",
@@ -890,9 +906,9 @@ export const mejoresAovesCastillaLaMancha: Record<
 	},
 	en: {
 		metaTitle:
-			"Best Castilla-La Mancha olive oils 2025/26 (award-based) | AOVE & Co",
+			"Best Castilla-La Mancha EVOOs 2025/26 | AOVE & Co",
 		metaDescription:
-			"25 Castilla-La Mancha EVOOs from the 2025/26 awards: podiums, finalists and references from ESAO, AOVE World Cup and Mario Solinas, with links to the original sources.",
+			"25 Castilla-La Mancha EVOOs in the 2025/26 awards: podiums, finalists and entries from ESAO, AOVE World Cup and Mario Solinas, with source links.",
 		eyebrow: "Stories · Castilla-La Mancha",
 		h1: "The most awarded Castilla-La Mancha EVOOs of 2025/26",
 		lead: "A selection built from ESAO 2025/26, AOVE World Cup 2026 and Mario Solinas 2026. 25 Castilla-La Mancha references, 21 with an award and 10 finalists. No invented rankings: every card links to its original source.",

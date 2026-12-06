@@ -208,6 +208,22 @@ export const estadisticas = {
 
 export type EstabilidadKey = "alta" | "media" | "baja" | "sin";
 
+export interface PatioTrait {
+	maduracion: "temprana" | "tardia" | null;
+	suelta: "facil" | "dificil" | null;
+}
+
+// Rasgos de patio derivados estrictamente de la agronomía COI ya citada
+// en cada ficha. Solo las fichas con dato verificado muestran la etiqueta;
+// el resto no inventa nada.
+export const patioPorVariedad: Record<string, PatioTrait> = {
+	picual: { maduracion: "temprana", suelta: "facil" },
+	hojiblanca: { maduracion: "tardia", suelta: "dificil" },
+	cornicabra: { maduracion: "tardia", suelta: "dificil" },
+	"manzanilla-cacerena": { maduracion: "temprana", suelta: "facil" },
+	arbosana: { maduracion: "tardia", suelta: "dificil" }
+};
+
 export function estabilidadKey(value: number | null): EstabilidadKey {
 	if (value == null) return "sin";
 	if (value >= 100) return "alta";

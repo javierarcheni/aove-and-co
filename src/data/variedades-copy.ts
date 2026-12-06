@@ -67,10 +67,27 @@ export interface VariedadesCopy {
 		orientative: string;
 		details: string;
 		hours: string;
+		patio: string;
+		temprana: string;
+		tardia: string;
+		facil: string;
+		dificil: string;
 	};
 	tipsEyebrow: string;
 	tipsTitle: string;
 	tips: { title: string; text: string }[];
+	patioEyebrow: string;
+	patioTitle: string;
+	patioText: string;
+	patioItems: { title: string; text: string }[];
+	patioNote: string;
+	cosechaEyebrow: string;
+	cosechaTitle: string;
+	cosechaText: string;
+	cosechaScale: { title: string; text: string }[];
+	cosechaNote: string;
+	faqTitle: string;
+	faq: { q: string; a: string }[];
 	ctaEyebrow: string;
 	ctaTitle: string;
 	ctaText: string;
@@ -93,9 +110,9 @@ export interface VariedadesCopy {
 export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 	es: {
 		metaTitle:
-			"Variedades de aceituna para AOVE: guía de 24 variedades | AOVE & Co",
+			"24 variedades de aceituna para AOVE | AOVE & Co",
 		metaDescription:
-			"Guía de las 24 variedades de aceituna cultivadas en España para hacer aceite de oliva virgen extra, ordenadas por superficie destinada a aceite: origen, perfil, estabilidad y DOP.",
+			"Guía de 24 variedades españolas de aceituna para AOVE, ordenadas por hectáreas destinadas a aceite, con datos de origen, perfil sensorial, estabilidad y DOP.",
 		eyebrow: "Guía · Variedades de aceituna",
 		badge: "ESYRCE 2024 · 24 variedades",
 		h1Lead: "Las variedades de aceituna",
@@ -114,7 +131,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		mapText:
 			"La superficie destinada a aceite no se reparte por igual. Picual, Arbequina, Cornicabra y Hojiblanca suman el 87% de las hectáreas. El resto son variedades locales, algunas con muy poca superficie y mucha personalidad.",
 		mapNote:
-			"Picual sola concentra el 55% de la superficie para aceite. Las barras muestran hectáreas destinadas a aceite; la superficie total puede incluir otros usos.",
+			"Picual sola concentra el 55% de la superficie para aceite. Las barras representan la cuota de cada variedad sobre el total para aceite; la superficie total de cada variedad puede incluir otros usos.",
 		mapCta: "Ver las 24 fichas",
 		guideEyebrow: "Fichas",
 		guideTitle: "Las 24 variedades, una a una",
@@ -163,7 +180,12 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 			verified: "Origen COI",
 			orientative: "Perfil orientativo",
 			details: "Más datos",
-			hours: "h"
+			hours: "h",
+			patio: "En patio",
+			temprana: "temprana",
+			tardia: "tardía",
+			facil: "suelta fácil",
+			dificil: "suelta difícil"
 		},
 		tipsEyebrow: "Cómo leerla",
 		tipsTitle: "Tres cosas que conviene saber",
@@ -179,6 +201,77 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 			{
 				title: "La DOP no certifica la variedad",
 				text: "Certifica un origen y un pliego. Muchos aceites son coupages: una variedad dominante da la base y las secundarias ajustan el perfil. La variedad es una pista, no una garantía."
+			}
+		],
+		patioEyebrow: "La variedad en el patio",
+		patioTitle: "La misma variedad no entra igual en almazara",
+		patioText:
+			"Cuando el remolque descarga en la tolva, la variedad ya ha decidido casi todo: si el fruto vendrá limpio o con barro, si soltará fácil o habrá que forzarlo, si rendirá mucho o poco y si la pasta será dócil o difícil. Por eso la almazara separa vuelo de suelo y calidades antes de moler.",
+		patioItems: [
+			{
+				title: "Cuándo madura",
+				text: "Arbequina y Empeltre maduran pronto; Cornicabra, Picudo y Hojiblanca van tarde. Las veceras como Hojiblanca o Picudo dan mucho un año y poco al siguiente: la campaña cambia el patio."
+			},
+			{
+				title: "Cómo se suelta",
+				text: "Picual y Manzanilla Cacereña sueltan bien y facilitan la recolección mecánica. Hojiblanca y Cornicabra se agarran fuerte: más tiempo de vareo, más magulladuras y más limpieza después."
+			},
+			{
+				title: "Cuánto rinde y para qué vale",
+				text: "Picual y Picudo suelen dar rendimientos altos; Hojiblanca y Lechín, más justos. Hojiblanca y Manzanilla Cacereña tienen doble aptitud mesa y aceite: el destino se decide en recepción."
+			},
+			{
+				title: "Qué fruto trae",
+				text: "Lechín, Empeltre o Verdial aguantan suelos pobres y frío mejor que otras. Y cada variedad tiene sus puntos débiles —repilo, mosca, tuberculosis o verticilosis— que luego se ven en forma de fruto picado o fermentado."
+			}
+		],
+		patioNote:
+			"Síntesis divulgativa inspirada en el capítulo 1 de Elaboración de aceites de oliva vírgenes (Mundi-Prensa, 2017). No reproduce sus textos. En las fichas, la etiqueta “En patio” aparece solo donde hay agronomía COI verificada; el resto no inventa nada.",
+		cosechaEyebrow: "Cosecha",
+		cosechaTitle: "Verde, envero o negro: cuándo cosechar",
+		cosechaText:
+			"El Consejo Oleícola Internacional propone un índice de 0 a 7 según color de piel y pulpa en 100 aceitunas. El punto orientativo para aceite está en torno al 5: piel negra con pulpa aún verde o violeta hasta la mitad. Antes sale más verde y picante; después, más dulce pero con menos frescura.",
+		cosechaScale: [
+			{
+				title: "0–1 · Verde",
+				text: "Piel verde o amarilla. Aceite más verde, amargo y picante, con más polifenoles y menos kilos."
+			},
+			{
+				title: "2–3 · Envero",
+				text: "Manchas rojizas y violeta claro. Equilibrio entre frescura y rendimiento: la ventana favorita de muchos AOVEs tempranos."
+			},
+			{
+				title: "4–5 · Negro óptimo",
+				text: "Piel negra, pulpa verde o violeta hasta la mitad. Aquí se sitúa el óptimo orientativo para almazara."
+			},
+			{
+				title: "6–7 · Muy maduro",
+				text: "Pulpa violeta hasta el hueso o totalmente oscura. Más dulce y fluido, pero con riesgo de fermentación y acidez si espera."
+			}
+		],
+		cosechaNote:
+			"En patio se separa vuelo —del árbol, más limpio— de suelo —con tierra y piedras, necesita lavado fuerte—. Y se evita el atrojado: amontonar y tardar en moler fermenta el fruto y sube la acidez.",
+		faqTitle: "Dudas de patio y cosecha",
+		faq: [
+			{
+				q: "¿Verde significa mejor?",
+				a: "No siempre. Verde temprano da más picor y estabilidad, pero menos kilos y a veces más amargor. Negro maduro da dulzor y fluidez. El punto 5 busca el equilibrio."
+			},
+			{
+				q: "¿Vuelo o suelo?",
+				a: "Vuelo es fruto del árbol, más sano y limpio: da el mejor virgen extra. Suelo trae tierra, piedras y fermentaciones: necesita limpieza y lavado intensos y rara vez da extra."
+			},
+			{
+				q: "¿Por qué corre prisa moler?",
+				a: "Porque la aceituna amontonada se calienta y fermenta —atrojado— y eso sube la acidez y deja defectos como atrojado o avinado en cata."
+			},
+			{
+				q: "¿Una variedad tardía es peor?",
+				a: "No. Cornicabra o Picudo tardíos dan aceites muy estables y aromáticos si se recogen a tiempo. Tardío solo significa vigilar más la meteorología y la suelta."
+			},
+			{
+				q: "¿Esto sale del libro?",
+				a: "Es una explicación original de AOVE & Co a partir del capítulo 1 del libro citado y del criterio del COI. Para fichas varietales completas, consulta el catálogo del COI y el libro en biblioteca."
 			}
 		],
 		ctaEyebrow: "Sigue explorando",
@@ -208,9 +301,9 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 	},
 	en: {
 		metaTitle:
-			"Olive varieties for EVOO: a guide to 24 varieties | AOVE & Co",
+			"24 olive varieties for EVOO | AOVE & Co",
 		metaDescription:
-			"A guide to the 24 olive varieties grown in Spain for extra virgin olive oil, ordered by the area destined for oil: origin, profile, stability and PDO.",
+			"A guide to 24 Spanish olive varieties for EVOO, ordered by area used for oil, with origin, sensory profile, stability and PDO information.",
 		eyebrow: "Guide · Olive varieties",
 		badge: "ESYRCE 2024 · 24 varieties",
 		h1Lead: "The olive varieties",
@@ -229,7 +322,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		mapText:
 			"The area destined for oil is not evenly split. Picual, Arbequina, Cornicabra and Hojiblanca account for 87% of the hectares. The rest are local varieties, some with very little area and plenty of character.",
 		mapNote:
-			"Picual alone holds 55% of the oil area. Bars show hectares destined for oil; total area may include other uses.",
+			"Picual alone holds 55% of the oil area. Bars show each variety's share of the total oil area; each variety's total area may include other uses.",
 		mapCta: "See all 24",
 		guideEyebrow: "Profiles",
 		guideTitle: "The 24 varieties, one by one",
@@ -278,7 +371,12 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 			verified: "COI origin",
 			orientative: "Indicative profile",
 			details: "More data",
-			hours: "h"
+			hours: "h",
+			patio: "In the yard",
+			temprana: "early",
+			tardia: "late",
+			facil: "easy drop",
+			dificil: "hard drop"
 		},
 		tipsEyebrow: "How to read it",
 		tipsTitle: "Three things worth knowing",
@@ -294,6 +392,77 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 			{
 				title: "A PDO does not certify the variety",
 				text: "It certifies an origin and a set of rules. Many oils are blends: a dominant variety gives the base and the others adjust the profile. Variety is a clue, not a guarantee."
+			}
+		],
+		patioEyebrow: "Variety in the mill yard",
+		patioTitle: "The same variety does not arrive equal at the mill",
+		patioText:
+			"When the trailer unloads into the hopper, the variety has already decided almost everything: whether the fruit arrives clean or muddy, whether it detaches easily or needs force, whether it yields much or little, and whether the paste will be easy or difficult. That is why mills separate tree-picked from ground-picked fruit and sort qualities before milling.",
+		patioItems: [
+			{
+				title: "When it ripens",
+				text: "Arbequina and Empeltre ripen early; Cornicabra, Picudo and Hojiblanca are late. Alternate-bearing varieties like Hojiblanca or Picudo crop heavily one year and little the next: the season changes the yard."
+			},
+			{
+				title: "How it detaches",
+				text: "Picual and Manzanilla Cacereña detach well and suit mechanical harvesting. Hojiblanca and Cornicabra hold on tight: more shaking time, more bruises and more cleaning afterwards."
+			},
+			{
+				title: "How much it yields and what it is for",
+				text: "Picual and Picudo usually give high oil yields; Hojiblanca and Lechín are more modest. Hojiblanca and Manzanilla Cacereña are dual-purpose for table and oil: the destination is decided at reception."
+			},
+			{
+				title: "What fruit it brings",
+				text: "Lechín, Empeltre or Verdial cope with poor soils and cold better than others. And each variety has weak spots —peacock spot, fly, tuberculosis or verticillium— later seen as damaged or fermented fruit."
+			}
+		],
+		patioNote:
+			"Plain-language synthesis inspired by chapter 1 of Elaboración de aceites de oliva vírgenes (Mundi-Prensa, 2017). It does not reproduce its texts. On the cards, the “In the yard” tag appears only where verified COI agronomy exists.",
+		cosechaEyebrow: "Harvest",
+		cosechaTitle: "Green, turning or black: when to pick",
+		cosechaText:
+			"The International Olive Council proposes a 0-to-7 index by skin and flesh colour on 100 olives. The indicative point for oil sits around 5: black skin with flesh still green or violet halfway. Earlier means greener and more pungent; later, sweeter but less fresh.",
+		cosechaScale: [
+			{
+				title: "0–1 · Green",
+				text: "Green or yellow skin. Greener, more bitter and pungent oil, with more polyphenols and fewer kilos."
+			},
+			{
+				title: "2–3 · Turning",
+				text: "Reddish spots and light violet. Balance between freshness and yield: the favourite window for many early oils."
+			},
+			{
+				title: "4–5 · Black optimum",
+				text: "Black skin, green flesh or violet halfway. This is the indicative optimum for the mill."
+			},
+			{
+				title: "6–7 · Very ripe",
+				text: "Flesh violet to the stone or fully dark. Sweeter and more fluid, but with fermentation and acidity risk if delayed."
+			}
+		],
+		cosechaNote:
+			"In the yard, tree-picked fruit —cleaner— is kept apart from ground-picked fruit —with soil and stones, needing strong washing—. And piling up and delaying milling is avoided: it ferments the fruit and raises acidity.",
+		faqTitle: "Yard and harvest questions",
+		faq: [
+			{
+				q: "Does green mean better?",
+				a: "Not always. Early green gives more pungency and stability, but fewer kilos and sometimes more bitterness. Ripe black gives sweetness and fluidity. Point 5 looks for balance."
+			},
+			{
+				q: "Tree-picked or ground-picked?",
+				a: "Tree-picked is healthier and cleaner: it makes the best extra virgin. Ground-picked brings soil, stones and fermentations: it needs intense cleaning and rarely makes extra."
+			},
+			{
+				q: "Why mill quickly?",
+				a: "Because piled olives heat up and ferment —long storage— raising acidity and leaving fusty or winey defects in tasting."
+			},
+			{
+				q: "Is a late variety worse?",
+				a: "No. Late Cornicabra or Picudo give very stable, aromatic oils if picked on time. Late only means watching weather and detachment more closely."
+			},
+			{
+				q: "Does this come from the book?",
+				a: "It is an original AOVE & Co explainer based on chapter 1 of the quoted book and COI criteria. For full varietal profiles, check the COI catalogue and the book at your library."
 			}
 		],
 		ctaEyebrow: "Keep exploring",

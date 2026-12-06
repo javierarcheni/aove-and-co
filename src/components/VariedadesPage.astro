@@ -4,7 +4,7 @@ import {
 	estadisticas,
 	estabilidadKey,
 	fuentes,
-	maxAceiteHa,
+	patioPorVariedad,
 	variedadesFor
 } from '../data/variedades'
 import { variedadesCopy } from '../data/variedades-copy'
@@ -65,29 +65,41 @@ const updated = dateFormatter.format(
 		type="application/ld+json"
 		set:html={JSON.stringify({
 			'@context': 'https://schema.org',
-			'@type': 'CollectionPage',
-			name: copy.metaTitle,
-			description: copy.metaDescription,
-			inLanguage: lang,
-			dateModified: estadisticas.actualizado,
-			isPartOf: {
-				'@type': 'WebSite',
-				name: 'AOVE & Co',
-				url: 'https://aoveyco.com'
-			},
-			about: {
-				'@type': 'Thing',
-				name: lang === 'es' ? 'Variedades de aceituna' : 'Olive varieties'
-			},
-			mainEntity: {
-				'@type': 'ItemList',
-				numberOfItems: estadisticas.total,
-				itemListElement: items.map((variedad) => ({
-					'@type': 'ListItem',
-					position: variedad.rank,
-					name: variedad.nombre
-				}))
-			}
+			'@graph': [
+				{
+					'@type': 'CollectionPage',
+					name: copy.metaTitle,
+					description: copy.metaDescription,
+					inLanguage: lang,
+					dateModified: estadisticas.actualizado,
+					isPartOf: {
+						'@type': 'WebSite',
+						name: 'AOVE & Co',
+						url: 'https://aoveyco.com'
+					},
+					about: {
+						'@type': 'Thing',
+						name: lang === 'es' ? 'Variedades de aceituna' : 'Olive varieties'
+					},
+					mainEntity: {
+						'@type': 'ItemList',
+						numberOfItems: estadisticas.total,
+						itemListElement: items.map((variedad) => ({
+							'@type': 'ListItem',
+							position: variedad.rank,
+							name: variedad.nombre
+						}))
+					}
+				},
+				{
+					'@type': 'FAQPage',
+					mainEntity: copy.faq.map((item) => ({
+						'@type': 'Question',
+						name: item.q,
+						acceptedAnswer: { '@type': 'Answer', text: item.a }
+					}))
+				}
+			]
 		})}
 	/>
 
@@ -218,7 +230,7 @@ const updated = dateFormatter.format(
 											index < 4 ? 'bg-brand-400' : 'bg-brand-400/40'
 										]}
 										style={`width:${Math.max(
-											(variedad.aceiteHa / maxAceiteHa) * 100,
+											variedad.aceiteShare * 100,
 											0.6
 										)}%`}
 									/>
@@ -414,7 +426,7 @@ const updated = dateFormatter.format(
 										<div
 											class="h-full rounded-full bg-brand-400"
 											style={`width:${Math.max(
-												(variedad.aceiteHa / maxAceiteHa) * 100,
+												variedad.aceiteShare * 100,
 												0.8
 											)}%`}
 										/>
@@ -439,6 +451,17 @@ const updated = dateFormatter.format(
 										{variedad.estabilidad != null &&
 											` · ${variedad.estabilidad} ${copy.card.hours}`}
 									</span>
+									{(() => {
+										const patio = patioPorVariedad[variedad.id]
+										if (!patio || (!patio.maduracion && !patio.suelta)) return null
+										const mad = patio.maduracion === 'temprana' ? copy.card.temprana : patio.maduracion === 'tardia' ? copy.card.tardia : null
+										const suel = patio.suelta === 'facil' ? copy.card.facil : patio.suelta === 'dificil' ? copy.card.dificil : null
+										return (
+											<span class="rounded-full border border-white/10 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-500">
+												{copy.card.patio}: {[mad, suel].filter(Boolean).join(' · ')}
+											</span>
+										)
+									})()}
 								</div>
 
 								<div class="mt-4 space-y-3 text-sm">
@@ -622,6 +645,78 @@ const updated = dateFormatter.format(
 
 	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.patioEyebrow}
+			</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
+				{copy.patioTitle}
+			</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">
+				{copy.patioText}
+			</p>
+			<div class="mt-6 grid gap-4 md:grid-cols-2">
+				{copy.patioItems.map((item) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<h3 class="font-display text-lg font-bold text-cream-50">
+							{item.title}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{item.text}
+						</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-4 max-w-3xl text-[11px] leading-relaxed text-cream-500">
+				{copy.patioNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.cosechaEyebrow}
+			</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
+				{copy.cosechaTitle}
+			</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">
+				{copy.cosechaText}
+			</p>
+			<div class="mt-6 grid gap-4 md:grid-cols-2">
+				{copy.cosechaScale.map((step) => (
+					<div class="rounded-3xl border border-brand-400/20 bg-ink-800 p-6">
+						<h3 class="font-display text-lg font-bold text-brand-300">
+							{step.title}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{step.text}
+						</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-ink-950/40 px-4 py-3 text-sm leading-relaxed text-cream-300">
+				{copy.cosechaNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
+			<div class="mt-8 space-y-6">
+				{copy.faq.map((item) => (
+					<div>
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.q}</h3>
+						<p class="mt-2 leading-relaxed text-cream-300">{item.a}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 			<div
 				class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-ink-800 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
 			>
@@ -722,6 +817,11 @@ const updated = dateFormatter.format(
 				</div>
 				<p class="mt-4 text-xs leading-relaxed text-cream-500">
 					{copy.sourceNote}
+				</p>
+				<p class="mt-3 text-xs leading-relaxed text-cream-500">
+					{lang === 'es'
+						? 'Bloques “La variedad en el patio” y cosecha: síntesis original inspirada en Moreno Vega, A. y López Gálvez, M. Y. (2017). Elaboración de aceites de oliva vírgenes. Mundi-Prensa, cap. 1, y criterio del COI para el índice de madurez.'
+						: '“Variety in the mill yard” and harvest blocks: original synthesis inspired by Moreno Vega, A. & López Gálvez, M. Y. (2017). Elaboración de aceites de oliva vírgenes. Mundi-Prensa, ch. 1, and COI ripeness-index criteria.'}
 				</p>
 				<p class="mt-2 text-xs text-cream-500">
 					{copy.updated}: {updated}
