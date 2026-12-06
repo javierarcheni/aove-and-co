@@ -18,6 +18,10 @@ const otherPath = alternatePath(Astro.url.pathname, otherLang)
 const currentPath = normalizePath(Astro.url.pathname)
 
 const homePath = pathFor('home', lang)
+const proyectoPath = pathFor('proyecto', lang)
+const serviciosPath = pathFor('servicios', lang)
+const actividadesPath = pathFor('actividades', lang)
+const contactoPath = pathFor('contacto', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const historiasPath = pathFor('historias', lang)
 const premiosPath = pathFor('premios', lang)
@@ -39,49 +43,46 @@ const navItems = [
 		label: tr('nav.home'),
 		desc: tr('nav.homeDesc'),
 		track: 'cta_nav_inicio',
-		featured: false
+		active: isActive(homePath)
 	},
 	{
-		href: encuentrosPath,
-		label: tr('nav.encuentros'),
-		desc: tr('nav.encuentrosDesc'),
-		track: 'cta_nav_encuentros',
-		featured: false
+		href: proyectoPath,
+		label: tr('nav.proyecto'),
+		desc: tr('nav.proyectoDesc'),
+		track: 'cta_nav_proyecto',
+		active: isActive(proyectoPath)
+	},
+	{
+		href: serviciosPath,
+		label: tr('nav.servicios'),
+		desc: tr('nav.serviciosDesc'),
+		track: 'cta_nav_servicios',
+		active: isActive(serviciosPath)
+	},
+	{
+		href: actividadesPath,
+		label: tr('nav.actividades'),
+		desc: tr('nav.actividadesDesc'),
+		track: 'cta_nav_actividades',
+		active:
+			isActive(actividadesPath) ||
+			isActive(encuentrosPath) ||
+			isActive(olivaPath)
 	},
 	{
 		href: historiasPath,
-		label: tr('nav.historias'),
-		desc: tr('nav.historiasDesc'),
-		track: 'cta_nav_historias',
-		featured: false
-	},
-	{
-		href: premiosPath,
-		label: tr('nav.premios'),
-		desc: tr('nav.premiosDesc'),
-		track: 'cta_nav_premios',
-		featured: false
-	},
-	{
-		href: variedadesPath,
-		label: tr('nav.variedades'),
-		desc: tr('nav.variedadesDesc'),
-		track: 'cta_nav_variedades',
-		featured: false
-	},
-	{
-		href: olivaPath,
-		label: tr('nav.oliva'),
-		desc: tr('nav.olivaDesc'),
-		track: 'cta_nav_oliva',
-		featured: true
+		label: tr('nav.contenidos'),
+		desc: tr('nav.contenidosDesc'),
+		track: 'cta_nav_contenidos',
+		active:
+			isActive(historiasPath) ||
+			isActive(premiosPath) ||
+			isActive(variedadesPath)
 	}
 ].map((item, index) => ({
 	...item,
-	index: String(index + 1).padStart(2, '0'),
-	active: isActive(item.href)
+	index: String(index + 1).padStart(2, '0')
 }))
-
 const desktopItems = navItems.filter((item) => item.href !== homePath)
 ---
 
@@ -113,7 +114,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 		<div class="flex items-center gap-2 sm:gap-3">
 			<nav
 				class="hidden items-center gap-0.5 text-[11px] font-bold tracking-widest uppercase lg:flex lg:gap-1 lg:text-xs"
-				aria-label={tr('footer.projectsNav')}
+				aria-label={tr('nav.menu')}
 			>
 				{
 					desktopItems.map((item) => (
@@ -125,9 +126,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 								'rounded-full px-2.5 py-2 whitespace-nowrap transition lg:px-3',
 								item.active
 									? 'text-brand-300'
-									: item.featured
-										? 'text-brand-300/80 hover:text-brand-300'
-										: 'text-cream-300 hover:text-brand-300'
+									: 'text-cream-300 hover:text-brand-300'
 							]}
 						>
 							{item.label}
@@ -169,6 +168,15 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 					EN
 				</a>
 			</nav>
+
+			<a
+				href={contactoPath}
+				data-track="cta_nav_contacto"
+				aria-current={isActive(contactoPath) ? 'page' : undefined}
+				class="hidden rounded-full bg-brand-400 px-4 py-2 text-xs font-bold tracking-wider text-ink-950 transition hover:bg-brand-300 lg:inline-flex"
+			>
+				{tr('nav.contactCta')}
+			</a>
 
 			<button
 				type="button"
@@ -357,9 +365,9 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 			</div>
 
 			<a
-				href={`${homePath}#contacto`}
+				href={contactoPath}
 				data-track="cta_nav_contacto"
-				class="mt-4 flex items-center justify-center rounded-full bg-brand-400 px-4 py-3 text-center text-xs font-bold tracking-widest text-ink-950 uppercase transition hover:bg-brand-300"
+				class="mt-4 flex items-center justify-center rounded-full bg-brand-400 px-4 py-3 text-center text-xs font-bold tracking-wider text-ink-950 transition hover:bg-brand-300"
 			>
 				{tr('nav.contactCta')}
 			</a>

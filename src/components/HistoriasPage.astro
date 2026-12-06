@@ -14,7 +14,9 @@ const { lang } = Astro.props
 const copy = historiasHub[lang]
 
 const guidePath = pathFor('premios', lang)
+const variedadesPath = pathFor('variedades', lang)
 const encuentrosPath = pathFor('encuentros', lang)
+const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
 	new Intl.NumberFormat(lang === 'es' ? 'es-ES' : 'en-GB').format(value)
 
@@ -148,21 +150,83 @@ const imagenes = {
 				})}
 			</div>
 
-			<div class="mt-8 flex flex-wrap gap-3">
-				<a
-					href={guidePath}
-					data-track="cta_historias_guia"
-					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
-				>
-					{copy.guideCta}
-				</a>
-				<a
-					href={encuentrosPath}
-					data-track="cta_historias_encuentros"
-					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
-				>
-					{copy.encuentrosCta}
-				</a>
+			<div class="mt-10 border-t border-white/10 pt-10">
+				<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+					{copy.guidesEyebrow}
+				</p>
+				<h2 class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">
+					{copy.guidesTitle}
+				</h2>
+				<p class="mt-3 max-w-2xl text-sm leading-relaxed text-cream-300">
+					{copy.guidesText}
+				</p>
+				<div class="mt-5 grid gap-4 md:grid-cols-2">
+					<a
+						href={guidePath}
+						data-track="cta_historias_guia"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.premiosTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.premiosText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={variedadesPath}
+						data-track="cta_historias_variedades"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.variedadesTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.variedadesText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+				</div>
+			</div>
+
+			<div
+				class="mt-8 grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-gradient-to-br from-ink-800 to-ink-950 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
+			>
+				<div>
+					<h2 class="font-display text-2xl font-bold text-balance">
+						{copy.ctaTitle}
+					</h2>
+					<p class="mt-2 text-sm leading-relaxed text-cream-300">
+						{copy.ctaText}
+					</p>
+				</div>
+				<div class="flex flex-wrap gap-3 md:justify-end">
+					<a
+						href={contactoPath}
+						data-track="cta_historias_contacto"
+						class="inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{copy.ctaContacto} →
+					</a>
+					<a
+						href={encuentrosPath}
+						data-track="cta_historias_encuentros"
+						class="inline-flex rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+					>
+						{copy.encuentrosCta}
+					</a>
+				</div>
 			</div>
 		</div>
 	</section>

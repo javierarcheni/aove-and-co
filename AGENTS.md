@@ -4,13 +4,20 @@ Fichero maestro de referencia para agentes. Proyecto largo: leer esto antes de t
 
 ## 1. Qué es
 
-Web estática (Astro) de **AOVE & Co — AOVE y Compañía** (`El AOVE, siempre mejor en compañía`).
+Web estática (Astro) de **AOVE & Co — AOVE y Compañía** (`El AOVE, más cerca.`).
 Javier Archeni, Valencia. Sin carrito general. Convierte a contacto, lista de espera y reserva de encuentros.
 
 Secciones vivas:
-- `/` Home hub
-- `/encuentros/` — **Aove y Compañía · Encuentros mensuales para amantes del AOVE en Valencia** (hub + fichas por edición con reserva gratis/pago)
-- `/oli-va-market/` — **Oli va! Market de AOVE · Valencia 2027** (hub de proyecto + evento futuro, con cartel y relato)
+- `/` Home hub: hero + qué es + qué hacemos + para quién + actividades + contenidos + contacto.
+- `/proyecto/` — propósito, modelo, cómo trabaja y quién está detrás.
+- `/servicios/` — oferta comercial: promoción, desarrollo, eventos, contenidos y nuevos canales.
+- `/actividades/` — hub de Encuentros + Oli va! + actividades por encargo.
+- `/contacto/` — formulario segmentado por perfil.
+- `/encuentros/` — **Aove y Compañía · Encuentros mensuales para amantes del AOVE en Valencia** (hub + fichas por edición con reserva gratis/pago).
+- `/oli-va-market/` — **Oli va! Market de AOVE · Valencia 2027** (hub de proyecto + evento futuro, con cartel y relato).
+- `/aceites-premiados/` — guía de premios 2025/26 con buscador y filtros.
+- `/variedades-de-aceituna/` — guía de las 24 variedades principales para AOVE.
+- `/historias/` — hub de contenidos (historias territoriales, historia de datos y guías).
 
 ## 2. Stack
 
@@ -32,9 +39,19 @@ src/assets/hero/javier-archeni-aoveyco.jpg
 src/assets/oli-va-aoveyco-cartel.jpg   # cartel vertical Oli va! (900x1273)
 src/assets/encuentros-aoveyco.jpg       # cartel vertical encuentros (888x1067)
 src/assets/logos/logo-aove-y-co.svg
-src/components/HomePage.astro          # home ES/EN: hero con retrato + banners + contacto
-src/components/Navbar.astro            # logo izquierda, menú derecha (encuentros + Oli va! + ES/EN)
-src/components/Footer.astro           # proyectos + legal
+src/components/HomePage.astro          # home ES/EN: hero, qué es, servicios, para quién, actividades, contenidos y contacto
+src/components/ProyectoPage.astro      # proyecto: propósito, niveles, método, fundador y manifiesto
+src/components/ServiciosPage.astro     # servicios: líneas, públicos, proceso, modelo y FAQ
+src/components/ActividadesPage.astro   # actividades: Encuentros, Oli va! y actividades por encargo
+src/components/ContactoPage.astro      # contacto: formulario con perfil + qué pasa después
+src/components/Navbar.astro            # logo izquierda, menú derecha (Proyecto/Servicios/Actividades/Contenidos + Hablemos)
+src/components/Footer.astro            # grupos: proyecto, actividades, contenidos + legal
+src/components/HistoriasPage.astro     # hub de contenidos: historias, guías y CTA comercial
+src/components/PremiosPage.astro       # guía de premios
+src/components/VariedadesPage.astro    # guía de variedades
+src/components/PalmaresPage.astro      # historia de datos de premios
+src/data/marketing-copy.ts             # copia ES/EN de home, proyecto, servicios, actividades y contacto
+src/data/palmares-copy.ts + palmares-datos.ts # historia de datos
 src/components/OliVaPage.astro         # hub Oli va! (hero con cartel + relato + pilares + evento + form `oliva`)
 src/components/EncuentrosPage.astro    # hub encuentros (cómo son + próxima/pasadas + form `encuentros`)
 src/components/ReservaWidget.astro     # widget Alpine por ficha: plazas en vivo + reserva nominal gratis/pago
@@ -101,12 +118,12 @@ Backend `netlify/functions/`:
 
 ## 8. Formularios Netlify (nombres fijos)
 
-- `contacto` (home, genérico), `oliva` (Oli va!, con `perfil` obligatorio: productor/tienda/horeca/visitante/espacio/prensa/otro + placeholder propio), `encuentros` (hub, solo interés: nombre+email+mensaje opcional, botón “Avísame”). La reserva con plazas es por ficha de edición vía `ReservaWidget` (nominal) cuando haya ediciones publicadas. Honeypot `bot-field`, `action={thanksPath}`, destino `/gracias/` (excluido de sitemap). No renombrar sin avisar: rompe histórico en Netlify.
+- `contacto` (en `/contacto/`, con `perfil` obligatorio: productor/marca/tienda/hostelería/entidad/prensa/otro + placeholder propio). El formulario de la home se sustituyó por un CTA a esta página. `oliva` (Oli va!, con `perfil` obligatorio: productor/tienda/horeca/visitante/espacio/prensa/otro + placeholder propio), `encuentros` (hub, solo interés: nombre+email+mensaje opcional, botón “Avísame”). La reserva con plazas es por ficha de edición vía `ReservaWidget` (nominal) cuando haya ediciones publicadas. Honeypot `bot-field`, `action={thanksPath}`, destino `/gracias/` (excluido de sitemap). No renombrar sin avisar: rompe histórico en Netlify.
 
 ## 9. SEO / legal
 
 - `BaseLayout`: `title/description/ruta/imagen/tipo/noindex`. Sitemap excluye `/(gracias|thank-you)/`. OG default `/og-aove-co.jpg` (pendiente: OG propio de Oli va! con el cartel).
-- Footer: bloque proyectos (encuentros + Oli va! 2027) + bloque legal. Navbar: logo pedirá `homePath`, menú `encuentrosPath + olivaPath`.
+- Footer: grupos Proyecto (Proyecto/Servicios/Contacto), Actividades (Encuentros/Oli va!) y Contenidos (Historias/Guía de premios/Variedades) + legal. Navbar: logo pide `homePath`; menú principal `proyectoPath + serviciosPath + actividadesPath + historiasPath + contactoPath`.
 - Analítica: Umami autoalojado (`umami.javierarcheni.com`, sin cookies) en `BaseLayout` + `window.aovTrack` y `data-track` en CTAs. Sin banner de consentimiento (medición exenta); declarado en `/cookies/` y `/privacidad/` (ES+EN), respeta Do Not Track.
 
 ## 10. Recetas

@@ -13,6 +13,11 @@ const es = {
   "nav.historias": "Historias",
   "nav.premios": "Guía de premios",
   "nav.variedades": "Variedades",
+  "nav.proyecto": "Proyecto",
+  "nav.servicios": "Servicios",
+  "nav.actividades": "Actividades",
+  "nav.contenidos": "Contenidos",
+  "nav.contacto": "Contacto",
   "nav.menu": "Menú",
   "nav.openMenu": "Abrir menú",
   "nav.closeMenu": "Cerrar menú",
@@ -22,13 +27,18 @@ const es = {
   "nav.historiasDesc": "Los AOVEs más premiados, por territorio",
   "nav.premiosDesc": "Buscador de todas las listas de premios",
   "nav.variedadesDesc": "Las 24 variedades de aceituna para AOVE",
+  "nav.proyectoDesc": "Qué es AOVE & Co. y cómo trabajamos",
+  "nav.serviciosDesc": "Promoción, desarrollo comercial y eventos",
+  "nav.actividadesDesc": "Encuentros, Oli va! y actividades por encargo",
+  "nav.contenidosDesc": "Historias, premios y variedades",
+  "nav.contactoDesc": "Cuéntame tu proyecto",
   "nav.olivaDesc": "Market de AOVE · Valencia 2027",
 
   // Meta
   "meta.home.title":
-    "AOVE & Co — El AOVE, siempre mejor en compañía | Valencia",
+    "AOVE & Co — El AOVE, más cerca | Valencia",
   "meta.home.description":
-    "Proyecto independiente en Valencia que acerca el AOVE real a las personas: aliado de marcas pequeñas, videopódcast, catas y camino comercial en el Levante.",
+    "Plataforma independiente en Valencia para acercar el AOVE al mercado: promoción, desarrollo comercial, actividades y contenidos.",
   "meta.thanks.title": "Gracias — AOVE & Co",
   "meta.thanks.description": "Mensaje recibido. Te respondemos en 48h.",
   "meta.legal.title": "Aviso legal — AOVE & Co",
@@ -51,57 +61,35 @@ const es = {
   "meta.premios.description":
     "Explora y filtra los aceites premiados de las principales listas de la campaña 2025/26. Busca por país, variedad, premio o puntuación y cambia de lista.",
 
-  // Home — banner Oli va!
-  "home.badge": "Proyecto en lanzamiento",
+  // Home — hero
+  "home.badge": "Un proyecto independiente",
   "home.h1.lead": "El AOVE, siempre",
   "home.h1.highlight": "mejor en compañía.",
+  "home.tagline": "Descubrir. Conectar. Acercar.",
   "home.intro1":
-    "Detrás de AOVE & Co. está Javier Archeni, una persona arrancando un proyecto con una idea muy clara: ser un aliado útil para los productores que hacen un buen AOVE.",
+    "Soy Javier. Quiero crecer profesionalmente en el mundo del aceite de oliva y ayudar a que más personas descubran su riqueza. Me gustaría hacerlo junto a marcas pequeñas con un gran producto: contarlo mejor y buscar cómo llevarlo a más gente.",
   "home.intro2":
-    "No vengo a reinventar el aceite, porque ya hay productores y profesionales haciendo un trabajo increíble. Vengo a aportar valor donde más se necesita para salir a mercado: creando visibilidad y abriendo canales en Valencia y el Levante.",
-  "home.intro3":
-    "Empezamos en pequeño y en abierto: con contenido para darles voz, catas cercanas en Valencia para probar juntos y los primeros pasos comerciales, con el horizonte de construir algún día nuestro propio espacio físico.",
+    "Desde Valencia, y en construcción.",
   "home.portraitAlt": "Javier Archeni, fundador de AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
-  "home.about.eyebrow": "Sobre AOVE & Co",
-  "home.about.title": "Un proyecto personal, en abierto",
-  "home.services.lead": "¿Y qué",
-  "home.services.highlight": "hace AOVE & Co?",
-  "home.services.subtitle":
-    "Cuatro frentes en los que trabajo para acercar el buen AOVE a las personas.",
-  "home.service1.title": "Comercialización y mercados",
-  "home.service1.text":
-    "Ayudo a productores y marcas a encontrar clientes: busco canales, hablo con comercios y hostelería y abro mercado para sus aceites.",
-  "home.service2.title": "Selección y promoción",
-  "home.service2.text":
-    "Descubro aceites que merecen la pena y cuento los proyectos que hay detrás de cada botella.",
-  "home.service3.title": "Experiencias y divulgación",
-  "home.service3.text":
-    "El aceite se entiende probándolo: organizo degustaciones y encuentros para descubrir matices y origen.",
-  "home.service4.title": "Venta y distribución",  "home.service4.text":
-    "Facilito que buenos aceites lleguen a particulares y profesionales, en tienda, espacios y online.",
-  "home.contact.eyebrow": "Contacto",
-  "home.contact.title": "Me encantará saber de ti",
-  "home.contact.text":
-    "Si haces un buen aceite, si lo vendes o si simplemente te apasiona, escríbeme. Leo todo y respondo en 48h.",
-  "home.oliva.eyebrow": "Próximo proyecto",
+  "home.oliva.eyebrow": "Idea en desarrollo · Valencia 2027",
   "home.oliva.title": "Oli va! Market de AOVE · Valencia 2027",
   "home.oliva.text":
-    "Un market para probar, entender y comprar AOVE real: productores de toda España, catas y cultura oleícola en Valencia.",
+    "Quiero reunir en Valencia a productores de distintas zonas y a gente con ganas de probar. El proyecto va tomando forma; fecha y lugar están por confirmar.",
   "home.oliva.cta": "Descubrir Oli va!",
-  "home.encuentros.eyebrow": "Cada mes en Valencia",
+  "home.encuentros.eyebrow": "Próximas fechas en preparación · Valencia",
   "home.encuentros.title": "Aove y Compañía · Encuentros mensuales",
   "home.encuentros.text":
-    "Un espacio para compartir experiencias y conocimiento alrededor del aceite de oliva: cata, charla y buena compañía.",
+    "Estoy preparando nuevas fechas para sentarnos a probar aceites y conversar con quienes los hacen. En cuanto haya día, lo anunciaré aquí.",
   "home.encuentros.cta": "Ver próximos encuentros",
 
   // Encuentros mensuales
-  "encuentros.badge": "Valencia · cada mes",
+  "encuentros.badge": "Primera edición en preparación · Valencia",
   "encuentros.posterAlt": "Encuentro Aove y Compañía: cata de AOVE en Valencia",
   "encuentros.h1.lead": "Aove y Compañía",
   "encuentros.h1.highlight": "encuentros mensuales para amantes del AOVE en Valencia.",
   "encuentros.intro":
-    "Un espacio para compartir experiencias y conocimiento alrededor del aceite de oliva. Sin prisa, sin tecnicismos: probamos, preguntamos y aprendemos juntos, un jueves al mes en Valencia.",
+    "La idea es reunirnos una vez al mes en Valencia para probar aceites, hacer preguntas y escuchar a quienes los producen. Las primeras fechas se anunciarán aquí.",
   "encuentros.cta.primary": "Apuntarme a la próxima edición",
   "encuentros.cta.secondary": "Proponer un tema / colaborar",
   "encuentros.howTitle": "¿Cómo son?",
@@ -216,8 +204,8 @@ const es = {
   "premios.storyEyebrow": "Historias · por territorio",
   "premios.storyTitle": "Los AOVEs más premiados por territorio",
   "premios.storyText":
-    "España, Comunitat Valenciana y Andalucía: podios, finalistas y referencias con enlaces a las fuentes originales.",
-  "premios.storyLink": "Ver historias",
+    "España, Comunitat Valenciana, Andalucía y Castilla-La Mancha: podios, finalistas y referencias con fuentes originales.",
+  "premios.storyLink": "Ver contenidos",
   "premios.sourceLink": "Consultar fuentes",
   "premios.source": "Fuente",
   "premios.sourceEsao": "Guía ESAO",
@@ -367,13 +355,16 @@ const es = {
 
   // Footer
   "footer.instagram": "Instagram de AOVE & Co",
-  "footer.tagline": "AOVE & Co — El AOVE, siempre mejor en compañía.",
+  "footer.tagline": "AOVE & Co — El AOVE, más cerca.",
   "footer.legalNav": "Páginas legales",
   "footer.legal": "Aviso legal",
   "footer.privacy": "Privacidad",
   "footer.cookies": "Cookies",
   "footer.projectsNav": "Proyectos",
   "footer.projects": "Proyectos",
+  "footer.groupProject": "Proyecto",
+  "footer.groupActivities": "Actividades",
+  "footer.groupContent": "Contenidos",
   "footer.premios": "Guía de premios 2025/26",
   "footer.historias": "Historias",
 
@@ -410,6 +401,11 @@ const en: Record<keyof typeof es, string> = {
   "nav.historias": "Stories",
   "nav.premios": "Awards guide",
   "nav.variedades": "Varieties",
+  "nav.proyecto": "Project",
+  "nav.servicios": "Services",
+  "nav.actividades": "Activities",
+  "nav.contenidos": "Content",
+  "nav.contacto": "Contact",
   "nav.menu": "Menu",
   "nav.openMenu": "Open menu",
   "nav.closeMenu": "Close menu",
@@ -419,13 +415,18 @@ const en: Record<keyof typeof es, string> = {
   "nav.historiasDesc": "The most awarded EVOOs, by region",
   "nav.premiosDesc": "Search every award list",
   "nav.variedadesDesc": "The 24 olive varieties for EVOO",
+  "nav.proyectoDesc": "What AOVE & Co. is and how we work",
+  "nav.serviciosDesc": "Promotion, commercial development and events",
+  "nav.actividadesDesc": "Gatherings, Oli va! and custom activities",
+  "nav.contenidosDesc": "Stories, awards and varieties",
+  "nav.contactoDesc": "Tell me about your project",
   "nav.olivaDesc": "EVOO market · Valencia 2027",
 
   // Meta
   "meta.home.title":
-    "AOVE & Co — Great olive oil is always better in company | Valencia",
+    "AOVE & Co — EVOO, closer | Valencia",
   "meta.home.description":
-    "An independent project in Valencia bringing real extra virgin olive oil closer to people: an ally for small brands, video podcast, tastings and a commercial path across the Levante region.",
+    "An independent platform in Valencia bringing EVOO closer to the market: promotion, commercial development, activities and content.",
   "meta.thanks.title": "Thank you — AOVE & Co",
   "meta.thanks.description": "Message received. We will reply within 48 hours.",
   "meta.legal.title": "Legal notice — AOVE & Co",
@@ -448,58 +449,35 @@ const en: Record<keyof typeof es, string> = {
   "meta.premios.description":
     "Explore and filter award-winning olive oils from the main lists of the 2025/26 season. Search by country, variety, award or score and switch lists.",
 
-  // Home — banner Oli va!
-  "home.badge": "Project launching",
+  // Home — hero
+  "home.badge": "An independent project",
   "home.h1.lead": "Great olive oil is always",
   "home.h1.highlight": "better in company.",
+  "home.tagline": "Discover. Connect. Bring closer.",
   "home.intro1":
-    "Behind AOVE & Co. is Javier Archeni, one person starting a project with a very clear idea: to be a useful ally for producers who make good extra virgin olive oil.",
+    "I’m Javier. I want to grow professionally in the olive oil world and help more people discover its richness. I’d like to do that alongside small brands making a great product: tell its story and find ways to bring it to more people.",
   "home.intro2":
-    "I'm not here to reinvent olive oil — there are already producers and professionals doing incredible work. I'm here to add value where it matters most when going to market: building visibility and opening channels in Valencia and the Levante region.",
-  "home.intro3":
-    "We're starting small and in the open: with content to give them a voice, tastings in Valencia to try things together and the first commercial steps, with the goal of one day building our own physical space.",
+    "From Valencia, and still taking shape.",
   "home.portraitAlt": "Javier Archeni, founder of AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
-  "home.about.eyebrow": "About AOVE & Co",
-  "home.about.title": "A personal project, in the open",
-  "home.services.lead": "So what",
-  "home.services.highlight": "does AOVE & Co. do?",
-  "home.services.subtitle":
-    "Four areas where I work to bring good extra virgin olive oil closer to people.",
-  "home.service1.title": "Sales and markets",
-  "home.service1.text":
-    "I help producers and brands find customers: I look for channels, talk to retailers and hospitality and open markets for their oils.",
-  "home.service2.title": "Curation and promotion",
-  "home.service2.text":
-    "I discover oils worth trying and tell the stories behind every bottle.",
-  "home.service3.title": "Experiences and education",
-  "home.service3.text":
-    "Olive oil is understood by tasting it: I organise tastings and gatherings to explore aromas and origin.",
-  "home.service4.title": "Retail and distribution",
-  "home.service4.text":
-    "I help good oils reach individuals and professionals — in shops, venues and online.",
-  "home.contact.eyebrow": "Contact",
-  "home.contact.title": "I'd love to hear from you",
-  "home.contact.text":
-    "If you make a good olive oil, if you sell it, or if you're simply passionate about it, write to me. I read everything and reply within 48 hours.",
-  "home.oliva.eyebrow": "Upcoming project",
+  "home.oliva.eyebrow": "Taking shape · Valencia 2027",
   "home.oliva.title": "Oli va! EVOO Market · Valencia 2027",
   "home.oliva.text":
-    "A market to taste, understand and buy real EVOO: producers from across Spain, tastings and olive culture in Valencia.",
+    "I’d like to bring producers from different regions together in Valencia with people keen to taste. The idea is taking shape; date and venue are still to be confirmed.",
   "home.oliva.cta": "Discover Oli va!",
-  "home.encuentros.eyebrow": "Every month in Valencia",
+  "home.encuentros.eyebrow": "Next dates in preparation · Valencia",
   "home.encuentros.title": "Aove y Compañía · Monthly gatherings",
   "home.encuentros.text":
-    "A space to share experiences and knowledge around olive oil: tasting, talk and good company.",
+    "I’m preparing new dates to taste oils and talk with the people who make them. I’ll share the next date here.",
   "home.encuentros.cta": "See upcoming gatherings",
 
   // Monthly gatherings
-  "encuentros.badge": "Valencia · every month",
+  "encuentros.badge": "First gathering in preparation · Valencia",
   "encuentros.posterAlt": "Aove y Compañía gathering: EVOO tasting in Valencia",
   "encuentros.h1.lead": "Aove y Compañía",
   "encuentros.h1.highlight": "monthly gatherings for EVOO lovers in Valencia.",
   "encuentros.intro":
-    "A space to share experiences and knowledge around olive oil. Unhurried, no jargon: we taste, ask and learn together, one Thursday a month in Valencia.",
+    "The idea: meet once a month in Valencia to taste, ask questions and hear from the people who make the oil. The first dates will be announced here.",
   "encuentros.cta.primary": "Join the next edition",
   "encuentros.cta.secondary": "Suggest a topic / collaborate",
   "encuentros.howTitle": "What are they like?",
@@ -612,8 +590,8 @@ const en: Record<keyof typeof es, string> = {
   "premios.storyEyebrow": "Stories · by territory",
   "premios.storyTitle": "The most awarded EVOOs by territory",
   "premios.storyText":
-    "Spain, Valencia Region and Andalusia: podiums, finalists and references with links to the original sources.",
-  "premios.storyLink": "View stories",
+    "Spain, Valencia Region, Andalusia and Castilla-La Mancha: podiums, finalists and references with original sources.",
+  "premios.storyLink": "View content",
   "premios.sourceLink": "View sources",
   "premios.source": "Source",
   "premios.sourceEsao": "ESAO guide",
@@ -759,13 +737,16 @@ const en: Record<keyof typeof es, string> = {
 
   // Footer
   "footer.instagram": "AOVE & Co on Instagram",
-  "footer.tagline": "AOVE & Co — Great olive oil is always better in company.",
+  "footer.tagline": "AOVE & Co — EVOO, closer.",
   "footer.legalNav": "Legal pages",
   "footer.legal": "Legal notice",
   "footer.privacy": "Privacy",
   "footer.cookies": "Cookies",
   "footer.projectsNav": "Projects",
   "footer.projects": "Projects",
+  "footer.groupProject": "Project",
+  "footer.groupActivities": "Activities",
+  "footer.groupContent": "Content",
   "footer.premios": "Awards guide 2025/26",
   "footer.historias": "Stories",
 

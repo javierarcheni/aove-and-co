@@ -17,8 +17,8 @@ interface Props {
 }
 
 const {
-	title = 'AOVE & Co — Acercando el AOVE real al Levante',
-	description = 'AOVE & Co (AOVE y Compañía): videopódcast, building in public hacia nuestra tienda en Valencia, catas pop-up y distribución de AOVE real en Levante.',
+	title = 'AOVE & Co — El AOVE, más cerca',
+	description = 'Un proyecto independiente para acercar el AOVE al mercado: promoción, desarrollo comercial, actividades y contenidos. Desde Valencia, en construcción.',
 	ruta = '/',
 	imagen = '/og-aove-co.jpg',
 	tipo = 'website',
@@ -34,7 +34,7 @@ const alternates = {
 	es: absoluteUrl(Astro.site, alternatePath(ruta, 'es')),
 	en: absoluteUrl(Astro.site, alternatePath(ruta, 'en'))
 }
-const homePath = pathFor('home', lang)
+const contactoPath = pathFor('contacto', lang)
 const privacyPath = pathFor('privacy', lang)
 const ogLocale = lang === 'es' ? 'es_ES' : 'en_GB'
 const ogLocaleAlternate = lang === 'es' ? 'en_GB' : 'es_ES'
@@ -168,7 +168,7 @@ import '../styles/global.css'
 					<p class="mt-2 text-sm leading-relaxed text-cream-300">
 						{tr('wa.p2Before')}{' '}
 						<a
-							href={`${homePath}#contacto`}
+							href={contactoPath}
 							@click="open = false"
 							class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
 							>{tr('wa.p2Link')}</a

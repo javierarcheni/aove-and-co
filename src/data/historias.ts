@@ -32,6 +32,16 @@ export const historiasHub: Record<
 		read: string;
 		guideCta: string;
 		encuentrosCta: string;
+		guidesEyebrow: string;
+		guidesTitle: string;
+		guidesText: string;
+		premiosTitle: string;
+		premiosText: string;
+		variedadesTitle: string;
+		variedadesText: string;
+		ctaTitle: string;
+		ctaText: string;
+		ctaContacto: string;
 	}
 > = {
 	es: {
@@ -86,7 +96,21 @@ export const historiasHub: Record<
 		],
 		read: "Leer publicación",
 		guideCta: "Explorar la guía de premios",
-		encuentrosCta: "Ver encuentros"
+		encuentrosCta: "Ver encuentros",
+		guidesEyebrow: "Guías",
+		guidesTitle: "Para seguir aprendiendo",
+		guidesText:
+			"Dos recursos para consultar cuando quieras: los aceites premiados de la campaña y las variedades que hay detrás.",
+		premiosTitle: "Guía de premios 2025/26",
+		premiosText:
+			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
+		variedadesTitle: "Variedades de aceituna",
+		variedadesText:
+			"Las 24 variedades principales para AOVE, ordenadas por superficie destinada a aceite.",
+		ctaTitle: "¿Tienes un aceite o un proyecto?",
+		ctaText:
+			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
+		ctaContacto: "Hablemos"
 	},
 	en: {
 		metaTitle: "EVOO publications — AOVE & Co",
@@ -140,7 +164,21 @@ export const historiasHub: Record<
 		],
 		read: "Read publication",
 		guideCta: "Explore the awards guide",
-		encuentrosCta: "See gatherings"
+		encuentrosCta: "See gatherings",
+		guidesEyebrow: "Guides",
+		guidesTitle: "Keep learning",
+		guidesText:
+			"Two resources to come back to: the season's awarded oils and the varieties behind them.",
+		premiosTitle: "2025/26 awards guide",
+		premiosText:
+			"Every list, with search by country, variety, award and score.",
+		variedadesTitle: "Olive varieties",
+		variedadesText:
+			"The 24 main varieties for EVOO, ordered by the area destined for oil.",
+		ctaTitle: "Do you have an oil or a project?",
+		ctaText:
+			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",
+		ctaContacto: "Let's talk"
 	}
 };
 

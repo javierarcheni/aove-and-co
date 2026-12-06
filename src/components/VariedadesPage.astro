@@ -8,6 +8,7 @@ import {
 	variedadesFor
 } from '../data/variedades'
 import { variedadesCopy } from '../data/variedades-copy'
+import { marketingCopy } from '../data/marketing-copy'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -15,6 +16,8 @@ const copy = variedadesCopy[lang]
 
 const premiosPath = pathFor('premios', lang)
 const historiasPath = pathFor('historias', lang)
+const contactoPath = pathFor('contacto', lang)
+const homeCopy = marketingCopy[lang].home
 
 const locale = lang === 'es' ? 'es-ES' : 'en-GB'
 const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 })
@@ -647,6 +650,13 @@ const updated = dateFormatter.format(
 						class="inline-flex rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
 					>
 						{copy.ctaHistorias}
+					</a>
+					<a
+						href={contactoPath}
+						data-track="cta_variedades_contacto"
+						class="inline-flex rounded-full border border-brand-400/40 px-5 py-2.5 text-sm font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
+					>
+						{homeCopy.contactCta} →
 					</a>
 				</div>
 			</div>

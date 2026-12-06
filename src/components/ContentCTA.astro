@@ -1,0 +1,35 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import { marketingCopy } from '../data/marketing-copy'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = marketingCopy[lang].home
+const contactoPath = pathFor('contacto', lang)
+---
+
+<section class="border-t border-white/10">
+	<div class="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+		<div
+			class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-gradient-to-br from-ink-800 to-ink-950 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
+		>
+			<div>
+				<h2 class="font-display text-2xl font-bold text-balance">
+					{copy.contactTitle}
+				</h2>
+				<p class="mt-2 text-sm leading-relaxed text-cream-300">
+					{copy.contactText}
+				</p>
+			</div>
+			<div class="md:text-right">
+				<a
+					href={contactoPath}
+					data-track="cta_content_contacto"
+					class="inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.contactCta} →
+				</a>
+			</div>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import ContactoPage from '../../components/ContactoPage.astro'
+import { pathFor } from '../../i18n/config'
+import { marketingCopy } from '../../data/marketing-copy'
+
+const lang = 'en'
+const copy = marketingCopy[lang].contacto
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('contacto', lang)}
+>
+	<Navbar />
+	<ContactoPage lang={lang} />
+	<Footer />
+</BaseLayout>

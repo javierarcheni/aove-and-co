@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets'
 import type { ImageMetadata } from 'astro'
+import ContentCTA from './ContentCTA.astro'
 import { pathFor, type Lang } from '../i18n/config'
 import { useTranslations } from '../i18n/ui'
 import {
@@ -903,6 +904,8 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 			</div>
 		</div>
 	</section>
+
+	<ContentCTA lang={lang} />
 
 	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-6xl px-4 py-8 sm:px-6">

@@ -21,6 +21,10 @@ export const routes = {
   encuentros: { es: "/encuentros/", en: "/en/encuentros/" },
   premios: { es: "/aceites-premiados/", en: "/en/award-winning-olive-oils/" },
   variedades: { es: "/variedades-de-aceituna/", en: "/en/olive-varieties/" },
+  proyecto: { es: "/proyecto/", en: "/en/project/" },
+  servicios: { es: "/servicios/", en: "/en/services/" },
+  actividades: { es: "/actividades/", en: "/en/activities/" },
+  contacto: { es: "/contacto/", en: "/en/contact/" },
   historias: { es: "/historias/", en: "/en/stories/" },
   historiaCv: {
     es: "/historias/mejores-aoves-comunitat-valenciana/",

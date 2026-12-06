@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import ActividadesPage from '../components/ActividadesPage.astro'
+import { pathFor } from '../i18n/config'
+import { marketingCopy } from '../data/marketing-copy'
+
+const lang = 'es'
+const copy = marketingCopy[lang].actividades
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('actividades', lang)}
+>
+	<Navbar />
+	<ActividadesPage lang={lang} />
+	<Footer />
+</BaseLayout>
