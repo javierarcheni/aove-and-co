@@ -38,6 +38,10 @@ export const routes = {
     es: "/historias/mejores-aoves-castilla-la-mancha/",
     en: "/en/stories/best-castilla-la-mancha-olive-oils/"
   },
+  historiaPalmares: {
+    es: "/historias/lo-que-un-palmares-no-te-cuenta/",
+    en: "/en/stories/what-an-awards-list-doesnt-tell-you/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

@@ -16,6 +16,18 @@ export const historiasHub: Record<
 		eyebrow: string;
 		h1: string;
 		intro: string;
+		featured: {
+			pageId: PageId;
+			label: string;
+			title: string;
+			text: string;
+			cta: string;
+			stats: {
+				records: string;
+				sources: string;
+				producers: string;
+			};
+		};
 		cards: HistoriaCard[];
 		read: string;
 		guideCta: string;
@@ -30,6 +42,18 @@ export const historiasHub: Record<
 		h1: "Publicaciones para conocer más del aceite de oliva",
 		intro:
 			"Artículos y guías para entender mejor el aceite de oliva virgen extra: los premios, las variedades, los productores y los territorios que hay detrás de cada botella.",
+		featured: {
+			pageId: "historiaPalmares",
+			label: "Datos · Campaña 2025/26",
+			title: "Lo que un palmarés no te cuenta",
+			text: "Hemos cruzado 591 registros de 8 listas: geografía, categorías y consensos que no se ven en una lista aislada.",
+			cta: "Leer el análisis",
+			stats: {
+				records: "registros",
+				sources: "fuentes",
+				producers: "productores"
+			}
+		},
 		cards: [
 			{
 				pageId: "historiaEspana",
@@ -72,6 +96,18 @@ export const historiasHub: Record<
 		h1: "Publications to learn more about olive oil",
 		intro:
 			"Articles and guides to better understand extra virgin olive oil: the awards, the varieties, the producers and the territories behind every bottle.",
+		featured: {
+			pageId: "historiaPalmares",
+			label: "Data · 2025/26 campaign",
+			title: "What an awards list doesn't tell you",
+			text: "We cross-referenced 591 records from 8 lists: geography, categories and consensus that a single list doesn't show.",
+			cta: "Read the analysis",
+			stats: {
+				records: "records",
+				sources: "sources",
+				producers: "producers"
+			}
+		},
 		cards: [
 			{
 				pageId: "historiaEspana",

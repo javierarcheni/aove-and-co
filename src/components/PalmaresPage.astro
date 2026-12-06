@@ -1,0 +1,699 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import {
+	countryLabel,
+	sourceAoveWorldCup,
+	sourceEsao,
+	sourceEvooleum,
+	sourceFlosOlei,
+	sourceMarioSolinas,
+	sourceWboo,
+	stats as premiosStats
+} from '../data/premios'
+import {
+	consenso,
+	countries,
+	ecologico,
+	esao,
+	geografia,
+	noBotella,
+	puntuacion,
+	records,
+	sources,
+	wboo,
+	wbooAceites
+} from '../data/palmares-datos'
+import { palmaresCopy } from '../data/palmares-copy'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = palmaresCopy[lang]
+
+const premiosPath = pathFor('premios', lang)
+const variedadesPath = pathFor('variedades', lang)
+
+const locale = lang === 'es' ? 'es-ES' : 'en-GB'
+const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 })
+
+const formatNumber = (value: number) => number.format(value)
+const pct = (part: number, total: number, digits = 0) =>
+	`${new Intl.NumberFormat(locale, {
+		maximumFractionDigits: digits,
+		minimumFractionDigits: digits
+	}).format(total ? (part / total) * 100 : 0)}%`
+
+const dateFormatter = new Intl.DateTimeFormat(locale, {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(new Date('2026-12-06T00:00:00'))
+---
+
+<main>
+	<script
+		type="application/ld+json"
+		set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'Article',
+			headline: `${copy.h1Lead} ${copy.h1Highlight}`,
+			description: copy.lead,
+			inLanguage: lang,
+			datePublished: '2026-12-06',
+			dateModified: '2026-12-06',
+			author: {
+				'@type': 'Person',
+				name: 'Javier Archeni'
+			},
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com'
+			},
+			isPartOf: {
+				'@type': 'WebSite',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com'
+			}
+		})}
+	/>
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.eyebrow}
+			</p>
+			<p
+				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
+			>
+				<span class="relative flex size-2">
+					<span
+						class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"
+					></span>
+					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
+				</span>
+				{copy.badge}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<div class="mt-8 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-4">
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{formatNumber(records)}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.records}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{sources}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.sources}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{countries}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.countries}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{consenso.productores}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.stats.producers}
+					</p>
+				</div>
+			</div>
+			<p class="mt-4 max-w-3xl text-[11px] leading-relaxed text-cream-500">
+				{copy.heroNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.geo.eyebrow}
+			</p>
+			<h2
+				class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl"
+			>
+				{copy.geo.title}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.geo.p1}
+			</p>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">
+				{copy.geo.p2}
+			</p>
+
+			<div class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-5 sm:p-6">
+				<div class="flex flex-wrap items-baseline justify-between gap-2">
+					<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.geo.tableSource}
+					</p>
+					<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.geo.tableTop}
+					</p>
+				</div>
+				<div class="mt-2 divide-y divide-white/10">
+					{geografia.map((item) => {
+						const share = pct(item.top[1], item.total)
+						const secondShare = pct(item.second[1], item.total)
+
+						return (
+							<div class="py-3">
+								<div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+									<p class="font-display font-bold text-cream-50">
+										{item.label[lang]}
+									</p>
+									<p class="text-[11px] text-cream-500">
+										{copy.geo.tableSeat}: {item.seat[lang]} ·{' '}
+										{formatNumber(item.total)} {copy.geo.records}
+									</p>
+								</div>
+								<div class="mt-2 flex items-center gap-3">
+									<div class="h-2 flex-1 overflow-hidden rounded-full bg-white/10">
+										<div
+											class="h-full rounded-full bg-brand-400"
+											style={`width:${Math.max(
+												(item.top[1] / item.total) * 100,
+												1
+											)}%`}
+										/>
+									</div>
+									<p class="w-36 shrink-0 text-right text-xs text-cream-200">
+										{countryLabel(item.top[0], lang)} · {share}
+									</p>
+								</div>
+								<p class="mt-1 text-[11px] text-cream-500">
+									{copy.geo.second}: {countryLabel(item.second[0], lang)}{' '}
+									{secondShare}
+								</p>
+								{item.key === 'wboo' && (
+									<p class="mt-0.5 text-[11px] text-cream-500">
+										{lang === 'es' ? 'Solo aceites' : 'Oils only'}:{' '}
+										{countryLabel(wbooAceites.top[0], lang)}{' '}
+										{pct(wbooAceites.top[1], wbooAceites.total)} ·{' '}
+										{countryLabel(wbooAceites.second[0], lang)}{' '}
+										{pct(wbooAceites.second[1], wbooAceites.total)}
+									</p>
+								)}
+							</div>
+						)
+					})}
+				</div>
+				<p class="mt-4 text-xs leading-relaxed text-cream-500">
+					{copy.geo.note}
+				</p>
+			</div>
+
+			<p
+				class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100"
+			>
+				{copy.geo.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.medals.eyebrow}
+			</p>
+			<h2
+				class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl"
+			>
+				{copy.medals.title}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.medals.p1}
+			</p>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">
+				{copy.medals.p2}
+			</p>
+
+			<div class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{pct(esao.finalists, esao.total)}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.medals.finalists}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{pct(esao.regional, esao.total)}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.medals.regional}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{pct(esao.open, esao.total, 1)}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.medals.open}
+					</p>
+				</div>
+				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
+					<p class="font-display text-3xl font-bold text-brand-300">
+						{noBotella.total}
+					</p>
+					<p
+						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+					>
+						{copy.medals.noBottle}
+					</p>
+					<p class="mt-1 text-[10px] text-cream-500">
+						{pct(noBotella.total, records)} · {formatNumber(records)}{' '}
+						{copy.stats.records}
+					</p>
+				</div>
+			</div>
+
+			<div class="mt-8 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-5 sm:p-6">
+					<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.medals.breakdownTitle}
+					</p>
+					<div class="mt-4 space-y-3">
+						{[
+							{ key: 'regional', value: esao.regional, label: copy.medals.regional },
+							{ key: 'foreign', value: esao.foreign, label: lang === 'es' ? 'país extranjero' : 'foreign country' },
+							{ key: 'other', value: esao.other, label: lang === 'es' ? 'otras categorías' : 'other categories' },
+							{ key: 'open', value: esao.open, label: copy.medals.open },
+							{ key: 'spain', value: esao.spain, label: lang === 'es' ? 'España' : 'Spain' }
+						].map((item) => (
+							<div>
+								<div class="flex items-baseline justify-between gap-3">
+									<p class="text-sm text-cream-100">{item.label}</p>
+									<p class="text-xs text-cream-500">
+										{formatNumber(item.value)} ·{' '}
+										{pct(item.value, esao.total, 1)}
+									</p>
+								</div>
+								<div class="mt-1.5 h-2 overflow-hidden rounded-full bg-white/10">
+									<div
+										class="h-full rounded-full bg-brand-400"
+										style={`width:${Math.max(
+											(item.value / esao.total) * 100,
+											0.7
+										)}%`}
+									/>
+								</div>
+							</div>
+						))}
+					</div>
+					<p class="mt-5 text-[11px] leading-relaxed text-cream-500">
+						{formatNumber(esao.total)} {lang === 'es' ? 'menciones de ESAO Awards' : 'ESAO Awards mentions'}.
+					</p>
+				</div>
+
+				<div class="space-y-3">
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-5">
+						<p class="font-display text-3xl font-bold text-brand-300">
+							{formatNumber(noBotella.total)}
+						</p>
+						<p class="mt-1 text-sm text-cream-300">
+							{copy.medals.noBottleNote}
+						</p>
+					</div>
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-5">
+						<p class="font-display text-3xl font-bold text-brand-300">
+							{formatNumber(wboo.unique)}
+						</p>
+						<p class="mt-1 text-sm text-cream-300">
+							{copy.medals.wbooNote}
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<p
+				class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100"
+			>
+				{copy.medals.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.consensus.eyebrow}
+			</p>
+			<h2
+				class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl"
+			>
+				{copy.consensus.title}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.consensus.p1}
+			</p>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">
+				{copy.consensus.p2}
+			</p>
+
+			<div class="mt-8 grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-5 sm:p-6 lg:self-start">
+					<p class="text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+						{copy.stats.producers}: {formatNumber(consenso.productores)}
+					</p>
+					<div class="mt-4 space-y-3">
+						{consenso.niveles.map((level) => {
+							const label = copy.consensus.levels[level.key as keyof typeof copy.consensus.levels]
+							const width = Math.max((level.count / consenso.niveles[0].count) * 100, level.count > 0 ? 1 : 0)
+
+							return (
+								<div>
+									<div class="flex items-baseline justify-between gap-3">
+										<p class="text-sm text-cream-100">{label}</p>
+										<p class="font-display text-lg font-bold text-brand-300">
+											{formatNumber(level.count)}
+										</p>
+									</div>
+									<div class="mt-1.5 h-2 overflow-hidden rounded-full bg-white/10">
+										<div
+											class="h-full rounded-full bg-brand-400"
+											style={`width:${width}%`}
+										/>
+									</div>
+								</div>
+							)
+						})}
+					</div>
+				</div>
+
+				<div>
+					<h3 class="font-display text-xl font-bold text-cream-50">
+						{copy.consensus.namesTitle}
+					</h3>
+					<div class="mt-4 space-y-3">
+						{consenso.cinco.map((item) => (
+							<div class="rounded-3xl border border-brand-400/30 bg-brand-400/5 p-5">
+								<p class="font-display text-lg font-bold text-brand-300">
+									{item.name}
+								</p>
+								<p class="mt-1 text-sm text-cream-300">{item.detail}</p>
+							</div>
+						))}
+					</div>
+					<h3 class="font-display mt-6 text-lg font-bold text-cream-50">
+						{copy.consensus.othersTitle}
+					</h3>
+					<div class="mt-3 flex flex-wrap gap-2">
+						{consenso.cuatroOMas.map((name) => (
+							<span class="rounded-full border border-white/15 bg-ink-950/40 px-3 py-1.5 text-xs text-cream-300">
+								{name}
+							</span>
+						))}
+					</div>
+					<p class="mt-4 text-xs leading-relaxed text-cream-500">
+						{copy.consensus.note}
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.myths.eyebrow}
+			</p>
+			<h2
+				class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl"
+			>
+				{copy.myths.title}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.myths.intro}
+			</p>
+
+			<div class="mt-8 grid gap-4 md:grid-cols-2">
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+					<h3 class="font-display text-xl font-bold text-cream-50">
+						{copy.myths.organicTitle}
+					</h3>
+					<p class="mt-2 text-sm leading-relaxed text-cream-300">
+						{copy.myths.organicText}
+					</p>
+					<div class="mt-5 space-y-4">
+						{[
+							{
+								label: lang === 'es' ? 'Ecológico' : 'Organic',
+								data: ecologico.organic
+							},
+							{
+								label: lang === 'es' ? 'No ecológico' : 'Non-organic',
+								data: ecologico.nonOrganic
+							}
+						].map((group) => (
+							<div>
+								<div class="flex items-baseline justify-between gap-3">
+									<p class="text-sm font-bold text-cream-100">
+										{group.label}
+									</p>
+									<p class="text-[11px] text-cream-500">
+										{formatNumber(group.data.total)}{' '}
+										{lang === 'es' ? 'fichas' : 'profiles'}
+									</p>
+								</div>
+								<div class="mt-2 space-y-2">
+									<div>
+										<div class="flex items-baseline justify-between gap-2 text-[11px] text-cream-500">
+											<span>{copy.myths.organicAwarded}</span>
+											<span>
+												{pct(group.data.awarded, group.data.total)}
+											</span>
+										</div>
+										<div class="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
+											<div
+												class="h-full rounded-full bg-brand-400"
+												style={`width:${(group.data.awarded / group.data.total) * 100}%`}
+											/>
+										</div>
+									</div>
+									<div>
+										<div class="flex items-baseline justify-between gap-2 text-[11px] text-cream-500">
+											<span>{copy.myths.organicFirst}</span>
+											<span>
+												{pct(group.data.first, group.data.total)}
+											</span>
+										</div>
+										<div class="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
+											<div
+												class="h-full rounded-full bg-brand-400/60"
+												style={`width:${(group.data.first / group.data.total) * 100}%`}
+											/>
+										</div>
+									</div>
+								</div>
+							</div>
+						))}
+					</div>
+				</div>
+
+				<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+					<h3 class="font-display text-xl font-bold text-cream-50">
+						{copy.myths.scoreTitle}
+					</h3>
+					<p class="mt-2 text-sm leading-relaxed text-cream-300">
+						{copy.myths.scoreText}
+					</p>
+					<div class="mt-5 space-y-3">
+						{[
+							{
+								name: puntuacion.molfetta.name,
+								score: puntuacion.molfetta.score,
+								competitions: puntuacion.molfetta.competitions
+							},
+							{
+								name: puntuacion.parqueoliva.name,
+								score: puntuacion.parqueoliva.score,
+								competitions: puntuacion.parqueoliva.competitions
+							}
+						].map((item) => (
+							<div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/10 bg-ink-950/40 px-4 py-3">
+								<p class="text-sm font-bold text-cream-100">{item.name}</p>
+								<div class="flex items-center gap-4 text-xs text-cream-500">
+									<span>
+										<span class="font-display text-lg font-bold text-brand-300">
+											{item.score}
+										</span>{' '}
+										{lang === 'es' ? 'puntos' : 'points'}
+									</span>
+									<span>
+										<span class="font-display text-lg font-bold text-brand-300">
+											{item.competitions}
+										</span>{' '}
+										{lang === 'es' ? 'concursos' : 'competitions'}
+									</span>
+								</div>
+							</div>
+						))}
+					</div>
+					<p class="mt-4 text-[11px] leading-relaxed text-cream-500">
+						{copy.myths.caveat}
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.closing.eyebrow}
+			</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
+				{copy.closing.title}
+			</h2>
+			<div class="mt-6 grid gap-4 md:grid-cols-3">
+				{copy.closing.tips.map((tip, index) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<p class="font-display text-2xl font-bold text-brand-400/70">
+							{String(index + 1).padStart(2, '0')}
+						</p>
+						<h3 class="font-display mt-2 text-lg font-bold text-cream-50">
+							{tip.title}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{tip.text}
+						</p>
+					</div>
+				))}
+			</div>
+			<div class="mt-8 flex flex-wrap gap-3">
+				<a
+					href={premiosPath}
+					data-track="cta_palmares_premios"
+					class="inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.closing.ctaPremios} →
+				</a>
+				<a
+					href={variedadesPath}
+					data-track="cta_palmares_variedades"
+					class="inline-flex rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.closing.ctaVariedades}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.method.eyebrow}
+			</p>
+			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">
+				{copy.method.title}
+			</h2>
+			<ol class="mt-5 space-y-3">
+				{copy.method.items.map((paragraph, index) => (
+					<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+						<span class="font-display shrink-0 text-brand-400">
+							{String(index + 1).padStart(2, '0')}
+						</span>
+						<span>{paragraph}</span>
+					</li>
+				))}
+			</ol>
+
+			<div class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6">
+				<p class="text-xs font-bold tracking-widest text-cream-300 uppercase">
+					{copy.method.sourcesTitle}
+				</p>
+				<div class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+					<a
+						href={sourceEsao}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.method.sources.esao} ↗
+					</a>
+					<a
+						href={sourceEvooleum}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.method.sources.evooleum} ↗
+					</a>
+					<a
+						href={sourceMarioSolinas}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.method.sources.mario} ↗
+					</a>
+					<a
+						href={sourceAoveWorldCup}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.method.sources.awc} ↗
+					</a>
+					<a
+						href={sourceWboo}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.method.sources.wboo} ↗
+					</a>
+					<a
+						href={sourceFlosOlei}
+						target="_blank"
+						rel="noopener"
+						class="text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+					>
+						{copy.method.sources.flos} ↗
+					</a>
+				</div>
+				<p class="mt-4 text-xs leading-relaxed text-cream-500">
+					{copy.method.note}
+				</p>
+				<p class="mt-2 text-xs text-cream-500">
+					{copy.method.updated}: {updated} · {premiosStats.listas}{' '}
+					{lang === 'es' ? 'listas' : 'lists'}
+				</p>
+			</div>
+		</div>
+	</section>
+</main>
