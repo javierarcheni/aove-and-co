@@ -70,6 +70,10 @@ export const routes = {
     es: "/publicaciones/freir-con-aove-sin-miedo/",
     en: "/en/publications/frying-with-evoo-no-fear/"
   },
+  historiaRoma: {
+    es: "/publicaciones/que-aceite-consumian-los-romanos/",
+    en: "/en/publications/what-oil-did-romans-consume/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

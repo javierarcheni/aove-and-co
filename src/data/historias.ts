@@ -51,6 +51,8 @@ export const historiasHub: Record<
 		saludText: string;
 		fritoTitle: string;
 		fritoText: string;
+		romaTitle: string;
+		romaText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -112,7 +114,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Ocho recursos para consultar cuando quieras: premios, variedades, cinco guías y dos historias locales.",
+			"Nueve recursos para consultar cuando quieras: premios, variedades, seis guías y dos historias locales.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
@@ -137,6 +139,9 @@ export const historiasHub: Record<
 		fritoTitle: "Freír sin miedo",
 		fritoText:
 			"El humo no manda: datos abiertos, qué aceite para cada fritura y cómo reutilizar.",
+		romaTitle: "El aceite de los romanos",
+		romaText:
+			"Viveros, prensas de viga y ánforas: qué aceite consumían y qué no sabemos.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -198,7 +203,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Eight resources to come back to: awards, varieties, five guides and two local stories.",
+			"Nine resources to come back to: awards, varieties, six guides and two local stories.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
@@ -223,6 +228,9 @@ export const historiasHub: Record<
 		fritoTitle: "Frying without fear",
 		fritoText:
 			"Smoke doesn't rule: open data, which oil for each fry and how to reuse.",
+		romaTitle: "The Romans' oil",
+		romaText:
+			"Nurseries, beam presses and amphorae: what oil they consumed — and didn't.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",
