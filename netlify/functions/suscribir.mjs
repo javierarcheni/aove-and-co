@@ -126,6 +126,7 @@ export default async (req) => {
 
   // PASO 3: email de confirmación (doble opt-in)
   const site = process.env.SITE_URL || "https://aoveyco.com";
+  const sender = process.env.SENDER_EMAIL || "hola@aoveyco.com";
   const confirmationUrl =
     `${site}/.netlify/functions/confirmar?token=${confirmationToken}` +
     `&email=${encodeURIComponent(email)}&lang=${locale}`;
@@ -139,6 +140,7 @@ export default async (req) => {
         body: JSON.stringify({
           Messages: [
             {
+              From: { Email: sender, Name: "AOVE & Co" },
               To: [{ Email: email }],
               TemplateID: parseInt(templateId),
               TemplateLanguage: true,
