@@ -10,7 +10,7 @@ const es = {
   "nav.olivaShort": "Oli va!",
   "nav.encuentros": "Encuentros AOVE&Co",
   "nav.encuentrosShort": "Encuentros",
-  "nav.historias": "Historias",
+  "nav.historias": "Publicaciones",
   "nav.premios": "Guía de premios",
   "nav.variedades": "Variedades",
   "nav.proyecto": "Proyecto",
@@ -30,7 +30,7 @@ const es = {
   "nav.proyectoDesc": "Qué es AOVE & Co. y cómo trabajamos",
   "nav.serviciosDesc": "Promoción, desarrollo comercial y eventos",
   "nav.actividadesDesc": "Encuentros, Oli va! y actividades por encargo",
-  "nav.contenidosDesc": "Historias, premios y variedades",
+  "nav.contenidosDesc": "Publicaciones, premios y variedades",
   "nav.contactoDesc": "Cuéntame tu proyecto",
   "nav.olivaDesc": "Market de AOVE · Valencia 2027",
 
@@ -201,7 +201,7 @@ const es = {
   "premios.producerWeb": "Web del productor",
   "premios.sourceNote":
     "Datos de premios y clasificaciones de la campaña 2025/26 recopilados de fuentes públicas. Esta página es una referencia independiente de AOVE & Co y no está vinculada a las entidades organizadoras.",
-  "premios.storyEyebrow": "Historias · por territorio",
+  "premios.storyEyebrow": "Publicaciones · por territorio",
   "premios.storyTitle": "Los AOVEs más premiados por territorio",
   "premios.storyText":
     "España, Comunitat Valenciana, Andalucía y Castilla-La Mancha: podios, finalistas y referencias con fuentes originales.",
@@ -394,7 +394,7 @@ const es = {
   "footer.groupActivities": "Actividades",
   "footer.groupContent": "Contenidos",
   "footer.premios": "Guía de premios 2025/26",
-  "footer.historias": "Historias",
+  "footer.historias": "Publicaciones",
 
   // WhatsApp
   "wa.openLabel": "Escríbenos por WhatsApp",
@@ -426,7 +426,7 @@ const en: Record<keyof typeof es, string> = {
   "nav.olivaShort": "Oli va!",
   "nav.encuentros": "Encuentros AOVE&Co",
   "nav.encuentrosShort": "Gatherings",
-  "nav.historias": "Stories",
+  "nav.historias": "Publications",
   "nav.premios": "Awards guide",
   "nav.variedades": "Varieties",
   "nav.proyecto": "Project",
@@ -446,7 +446,7 @@ const en: Record<keyof typeof es, string> = {
   "nav.proyectoDesc": "What AOVE & Co. is and how we work",
   "nav.serviciosDesc": "Promotion, commercial development and events",
   "nav.actividadesDesc": "Gatherings, Oli va! and custom activities",
-  "nav.contenidosDesc": "Stories, awards and varieties",
+  "nav.contenidosDesc": "Publications, awards and varieties",
   "nav.contactoDesc": "Tell me about your project",
   "nav.olivaDesc": "EVOO market · Valencia 2027",
 
@@ -615,7 +615,7 @@ const en: Record<keyof typeof es, string> = {
   "premios.producerWeb": "Producer website",
   "premios.sourceNote":
     "Award and ranking data for the 2025/26 season compiled from public sources. This page is an independent AOVE & Co reference and is not linked to the organising bodies.",
-  "premios.storyEyebrow": "Stories · by territory",
+  "premios.storyEyebrow": "Publications · by territory",
   "premios.storyTitle": "The most awarded EVOOs by territory",
   "premios.storyText":
     "Spain, Valencia Region, Andalusia and Castilla-La Mancha: podiums, finalists and references with original sources.",
@@ -804,7 +804,7 @@ const en: Record<keyof typeof es, string> = {
   "footer.groupActivities": "Activities",
   "footer.groupContent": "Content",
   "footer.premios": "Awards guide 2025/26",
-  "footer.historias": "Stories",
+  "footer.historias": "Publications",
 
   // WhatsApp
   "wa.openLabel": "Message us on WhatsApp",

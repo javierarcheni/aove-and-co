@@ -18,6 +18,31 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# URLs antiguas de Historias (renombradas a /publicaciones/)
+[[redirects]]
+  from = "/historias"
+  to = "/publicaciones/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/historias/*"
+  to = "/publicaciones/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/stories"
+  to = "/en/publications/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/stories/*"
+  to = "/en/publications/:splat"
+  status = 301
+  force = true
+
 # URLs antiguas de Oli va! (renombradas a /oli-va-market/)
 [[redirects]]
   from = "/oli-va/"

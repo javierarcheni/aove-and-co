@@ -269,7 +269,7 @@ export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 			"AOVEs de la Comunitat Valenciana 2025/26 | AOVE & Co",
 		metaDescription:
 			"35 AOVEs valencianos en las listas de premios 2025/26: podios, finalistas y referencias de ESAO y AOVE World Cup, con enlaces a las fuentes originales.",
-		eyebrow: "Historias · Comunitat Valenciana",
+		eyebrow: "Publicaciones · Comunitat Valenciana",
 		h1: "Los AOVEs valencianos más premiados de 2025/26",
 		lead: "Una selección construida a partir de ESAO 2025/26 y AOVE World Cup 2026. 35 referencias valencianas, 19 con premio y 12 finalistas. Sin rankings inventados: cada ficha enlaza a su fuente original.",
 		intro: [
@@ -346,7 +346,7 @@ export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 		sourceLabel: "Fuente",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "Mejores AOVEs de la Comunitat Valenciana"
 	},
 	en: {
@@ -354,7 +354,7 @@ export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 			"Best Valencian olive oils 2025/26 (award-based) | AOVE & Co",
 		metaDescription:
 			"35 Valencian EVOOs from the 2025/26 awards: podiums, finalists and references from ESAO and AOVE World Cup, with links to the original sources.",
-		eyebrow: "Stories · Valencia Region",
+		eyebrow: "Publications · Valencia Region",
 		h1: "The most awarded Valencian EVOOs of 2025/26",
 		lead: "A selection built from ESAO 2025/26 and AOVE World Cup 2026. 35 Valencian references, 19 with an award and 12 finalists. No invented rankings: every card links to its original source.",
 		intro: [
@@ -431,7 +431,7 @@ export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 		sourceLabel: "Source",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Best Valencian olive oils"
 	}
 };
@@ -442,7 +442,7 @@ export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 			"Mejores AOVEs de Andalucía 2025/26 (según premios) | AOVE & Co",
 		metaDescription:
 			"87 AOVEs andaluces en premios 2025/26: podios y finalistas de ESAO, AOVE World Cup y Mario Solinas. Cada ficha enlaza a su fuente.",
-		eyebrow: "Historias · Andalucía",
+		eyebrow: "Publicaciones · Andalucía",
 		h1: "Los AOVEs andaluces más premiados de 2025/26",
 		lead: "Una selección construida a partir de ESAO 2025/26 y AOVE World Cup 2026. 87 referencias andaluzas, 58 con premio y 27 finalistas. Sin rankings inventados: cada ficha enlaza a su fuente original.",
 		intro: [
@@ -519,7 +519,7 @@ export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 		sourceLabel: "Fuente",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "Mejores AOVEs de Andalucía"
 	},
 	en: {
@@ -527,7 +527,7 @@ export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 			"Best Andalusian olive oils 2025/26 (award-based) | AOVE & Co",
 		metaDescription:
 			"87 Andalusian EVOOs from the 2025/26 awards: podiums, finalists and references from ESAO, AOVE World Cup and Mario Solinas, with links to the original sources.",
-		eyebrow: "Stories · Andalusia",
+		eyebrow: "Publications · Andalusia",
 		h1: "The most awarded Andalusian EVOOs of 2025/26",
 		lead: "A selection built from ESAO 2025/26 and AOVE World Cup 2026. 87 Andalusian references, 58 with an award and 27 finalists. No invented rankings: every card links to its original source.",
 		intro: [
@@ -604,7 +604,7 @@ export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 		sourceLabel: "Source",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Best Andalusian olive oils"
 	}
 };
@@ -664,7 +664,7 @@ export const mejoresAovesEspana: Record<Lang, HistoriaEspanaContent> = {
 			"Los AOVEs más premiados de España 2025/26 | AOVE & Co",
 		metaDescription:
 			"Una selección de 85 aceites españoles con podios en ESAO, AOVE World Cup y premios EVOOLEUM y Mario Solinas 2026, con enlaces a las fuentes originales.",
-		eyebrow: "Historias · España",
+		eyebrow: "Publicaciones · España",
 		h1: "Los AOVEs más premiados de España en 2025/26",
 		lead: "Una selección de 85 aceites españoles con al menos un podio en ESAO o AOVE World Cup, o un premio de categoría en EVOOLEUM 2026. Sin rankings inventados: cada ficha enlaza a su fuente original.",
 		intro: [
@@ -741,14 +741,14 @@ export const mejoresAovesEspana: Record<Lang, HistoriaEspanaContent> = {
 		sourceLabel: "Fuente",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "AOVEs más premiados de España"
 	},
 	en: {
 		metaTitle: "The most awarded Spanish EVOOs 2025/26 | AOVE & Co",
 		metaDescription:
 			"A selection of 85 Spanish oils with podiums in ESAO, AOVE World Cup and EVOOLEUM and Mario Solinas 2026 awards, with links to the original sources.",
-		eyebrow: "Stories · Spain",
+		eyebrow: "Publications · Spain",
 		h1: "The most awarded Spanish EVOOs of 2025/26",
 		lead: "A selection of 85 Spanish oils with at least one podium in ESAO or AOVE World Cup, or a category award in EVOOLEUM 2026. No invented rankings: every card links to its original source.",
 		intro: [
@@ -825,7 +825,7 @@ export const mejoresAovesEspana: Record<Lang, HistoriaEspanaContent> = {
 		sourceLabel: "Source",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Most awarded Spanish EVOOs"
 	}
 };
@@ -839,7 +839,7 @@ export const mejoresAovesCastillaLaMancha: Record<
 			"AOVEs premiados de Castilla-La Mancha 2025/26 | AOVE & Co",
 		metaDescription:
 			"25 AOVEs de Castilla-La Mancha en premios 2025/26: podios, finalistas y referencias de ESAO, AOVE World Cup y Mario Solinas, con enlaces a las fuentes.",
-		eyebrow: "Historias · Castilla-La Mancha",
+		eyebrow: "Publicaciones · Castilla-La Mancha",
 		h1: "Los AOVEs manchegos más premiados de 2025/26",
 		lead: "Una selección construida a partir de ESAO 2025/26, AOVE World Cup 2026 y Mario Solinas 2026. 25 referencias manchegas, 21 con premio y 10 finalistas. Sin rankings inventados: cada ficha enlaza a su fuente original.",
 		intro: [
@@ -917,7 +917,7 @@ export const mejoresAovesCastillaLaMancha: Record<
 		sourceLabel: "Fuente",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "Mejores AOVEs de Castilla-La Mancha"
 	},
 	en: {
@@ -925,7 +925,7 @@ export const mejoresAovesCastillaLaMancha: Record<
 			"Best Castilla-La Mancha EVOOs 2025/26 | AOVE & Co",
 		metaDescription:
 			"25 Castilla-La Mancha EVOOs in the 2025/26 awards: podiums, finalists and entries from ESAO, AOVE World Cup and Mario Solinas, with source links.",
-		eyebrow: "Stories · Castilla-La Mancha",
+		eyebrow: "Publications · Castilla-La Mancha",
 		h1: "The most awarded Castilla-La Mancha EVOOs of 2025/26",
 		lead: "A selection built from ESAO 2025/26, AOVE World Cup 2026 and Mario Solinas 2026. 25 Castilla-La Mancha references, 21 with an award and 10 finalists. No invented rankings: every card links to its original source.",
 		intro: [
@@ -1003,7 +1003,7 @@ export const mejoresAovesCastillaLaMancha: Record<
 		sourceLabel: "Source",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Best Castilla-La Mancha olive oils"
 	}
 };

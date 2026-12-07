@@ -228,7 +228,7 @@ export const marketingCopy: Record<Lang, MarketingCopy> = {
 				},
 				{
 					pageId: "historiaEspana",
-					label: "Historias",
+					label: "Publicaciones",
 					title: "Los AOVEs más premiados de España",
 					text: "Una selección basada en premios, con enlaces para consultar cada fuente."
 				},
@@ -599,7 +599,7 @@ export const marketingCopy: Record<Lang, MarketingCopy> = {
 				},
 				{
 					pageId: "historiaEspana",
-					label: "Stories",
+					label: "Publications",
 					title: "The most awarded Spanish EVOOs",
 					text: "An award-based selection, with links to check every source."
 				},

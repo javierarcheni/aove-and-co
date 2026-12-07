@@ -25,42 +25,42 @@ export const routes = {
   servicios: { es: "/servicios/", en: "/en/services/" },
   actividades: { es: "/actividades/", en: "/en/activities/" },
   contacto: { es: "/contacto/", en: "/en/contact/" },
-  historias: { es: "/historias/", en: "/en/stories/" },
+  historias: { es: "/publicaciones/", en: "/en/publications/" },
   historiaCv: {
-    es: "/historias/mejores-aoves-comunitat-valenciana/",
-    en: "/en/stories/best-valencian-olive-oils/"
+    es: "/publicaciones/mejores-aoves-comunitat-valenciana/",
+    en: "/en/publications/best-valencian-olive-oils/"
   },
   historiaAndalucia: {
-    es: "/historias/mejores-aoves-andalucia/",
-    en: "/en/stories/best-andalusian-olive-oils/"
+    es: "/publicaciones/mejores-aoves-andalucia/",
+    en: "/en/publications/best-andalusian-olive-oils/"
   },
   historiaEspana: {
-    es: "/historias/mejores-aoves-espana/",
-    en: "/en/stories/best-spanish-olive-oils/"
+    es: "/publicaciones/mejores-aoves-espana/",
+    en: "/en/publications/best-spanish-olive-oils/"
   },
   historiaCastillaLaMancha: {
-    es: "/historias/mejores-aoves-castilla-la-mancha/",
-    en: "/en/stories/best-castilla-la-mancha-olive-oils/"
+    es: "/publicaciones/mejores-aoves-castilla-la-mancha/",
+    en: "/en/publications/best-castilla-la-mancha-olive-oils/"
   },
   historiaPalmares: {
-    es: "/historias/lo-que-un-palmares-no-te-cuenta/",
-    en: "/en/stories/what-an-awards-list-doesnt-tell-you/"
+    es: "/publicaciones/lo-que-un-palmares-no-te-cuenta/",
+    en: "/en/publications/what-an-awards-list-doesnt-tell-you/"
   },
   historiaEtiquetas: {
-    es: "/historias/etiquetas-aceite-oliva-sin-mitos/",
-    en: "/en/stories/olive-oil-labels-without-myths/"
+    es: "/publicaciones/etiquetas-aceite-oliva-sin-mitos/",
+    en: "/en/publications/olive-oil-labels-without-myths/"
   },
   historiaControles: {
-    es: "/historias/controles-calidad-aceite-almazara/",
-    en: "/en/stories/olive-oil-quality-controls-mill/"
+    es: "/publicaciones/controles-calidad-aceite-almazara/",
+    en: "/en/publications/olive-oil-quality-controls-mill/"
   },
   historiaMaridaje: {
-    es: "/historias/maridaje-aceite-oliva-por-variedad/",
-    en: "/en/stories/olive-oil-pairing-by-variety/"
+    es: "/publicaciones/maridaje-aceite-oliva-por-variedad/",
+    en: "/en/publications/olive-oil-pairing-by-variety/"
   },
   historiaEsmorzar: {
-    es: "/historias/esmorzar-valenciano-con-aove/",
-    en: "/en/stories/valencian-mid-morning-feast-evoo/"
+    es: "/publicaciones/esmorzar-valenciano-con-aove/",
+    en: "/en/publications/valencian-mid-morning-feast-evoo/"
   },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },

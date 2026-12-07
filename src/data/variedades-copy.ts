@@ -277,9 +277,9 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		ctaEyebrow: "Sigue explorando",
 		ctaTitle: "De la variedad a la botella",
 		ctaText:
-			"La guía de premios reúne todos los aceites premiados con buscador por variedad. Y en Historias cruzamos las listas para ver qué territorios y variedades ganan.",
+			"La guía de premios reúne todos los aceites premiados con buscador por variedad. Y en Publicaciones cruzamos las listas para ver qué territorios y variedades ganan.",
 		ctaPremios: "Ver aceites premiados",
-		ctaHistorias: "Leer historias",
+		ctaHistorias: "Leer publicaciones",
 		methodEyebrow: "Método",
 		methodTitle: "Cómo se ha hecho esta guía",
 		method: [
@@ -468,9 +468,9 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		ctaEyebrow: "Keep exploring",
 		ctaTitle: "From variety to bottle",
 		ctaText:
-			"The awards guide brings together every awarded oil with a variety filter. And in Stories we cross the lists to see which regions and varieties win.",
+			"The awards guide brings together every awarded oil with a variety filter. And in Publications we cross the lists to see which regions and varieties win.",
 		ctaPremios: "See awarded oils",
-		ctaHistorias: "Read stories",
+		ctaHistorias: "Read publications",
 		methodEyebrow: "Method",
 		methodTitle: "How this guide was made",
 		method: [

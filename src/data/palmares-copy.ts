@@ -102,7 +102,7 @@ export const palmaresCopy: Record<Lang, PalmaresCopy> = {
 		metaTitle: "Lo que un palmarés no te cuenta | AOVE & Co",
 		metaDescription:
 			"Hemos cruzado 591 registros de 8 listas de premios. Geografía, categorías y consensos: lo que aparece cuando miras más allá del podio.",
-		eyebrow: "Historias · Datos",
+		eyebrow: "Publicaciones · Datos",
 		badge: "Campaña 2025/26 · 6 fuentes",
 		h1Lead: "Lo que un palmarés",
 		h1Highlight: "no te cuenta.",
@@ -223,7 +223,7 @@ export const palmaresCopy: Record<Lang, PalmaresCopy> = {
 		metaTitle: "What an awards list doesn't tell you | AOVE & Co",
 		metaDescription:
 			"We cross-referenced 591 records from 8 award lists. Geography, categories and consensus: what appears when you look beyond the podium.",
-		eyebrow: "Stories · Data",
+		eyebrow: "Publications · Data",
 		badge: "2025/26 campaign · 6 sources",
 		h1Lead: "What an awards list",
 		h1Highlight: "doesn't tell you.",

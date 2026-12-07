@@ -71,7 +71,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		metaTitle: "Maridar AOVE por variedad sin mito | AOVE & Co",
 		metaDescription:
 			"Guía llana para maridar aceite de oliva virgen extra por variedad: tres preguntas, escala delicado-medio-intenso, afinidad o contraste y mini-cata en casa.",
-		eyebrow: "Historias · Guía",
+		eyebrow: "Publicaciones · Guía",
 		badge: "Guía divulgativa · Para cocinar y catar",
 		h1Lead: "Maridar con AOVE,",
 		h1Highlight: "sin mito.",
@@ -241,14 +241,14 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			"Guía original de AOVE & Co. Para el detalle de teorías, autores y maridajes de vino, consulta el libro en tu biblioteca.",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "Maridaje por variedad"
 	},
 	en: {
 		metaTitle: "Pairing EVOO by variety without myths | AOVE & Co",
 		metaDescription:
 			"An easy guide to pairing extra virgin olive oil by variety: three questions, a delicate–medium–intense scale, affinity or contrast, and a mini-tasting at home.",
-		eyebrow: "Stories · Guide",
+		eyebrow: "Publications · Guide",
 		badge: "Plain-language guide · For cooking and tasting",
 		h1Lead: "Pairing EVOO,",
 		h1Highlight: "without myths.",
@@ -418,7 +418,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			"An original AOVE & Co guide. For theories, authors and wine pairings, check the book at your library.",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Pairing by variety"
 	}
 };

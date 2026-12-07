@@ -78,7 +78,7 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 		metaTitle: "Qué dice la etiqueta del aceite de oliva | AOVE & Co",
 		metaDescription:
 			"Virgen extra, virgen, prensado en frío, primera presión y extracción en frío: qué significan de verdad, qué es mito y qué mirar en 10 segundos para elegir bien.",
-		eyebrow: "Historias · Guía",
+		eyebrow: "Publicaciones · Guía",
 		badge: "Guía divulgativa · Sin tecnicismos",
 		h1Lead: "La etiqueta del aceite,",
 		h1Highlight: "sin mitos.",
@@ -224,14 +224,14 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 			"Guía original de AOVE & Co. Para el detalle de maquinaria, cálculos y protocolos de laboratorio, consulta el libro en tu biblioteca.",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "Etiquetas sin mitos"
 	},
 	en: {
 		metaTitle: "What olive oil labels really mean | AOVE & Co",
 		metaDescription:
 			"Extra virgin, virgin, cold pressed, first press and cold extraction: what they really mean, what is myth, and what to check in 10 seconds.",
-		eyebrow: "Stories · Guide",
+		eyebrow: "Publications · Guide",
 		badge: "Plain-language guide",
 		h1Lead: "Olive oil labels,",
 		h1Highlight: "without the myths.",
@@ -377,7 +377,7 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 			"An original AOVE & Co guide. For machinery detail, calculations and lab protocols, check the book at your library.",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Labels without myths"
 	}
 };

@@ -64,7 +64,7 @@ export const esmorzarCopy: Record<Lang, EsmorzarCopy> = {
 		metaTitle: "Esmorzar valenciano con AOVE | AOVE & Co",
 		metaDescription:
 			"El esmorzar valenciano contado desde el aceite: ritual, 6 bocadillos clásicos con su AOVE y 3 propuestas nuevas con variedades valencianas.",
-		eyebrow: "Historias · Valencia",
+		eyebrow: "Publicaciones · Valencia",
 		badge: "Historia local · De bar en bar",
 		h1Lead: "Esmorzar valenciano,",
 		h1Highlight: "el bocadillo manda.",
@@ -226,14 +226,14 @@ export const esmorzarCopy: Record<Lang, EsmorzarCopy> = {
 			"Historia original de AOVE & Co. Para el detalle de las entradas y teorías, consulta los libros en tu biblioteca.",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
-		breadcrumbHistorias: "Historias",
+		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "Esmorzar con AOVE"
 	},
 	en: {
 		metaTitle: "Valencian esmorzar with EVOO | AOVE & Co",
 		metaDescription:
 			"The Valencian mid-morning feast through oil: the ritual, 6 classic bocadillos with their EVOO, and 3 new ideas with Valencian varieties.",
-		eyebrow: "Stories · Valencia",
+		eyebrow: "Publications · Valencia",
 		badge: "Local story · From bar to bar",
 		h1Lead: "Valencian esmorzar:",
 		h1Highlight: "the bocadillo rules.",
@@ -395,7 +395,7 @@ export const esmorzarCopy: Record<Lang, EsmorzarCopy> = {
 			"An original AOVE & Co story. For entry and theory detail, check the books at your library.",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
-		breadcrumbHistorias: "Stories",
+		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "Esmorzar with EVOO"
 	}
 };
