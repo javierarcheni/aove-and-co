@@ -66,14 +66,14 @@ const contactoPath = pathFor('contacto', lang)
 					data-track="cta_actividades_encuentros"
 					class="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-ink-800 transition duration-300 hover:-translate-y-1 hover:border-brand-400/40"
 				>
-					<div class="bg-cream-50 p-6">
+					<div class="relative h-72 overflow-hidden">
 						<Image
 							src={cartelEncuentros}
 							alt={lang === 'es' ? 'Cartel de Aove y Compañía' : 'Aove y Compañía poster'}
-							widths={[320, 480]}
-							sizes="(max-width: 768px) 80vw, 40vw"
+							widths={[480, 640]}
+							sizes="(max-width: 768px) 100vw, 40vw"
 							loading="lazy"
-							class="mx-auto aspect-[5/6] w-full max-w-[240px] rounded-2xl object-cover"
+							class="absolute inset-0 h-full w-full object-cover"
 						/>
 					</div>
 					<div class="flex flex-1 flex-col p-6">
@@ -98,14 +98,14 @@ const contactoPath = pathFor('contacto', lang)
 					data-track="cta_actividades_oliva"
 					class="group flex flex-col overflow-hidden rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 transition duration-300 hover:-translate-y-1 hover:border-brand-400/60"
 				>
-					<div class="bg-cream-50 p-6">
+					<div class="relative h-72 overflow-hidden">
 						<Image
 							src={cartelOliva}
 							alt={lang === 'es' ? 'Cartel de Oli va! Market de AOVE' : 'Oli va! EVOO Market poster'}
-							widths={[320, 480]}
-							sizes="(max-width: 768px) 80vw, 40vw"
+							widths={[480, 640]}
+							sizes="(max-width: 768px) 100vw, 40vw"
 							loading="lazy"
-							class="mx-auto aspect-[3/4] w-full max-w-[240px] rounded-2xl object-cover"
+							class="absolute inset-0 h-full w-full object-cover object-top"
 						/>
 					</div>
 					<div class="flex flex-1 flex-col p-6">

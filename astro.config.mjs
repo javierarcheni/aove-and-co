@@ -20,8 +20,8 @@ export default defineConfig({
   integrations: [
     alpinejs(),
     sitemap({
-      // /gracias/ es funcional (destino del formulario), no debe indexarse
-      filter: (page) => !/\/(gracias|thank-you)\/$/.test(page),
+      // /gracias/ y las páginas de suscripción son funcionales, no deben indexarse
+      filter: (page) => !/\/(gracias|thank-you|suscripcion-confirmada|suscripcion-fallida|subscription-confirmed|subscription-failed)\/$/.test(page),
     }),
   ],
   vite: {

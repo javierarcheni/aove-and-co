@@ -227,19 +227,19 @@ const historiasPath = pathFor('historias', lang)
 				<a
 					href={encuentrosPath}
 					data-track="cta_home_encuentros"
-					class="group grid grid-cols-[104px_1fr] overflow-hidden rounded-3xl border border-white/10 bg-ink-800 transition duration-300 hover:-translate-y-1 hover:border-brand-400/40 sm:grid-cols-[220px_1fr]"
+					class="group grid overflow-hidden rounded-3xl border border-white/10 bg-ink-800 transition duration-300 hover:-translate-y-1 hover:border-brand-400/40 sm:grid-cols-[220px_1fr]"
 				>
-					<div class="bg-cream-50 p-2.5 sm:p-5">
+					<div class="relative h-52 overflow-hidden sm:h-auto sm:min-h-64">
 						<Image
 							src={cartelEncuentros}
 							alt={tr('encuentros.posterAlt')}
-							widths={[160, 320]}
-							sizes="(max-width: 640px) 104px, 220px"
+							widths={[480, 640]}
+							sizes="(max-width: 640px) 100vw, 220px"
 							loading="lazy"
-							class="h-full min-h-36 w-full rounded-xl object-cover"
+							class="absolute inset-0 h-full w-full object-cover"
 						/>
 					</div>
-					<div class="flex min-w-0 flex-1 flex-col justify-center p-4 sm:p-8">
+					<div class="flex min-w-0 flex-1 flex-col justify-center p-5 sm:p-8">
 						<p class="text-[11px] font-bold tracking-widest text-brand-300 uppercase sm:text-xs">
 							{tr('home.encuentros.eyebrow')}
 						</p>
@@ -259,19 +259,19 @@ const historiasPath = pathFor('historias', lang)
 				<a
 					href={olivaPath}
 					data-track="cta_home_oliva"
-					class="group grid grid-cols-[104px_1fr] overflow-hidden rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 transition duration-300 hover:-translate-y-1 hover:border-brand-400/60 sm:grid-cols-[220px_1fr]"
+					class="group grid overflow-hidden rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 transition duration-300 hover:-translate-y-1 hover:border-brand-400/60 sm:grid-cols-[220px_1fr]"
 				>
-					<div class="bg-cream-50 p-2.5 sm:p-5">
+					<div class="relative h-52 overflow-hidden sm:h-auto sm:min-h-64">
 						<Image
 							src={cartelOliva}
 							alt={tr('oliva.posterAlt')}
-							widths={[160, 320]}
-							sizes="(max-width: 640px) 104px, 220px"
+							widths={[480, 640]}
+							sizes="(max-width: 640px) 100vw, 220px"
 							loading="lazy"
-							class="h-full min-h-36 w-full rounded-xl object-cover"
+							class="absolute inset-0 h-full w-full object-cover object-top"
 						/>
 					</div>
-					<div class="flex min-w-0 flex-1 flex-col justify-center p-4 sm:p-8">
+					<div class="flex min-w-0 flex-1 flex-col justify-center p-5 sm:p-8">
 						<p class="text-[11px] font-bold tracking-widest text-brand-300 uppercase sm:text-xs">
 							{tr('home.oliva.eyebrow')}
 						</p>
@@ -339,42 +339,6 @@ const historiasPath = pathFor('historias', lang)
 			>
 				{homeCopy.contentsCta} →
 			</a>
-		</div>
-	</section>
-
-	<!-- CONTACTO -->
-	<section id="contacto" class="scroll-mt-8 border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-			<div
-				class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-gradient-to-br from-ink-800 to-ink-950 p-6 sm:p-10 md:grid-cols-[1.2fr_0.8fr]"
-			>
-				<div>
-					<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
-						{homeCopy.contactEyebrow}
-					</p>
-					<h2 class="font-display mt-2 text-3xl font-bold text-balance sm:text-4xl">
-						{homeCopy.contactTitle}
-					</h2>
-					<p class="mt-4 max-w-xl leading-relaxed text-cream-300">
-						{homeCopy.contactText}
-					</p>
-				</div>
-				<div class="flex flex-col gap-3 md:items-end">
-					<a
-						href={contactoPath}
-						data-track="cta_home_contacto_final"
-						class="inline-flex justify-center rounded-full bg-brand-400 px-6 py-3 font-bold text-ink-950 transition hover:bg-brand-300"
-					>
-						{homeCopy.contactCta} →
-					</a>
-					<a
-						href="mailto:hola@aoveyco.com"
-						class="inline-flex justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
-					>
-						hola@aoveyco.com
-					</a>
-				</div>
-			</div>
 		</div>
 	</section>
 </main>

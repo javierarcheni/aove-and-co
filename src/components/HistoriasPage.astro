@@ -17,6 +17,8 @@ const guidePath = pathFor('premios', lang)
 const variedadesPath = pathFor('variedades', lang)
 const etiquetasPath = pathFor('historiaEtiquetas', lang)
 const controlesPath = pathFor('historiaControles', lang)
+const maridajePath = pathFor('historiaMaridaje', lang)
+const esmorzarPath = pathFor('historiaEsmorzar', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -33,7 +35,9 @@ const contentItems = [
 	{ pageId: 'premios' as const, title: copy.premiosTitle },
 	{ pageId: 'variedades' as const, title: copy.variedadesTitle },
 	{ pageId: 'historiaEtiquetas' as const, title: copy.etiquetasTitle },
-	{ pageId: 'historiaControles' as const, title: copy.controlesTitle }
+	{ pageId: 'historiaControles' as const, title: copy.controlesTitle },
+	{ pageId: 'historiaMaridaje' as const, title: copy.maridajeTitle },
+	{ pageId: 'historiaEsmorzar' as const, title: copy.esmorzarTitle }
 ]
 const site = Astro.site?.origin ?? 'https://aoveyco.com'
 
@@ -267,6 +271,42 @@ const imagenes = {
 						</h3>
 						<p class="mt-2 text-sm leading-relaxed text-cream-300">
 							{copy.controlesText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={maridajePath}
+						data-track="cta_historias_maridaje"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.maridajeTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.maridajeText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={esmorzarPath}
+						data-track="cta_historias_esmorzar"
+						class="group rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/60"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Historia local' : 'Local story'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.esmorzarTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.esmorzarText}
 						</p>
 						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
 							→

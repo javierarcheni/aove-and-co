@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import EsmorzarPage from '../../components/EsmorzarPage.astro'
+import { pathFor } from '../../i18n/config'
+import { esmorzarCopy } from '../../data/esmorzar-copy'
+
+const lang = 'es'
+const copy = esmorzarCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaEsmorzar', lang)}
+>
+	<Navbar />
+	<EsmorzarPage lang={lang} />
+	<Footer />
+</BaseLayout>

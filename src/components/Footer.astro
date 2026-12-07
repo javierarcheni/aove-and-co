@@ -1,6 +1,7 @@
 ---
 import { getLangFromUrl, pathFor } from '../i18n/config'
 import { useTranslations } from '../i18n/ui'
+import NewsletterForm from './NewsletterForm.astro'
 
 const lang = getLangFromUrl(Astro.url)
 const tr = useTranslations(lang)
@@ -17,7 +18,24 @@ const historiasPath = pathFor('historias', lang)
 
 <footer class="border-t border-white/10">
 	<div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-		<div class="flex flex-col items-center gap-4 text-center">
+		<div class="rounded-3xl border border-brand-400/20 bg-gradient-to-br from-ink-800 to-ink-950 p-6 sm:p-10">
+			<div class="grid items-center gap-6 md:grid-cols-[1fr_1.1fr]">
+				<div class="text-center md:text-left">
+					<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+						{tr('newsletter.eyebrow')}
+					</p>
+					<p class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">
+						{tr('newsletter.title')}
+					</p>
+					<p class="mx-auto mt-3 max-w-xl leading-relaxed text-cream-300 md:mx-0">
+						{tr('newsletter.text')}
+					</p>
+				</div>
+				<NewsletterForm lang={lang} showHeader={false} bare />
+			</div>
+		</div>
+
+		<div class="mt-10 flex flex-col items-center gap-4 text-center">
 			<a
 				href="https://www.instagram.com/aoveyco/"
 				target="_blank"

@@ -43,6 +43,10 @@ export const historiasHub: Record<
 		etiquetasText: string;
 		controlesTitle: string;
 		controlesText: string;
+		maridajeTitle: string;
+		maridajeText: string;
+		esmorzarTitle: string;
+		esmorzarText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -104,7 +108,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Cuatro recursos para consultar cuando quieras: premios, variedades y dos guías para entender la etiqueta y los controles de almazara.",
+			"Seis recursos para consultar cuando quieras: premios, variedades, tres guías y una historia local para esmorzar con AOVE.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
@@ -117,6 +121,12 @@ export const historiasHub: Record<
 		controlesTitle: "Controles de almazara en llano",
 		controlesText:
 			"Acidez, peróxidos y cata explicados sin laboratorio, más tu mini-control en casa.",
+		maridajeTitle: "Maridaje por variedad",
+		maridajeText:
+			"Delicado, medio o intenso: tres preguntas, afinidad o contraste y mini-cata en casa.",
+		esmorzarTitle: "Esmorzar valenciano con AOVE",
+		esmorzarText:
+			"El ritual de media mañana desde el aceite: 6 bocatas clásicos y 3 propuestas nuevas.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -178,7 +188,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Four resources to come back to: awards, varieties and two guides to understand labels and mill controls.",
+			"Six resources to come back to: awards, varieties, three guides and one local story to esmorzar with EVOO.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
@@ -191,6 +201,12 @@ export const historiasHub: Record<
 		controlesTitle: "Mill controls, plainly",
 		controlesText:
 			"Acidity, peroxides and tasting with no lab coat, plus your mini-check at home.",
+		maridajeTitle: "Pairing by variety",
+		maridajeText:
+			"Delicate, medium or intense: three questions, affinity or contrast, and a mini-tasting at home.",
+		esmorzarTitle: "Valencian esmorzar with EVOO",
+		esmorzarText:
+			"The mid-morning ritual through oil: 6 classic bocadillos and 3 new ideas.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

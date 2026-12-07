@@ -54,10 +54,20 @@ export const routes = {
     es: "/historias/controles-calidad-aceite-almazara/",
     en: "/en/stories/olive-oil-quality-controls-mill/"
   },
+  historiaMaridaje: {
+    es: "/historias/maridaje-aceite-oliva-por-variedad/",
+    en: "/en/stories/olive-oil-pairing-by-variety/"
+  },
+  historiaEsmorzar: {
+    es: "/historias/esmorzar-valenciano-con-aove/",
+    en: "/en/stories/valencian-mid-morning-feast-evoo/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },
   thanks: { es: "/gracias/", en: "/en/thank-you/" },
+  subConfirmada: { es: "/suscripcion-confirmada/", en: "/en/subscription-confirmed/" },
+  subFallida: { es: "/suscripcion-fallida/", en: "/en/subscription-failed/" },
 } as const;
 
 export type PageId = keyof typeof routes;

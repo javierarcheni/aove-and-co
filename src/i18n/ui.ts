@@ -52,10 +52,10 @@ const es = {
     "Qué cookies y tecnologías usa AOVE & Co: solo técnicas, medición propia anonimizada sin cookies y seguridad, sin publicidad.",
   "meta.oliva.title": "Oli va! — Market de AOVE en Valencia 2027 | AOVE & Co",
   "meta.oliva.description":
-    "Oli va! es el market de aceite de oliva virgen extra que AOVE & Co impulsa en Valencia para 2027: productores, catas, cultura y mercado. Descubre el proyecto y apúntate.",
-  "meta.encuentros.title": "Aove y Compañía — Encuentros mensuales para amantes del AOVE en Valencia",
+    "Market de AOVE previsto en Valencia para 2027: productores, catas y cultura oleícola. Conoce el proyecto y deja tu contacto para recibir novedades.",
+  "meta.encuentros.title": "Aove y Compañía — Catas de AOVE en Valencia | AOVE & Co",
   "meta.encuentros.description":
-    "Encuentros mensuales en Valencia para probar, aprender y compartir alrededor del aceite de oliva virgen extra: catas, productores y comunidad. Apúntate a la próxima edición.",
+    "Catas y encuentros de AOVE en Valencia para probar aceites, hacer preguntas y conocer a quienes los producen. Próximas fechas en preparación.",
   "meta.premios.title":
     "Guía de premios 2025/26 — Buscador de AOVE premiado | AOVE & Co",
   "meta.premios.description":
@@ -353,6 +353,34 @@ const es = {
     "Gracias por escribir. Te leo yo personalmente y respondo en 48h.",
   "thanks.back": "Volver al inicio",
 
+  // Newsletter
+  "meta.subConfirmed.title": "Suscripción confirmada — AOVE & Co",
+  "meta.subConfirmed.description": "Tu correo ya está en la lista de AOVE & Co.",
+  "meta.subFailed.title": "No se pudo confirmar — AOVE & Co",
+  "meta.subFailed.description": "El enlace no era válido. Vuelve a intentarlo.",
+  "subConfirmed.title": "Suscripción",
+  "subConfirmed.titleHighlight": "confirmada.",
+  "subConfirmed.text":
+    "Ya estás en la lista. Te avisaré de nuevas fechas, guías e historias. Puedes darte de baja cuando quieras desde cualquier correo.",
+  "subFailed.title": "No se pudo",
+  "subFailed.titleHighlight": "confirmar.",
+  "subFailed.text":
+    "Ese enlace ya no vale o no es correcto. Déjame el correo otra vez en el formulario y te mando uno nuevo.",
+  "sub.back": "Volver al inicio",
+  "newsletter.title": "Únete a nuestro boletín de novedades",
+  "newsletter.eyebrow": "Newsletter",
+  "newsletter.text":
+    "Fechas de encuentros y nuevas guías, de vez en cuando. Deja tu correo y confirma el mensaje que te llega.",
+  "newsletter.emailPlaceholder": "Tu correo electrónico",
+  "newsletter.submit": "Avísame",
+  "newsletter.sending": "Enviando…",
+  "newsletter.consent": "Acepto que AOVE & Co guarde mi correo para enviarme avisos. Confirmaré mi correo en el siguiente paso.",
+  "newsletter.errorEmail": "Revisa el correo: no parece válido.",
+  "newsletter.errorConsent": "Marca la casilla para aceptar.",
+  "newsletter.errorCaptcha": "Completa la comprobación anti-robots.",
+  "newsletter.errorServer": "Algo falló. Inténtalo más tarde.",
+  "newsletter.success": "¡Enviado! Revisa tu correo para confirmar.",
+
   // Footer
   "footer.instagram": "Instagram de AOVE & Co",
   "footer.tagline": "AOVE & Co — El AOVE, más cerca.",
@@ -385,7 +413,7 @@ const es = {
 
   // Legal
   "legal.eyebrow": "Legal",
-  "legal.lastUpdate": "Última actualización: noviembre de 2026.",
+  "legal.lastUpdate": "Última actualización: diciembre de 2026.",
 } as const;
 
 const en: Record<keyof typeof es, string> = {
@@ -440,10 +468,10 @@ const en: Record<keyof typeof es, string> = {
     "Which cookies and technologies AOVE & Co uses: technical, cookieless self-hosted analytics and security only, no advertising.",
   "meta.oliva.title": "Oli va! — EVOO market in Valencia 2027 | AOVE & Co",
   "meta.oliva.description":
-    "Oli va! is the extra virgin olive oil market that AOVE & Co is building in Valencia for 2027: producers, tastings, culture and market. Discover the project and join.",
-  "meta.encuentros.title": "Aove y Compañía — Monthly gatherings for EVOO lovers in Valencia",
+    "An EVOO market planned for Valencia in 2027, with producers, tastings and olive oil culture. Explore the idea and sign up for updates.",
+  "meta.encuentros.title": "Aove y Compañía — EVOO tastings in Valencia | AOVE & Co",
   "meta.encuentros.description":
-    "Monthly gatherings in Valencia to taste, learn and share around extra virgin olive oil: tastings, producers and community. Join the next edition.",
+    "EVOO tastings and gatherings in Valencia to try oils, ask questions and meet their makers. Upcoming dates are being prepared.",
   "meta.premios.title":
     "Olive oil awards guide 2025/26 — EVOO finder | AOVE & Co",
   "meta.premios.description":
@@ -735,6 +763,34 @@ const en: Record<keyof typeof es, string> = {
     "Thanks for writing. I read every message personally and reply within 48 hours.",
   "thanks.back": "Back to home",
 
+  // Newsletter
+  "meta.subConfirmed.title": "Subscription confirmed — AOVE & Co",
+  "meta.subConfirmed.description": "Your email is now on the AOVE & Co list.",
+  "meta.subFailed.title": "Could not confirm — AOVE & Co",
+  "meta.subFailed.description": "That link is not valid. Please try again.",
+  "subConfirmed.title": "Subscription",
+  "subConfirmed.titleHighlight": "confirmed.",
+  "subConfirmed.text":
+    "You are on the list. I'll let you know about new dates, guides and stories. You can unsubscribe anytime from any email.",
+  "subFailed.title": "Could not",
+  "subFailed.titleHighlight": "confirm.",
+  "subFailed.text":
+    "That link has expired or is not right. Leave your email in the form again and I'll send a new one.",
+  "sub.back": "Back to home",
+  "newsletter.title": "Join our newsletter for updates",
+  "newsletter.eyebrow": "Newsletter",
+  "newsletter.text":
+    "Gathering dates and new guides, now and then. Leave your email and confirm the message you receive.",
+  "newsletter.emailPlaceholder": "Your email address",
+  "newsletter.submit": "Notify me",
+  "newsletter.sending": "Sending…",
+  "newsletter.consent": "I agree that AOVE & Co stores my email to send me alerts. I'll confirm my email in the next step.",
+  "newsletter.errorEmail": "Check the email: it doesn't look valid.",
+  "newsletter.errorConsent": "Tick the box to accept.",
+  "newsletter.errorCaptcha": "Complete the anti-robot check.",
+  "newsletter.errorServer": "Something failed. Try again later.",
+  "newsletter.success": "Sent! Check your email to confirm.",
+
   // Footer
   "footer.instagram": "AOVE & Co on Instagram",
   "footer.tagline": "AOVE & Co — EVOO, closer.",
@@ -767,7 +823,7 @@ const en: Record<keyof typeof es, string> = {
 
   // Legal
   "legal.eyebrow": "Legal",
-  "legal.lastUpdate": "Last updated: November 2026.",
+  "legal.lastUpdate": "Last updated: December 2026.",
 };
 
 export const ui = { es, en };
