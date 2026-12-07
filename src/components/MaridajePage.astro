@@ -219,6 +219,26 @@ const jsonLd = {
 	</section>
 
 	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{copy.platos.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl font-bold text-balance">{copy.platos.title}</h2>
+			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">{copy.platos.intro}</p>
+			<div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+				{copy.platos.items.map((item, index) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800/80 p-5 sm:p-6">
+						<p class="font-display text-xl font-bold text-brand-400/60">{String(index + 1).padStart(2, '0')}</p>
+						<h3 class="font-display mt-2 text-base font-bold text-cream-50">{item.title}</h3>
+						<p class="mt-1.5 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.platos.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-3xl px-4 py-14 sm:px-6 md:py-20">
 			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
 			<div class="mt-4 divide-y divide-white/10">

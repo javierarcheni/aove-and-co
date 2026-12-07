@@ -62,6 +62,14 @@ export const routes = {
     es: "/publicaciones/esmorzar-valenciano-con-aove/",
     en: "/en/publications/valencian-mid-morning-feast-evoo/"
   },
+  historiaSalud: {
+    es: "/publicaciones/aceite-oliva-y-salud/",
+    en: "/en/publications/olive-oil-and-health/"
+  },
+  historiaFrito: {
+    es: "/publicaciones/freir-con-aove-sin-miedo/",
+    en: "/en/publications/frying-with-evoo-no-fear/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

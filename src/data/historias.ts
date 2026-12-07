@@ -47,6 +47,10 @@ export const historiasHub: Record<
 		maridajeText: string;
 		esmorzarTitle: string;
 		esmorzarText: string;
+		saludTitle: string;
+		saludText: string;
+		fritoTitle: string;
+		fritoText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -108,7 +112,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Seis recursos para consultar cuando quieras: premios, variedades, tres guías y una historia local para esmorzar con AOVE.",
+			"Ocho recursos para consultar cuando quieras: premios, variedades, cinco guías y dos historias locales.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
@@ -127,6 +131,12 @@ export const historiasHub: Record<
 		esmorzarTitle: "Esmorzar valenciano con AOVE",
 		esmorzarText:
 			"El ritual de media mañana desde el aceite: 6 bocatas clásicos y 3 propuestas nuevas.",
+		saludTitle: "AOVE y salud: lo que dice la ciencia",
+		saludText:
+			"Lo autorizado, el PREDIMED sin maquillaje y por qué los fenoles mandan.",
+		fritoTitle: "Freír sin miedo",
+		fritoText:
+			"El humo no manda: datos abiertos, qué aceite para cada fritura y cómo reutilizar.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -188,7 +198,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Six resources to come back to: awards, varieties, three guides and one local story to esmorzar with EVOO.",
+			"Eight resources to come back to: awards, varieties, five guides and two local stories.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
@@ -207,6 +217,12 @@ export const historiasHub: Record<
 		esmorzarTitle: "Valencian esmorzar with EVOO",
 		esmorzarText:
 			"The mid-morning ritual through oil: 6 classic bocadillos and 3 new ideas.",
+		saludTitle: "EVOO and health: what science says",
+		saludText:
+			"What is authorised, PREDIMED without makeup and why phenols rule.",
+		fritoTitle: "Frying without fear",
+		fritoText:
+			"Smoke doesn't rule: open data, which oil for each fry and how to reuse.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

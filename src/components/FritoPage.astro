@@ -1,0 +1,249 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import { fritoCopy } from '../data/frito-copy'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = fritoCopy[lang]
+
+const homePath = pathFor('home', lang)
+const historiasPath = pathFor('historias', lang)
+const premiosPath = pathFor('premios', lang)
+const variedadesPath = pathFor('variedades', lang)
+const encuentrosPath = pathFor('encuentros', lang)
+const currentPath = pathFor('historiaFrito', lang)
+
+const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB', {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(new Date('2026-12-08T00:00:00'))
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Article',
+			headline: `${copy.h1Lead} ${copy.h1Highlight}`,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			datePublished: '2026-12-08',
+			dateModified: '2026-12-08',
+			image: 'https://aoveyco.com/og-aove-co.jpg',
+			author: { '@type': 'Person', name: 'Javier Archeni' },
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com',
+				logo: 'https://aoveyco.com/apple-touch-icon.png'
+			},
+			mainEntityOfPage: `https://aoveyco.com${currentPath}`
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: copy.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.q,
+				acceptedAnswer: { '@type': 'Answer', text: item.a }
+			}))
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: copy.breadcrumbHome, item: `https://aoveyco.com${homePath}` },
+				{ '@type': 'ListItem', position: 2, name: copy.breadcrumbHistorias, item: `https://aoveyco.com${historiasPath}` },
+				{ '@type': 'ListItem', position: 3, name: copy.breadcrumbCurrent, item: `https://aoveyco.com${currentPath}` }
+			]
+		}
+	]
+}
+---
+
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<a href={historiasPath} class="hover:text-brand-300">{copy.breadcrumbHistorias}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+			<p class="mt-8 text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				{copy.eyebrow}
+			</p>
+			<p
+				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
+			>
+				<span class="relative flex size-2">
+					<span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"></span>
+					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
+				</span>
+				{copy.badge}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<p class="mt-4 max-w-3xl text-[11px] leading-relaxed text-cream-500">
+				{copy.heroNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl space-y-6 px-4 py-14 text-lg leading-relaxed text-cream-100 sm:px-6 md:py-20">
+			{copy.intro.map((paragraph) => <p>{paragraph}</p>)}
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{copy.humo.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.humo.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.humo.p1}</p>
+			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.humo.p2}</p>
+			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.humo.p3}</p>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.humo.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{copy.sarten.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.sarten.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.sarten.p1}</p>
+			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.sarten.p2}</p>
+			<div class="mt-10 grid gap-5 md:grid-cols-3 md:gap-6">
+				{copy.sarten.items.map((item, index) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800/80 p-6 sm:p-7">
+						<p class="font-display text-3xl font-bold text-brand-400/60">{String(index + 1).padStart(2, '0')}</p>
+						<h3 class="font-display mt-3 text-lg font-bold text-cream-50">{item.title}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.sarten.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{copy.cual.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.cual.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.cual.p1}</p>
+			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.cual.p2}</p>
+			<div class="mt-10 grid gap-5 sm:grid-cols-2">
+				{copy.cual.items.map((item, index) => (
+					<div class:list={['rounded-3xl border p-6 sm:p-7', index === 3 ? 'border-brand-400/40 bg-gradient-to-br from-ink-800 to-ink-950' : 'border-white/10 bg-ink-800/80']}>
+						<h3 class="font-display text-xl font-bold text-brand-300">{item.title}</h3>
+						<p class="mt-3 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.cual.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{copy.practica.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl font-bold text-balance">{copy.practica.title}</h2>
+			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">{copy.practica.intro}</p>
+			<div class="mt-10 grid gap-5 md:grid-cols-3 md:gap-6">
+				{copy.practica.steps.map((step, index) => (
+					<div class="rounded-3xl border border-dashed border-white/15 bg-ink-950/40 p-6 sm:p-7">
+						<p class="font-display text-3xl font-bold text-brand-400/60">{String(index + 1).padStart(2, '0')}</p>
+						<h3 class="font-display mt-3 text-lg font-bold text-cream-50">{step.title}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{step.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.practica.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl px-4 py-14 sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
+			<div class="mt-4 divide-y divide-white/10">
+				{copy.faq.map((item) => (
+					<div class="py-7">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.q}</h3>
+						<p class="mt-2 max-w-2xl leading-relaxed text-cream-300">{item.a}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 text-center sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.ctaTitle}</h2>
+			<p class="mx-auto mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.ctaText}</p>
+			<div class="mt-6 flex flex-wrap justify-center gap-3">
+				<a
+					href={premiosPath}
+					data-track="cta_frito_premios"
+					class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.ctaPremios} →
+				</a>
+				<a
+					href={variedadesPath}
+					data-track="cta_frito_variedades"
+					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.ctaVariedades}
+				</a>
+				<a
+					href={encuentrosPath}
+					data-track="cta_frito_encuentros"
+					class="rounded-full border border-brand-400/40 px-5 py-2.5 text-sm font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
+				>
+					{copy.ctaEncuentros}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">{copy.methodEyebrow}</p>
+			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">{copy.methodTitle}</h2>
+			<ol class="mt-5 space-y-3">
+				{copy.methodItems.map((paragraph, index) => (
+					<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+						<span class="font-display shrink-0 text-brand-400">{String(index + 1).padStart(2, '0')}</span>
+						<span>{paragraph}</span>
+					</li>
+				))}
+			</ol>
+			<div class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6">
+				<p class="text-xs font-bold tracking-widest text-cream-300 uppercase">{copy.sourcesTitle}</p>
+				<p class="mt-3 text-sm leading-relaxed text-cream-300">{copy.sourceBook}</p>
+				<p class="mt-3 text-xs leading-relaxed text-cream-500">{copy.sourceNote}</p>
+				<p class="mt-2 text-xs text-cream-500">{copy.updated}: {updated}</p>
+			</div>
+		</div>
+	</section>
+</main>

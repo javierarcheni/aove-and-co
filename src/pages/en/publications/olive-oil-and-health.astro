@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import Navbar from '../../../components/Navbar.astro'
+import Footer from '../../../components/Footer.astro'
+import SaludPage from '../../../components/SaludPage.astro'
+import { pathFor } from '../../../i18n/config'
+import { saludCopy } from '../../../data/salud-copy'
+
+const lang = 'en'
+const copy = saludCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaSalud', lang)}
+>
+	<Navbar />
+	<SaludPage lang={lang} />
+	<Footer />
+</BaseLayout>

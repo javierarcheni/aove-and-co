@@ -47,6 +47,13 @@ export interface MaridajeCopy {
 		intro: string;
 		tips: { title: string; text: string }[];
 	};
+	platos: {
+		eyebrow: string;
+		title: string;
+		intro: string;
+		items: { title: string; text: string }[];
+		callout: string;
+	};
 	faqTitle: string;
 	faq: { q: string; a: string }[];
 	ctaTitle: string;
@@ -191,6 +198,62 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 					text: "Picudo o cornicabra intensa: pulso de igual a igual."
 				}
 			]
+		},
+		platos: {
+			eyebrow: "España en 12 bocados",
+			title: "Platos con nombre y su aceite",
+			intro: "El método aplicado a la cocina de aquí. Orientativo: manda tu cosecha, tu casa y tu gusto.",
+			items: [
+				{
+					title: "Gazpacho y salmorejo",
+					text: "Arbequina delicada de base + chorro de picual verde al final: suavidad que no amarga y remate que despierta el tomate."
+				},
+				{
+					title: "Tortilla de patata",
+					text: "Arbequina o blanqueta: plato suave que el intenso tapa y amarga."
+				},
+				{
+					title: "Paella valenciana",
+					text: "Picual medio o manzanilla: picor que limpia la grasa del socarrat sin tapar el azafrán."
+				},
+				{
+					title: "Pulpo a la gallega",
+					text: "Hojiblanca media por afinidad con el pimentón; el intenso pelearía con él."
+				},
+				{
+					title: "Cocido madrileño",
+					text: "Picual intenso: grasa y morcillo piden contraste que corte; el delicado desaparece."
+				},
+				{
+					title: "Fabada asturiana",
+					text: "Cornicabra o picual intenso: lo terroso y el compango necesitan pulso."
+				},
+				{
+					title: "Bacalao al pil-pil",
+					text: "Empeltre o blanqueta suave: la emulsión manda y el intenso la rompería en boca."
+				},
+				{
+					title: "Cochinillo asado",
+					text: "Picual temprano: piel grasa que pide picor que limpie, como la panceta."
+				},
+				{
+					title: "Jamón ibérico",
+					text: "Manzanilla o arbequina: grasa noble ya perfecta, acompañar sin competir."
+				},
+				{
+					title: "Queso manchego curado",
+					text: "Picudo o cornicabra intensa: pulso de igual a igual."
+				},
+				{
+					title: "Escalivada con romesco",
+					text: "Arbequina por afinidad: el romesco ya trae fruto seco y el verde suma sin pelear."
+				},
+				{
+					title: "Rabo de toro",
+					text: "Cornicabra intensa: guiso meloso y hondo que aguanta —y pide— carácter."
+				}
+			],
+			callout: "Mismo plato, dos aceites, pan de por medio: compruébalo tú."
 		},
 		faqTitle: "Preguntas frecuentes",
 		faq: [
@@ -368,6 +431,62 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 					text: "Intense picudo or cornicabra: meets it as an equal."
 				}
 			]
+		},
+		platos: {
+			eyebrow: "Spain in 12 bites",
+			title: "Named dishes and their oil",
+			intro: "The method applied to cooking from here. Indicative: your harvest, your kitchen and your taste rule.",
+			items: [
+				{
+					title: "Gazpacho and salmorejo",
+					text: "Delicate arbequina underneath + a green picual drizzle: softness that never turns bitter, lifted by tomato."
+				},
+				{
+					title: "Potato omelette",
+					text: "Arbequina or blanqueta: a gentle dish that intense oil covers and embitters."
+				},
+				{
+					title: "Valencian paella",
+					text: "Medium picual or manzanilla: pungency that cuts the socarrat fat without covering saffron."
+				},
+				{
+					title: "Galician octopus",
+					text: "Medium hojiblanca for affinity with pimentón; an intense oil would fight it."
+				},
+				{
+					title: "Madrid stew",
+					text: "Intense picual: fat and shin ask for cutting contrast; delicate disappears."
+				},
+				{
+					title: "Asturian fabada",
+					text: "Cornicabra or intense picual: earthy beans and pork cuts need backbone."
+				},
+				{
+					title: "Pil-pil cod",
+					text: "Gentle empeltre or blanqueta: the emulsion rules, and intense oil would break it in the mouth."
+				},
+				{
+					title: "Roast suckling pig",
+					text: "Early picual: fatty crackling asking for cleansing pungency, like pork belly."
+				},
+				{
+					title: "Ibérico ham",
+					text: "Manzanilla or arbequina: noble fat already perfect — accompany, don't compete."
+				},
+				{
+					title: "Aged Manchego",
+					text: "Intense picudo or cornicabra: meets it as an equal."
+				},
+				{
+					title: "Escalivada with romesco",
+					text: "Arbequina for affinity: romesco already brings nuts, and green notes join without fighting."
+				},
+				{
+					title: "Oxtail stew",
+					text: "Intense cornicabra: deep, silky stew that stands — and asks for — character."
+				}
+			],
+			callout: "Same dish, two oils, bread in between: check it yourself."
 		},
 		faqTitle: "Frequently asked questions",
 		faq: [

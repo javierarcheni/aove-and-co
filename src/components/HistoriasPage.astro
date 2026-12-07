@@ -19,6 +19,8 @@ const etiquetasPath = pathFor('historiaEtiquetas', lang)
 const controlesPath = pathFor('historiaControles', lang)
 const maridajePath = pathFor('historiaMaridaje', lang)
 const esmorzarPath = pathFor('historiaEsmorzar', lang)
+const saludPath = pathFor('historiaSalud', lang)
+const fritoPath = pathFor('historiaFrito', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -37,7 +39,9 @@ const contentItems = [
 	{ pageId: 'historiaEtiquetas' as const, title: copy.etiquetasTitle },
 	{ pageId: 'historiaControles' as const, title: copy.controlesTitle },
 	{ pageId: 'historiaMaridaje' as const, title: copy.maridajeTitle },
-	{ pageId: 'historiaEsmorzar' as const, title: copy.esmorzarTitle }
+	{ pageId: 'historiaEsmorzar' as const, title: copy.esmorzarTitle },
+	{ pageId: 'historiaSalud' as const, title: copy.saludTitle },
+	{ pageId: 'historiaFrito' as const, title: copy.fritoTitle }
 ]
 const site = Astro.site?.origin ?? 'https://aoveyco.com'
 
@@ -307,6 +311,42 @@ const imagenes = {
 						</h3>
 						<p class="mt-2 text-sm leading-relaxed text-cream-300">
 							{copy.esmorzarText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={saludPath}
+						data-track="cta_historias_salud"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.saludTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.saludText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={fritoPath}
+						data-track="cta_historias_frito"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.fritoTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.fritoText}
 						</p>
 						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
 							→
