@@ -72,7 +72,7 @@ export const WELCOME_HTML = {
   ),
 };
 
-export const ADMIN_HTML = `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Nuevo suscriptor</title></head><body style="margin:0;padding:0;background-color:#0e150c;font-family:Arial,Helvetica,sans-serif;">${WRAP_OPEN}<tr><td align="center" style="color:#f4f1e9;font-size:22px;font-weight:bold;">Nuevo suscriptor en AOVE &amp; Co</td></tr>${P("<strong>{{new_subscriber_email}}</strong> acaba de confirmar su suscripción a la newsletter.")}${WRAP_CLOSE}</body></html>`;
+export const ADMIN_HTML = `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Nuevo suscriptor</title></head><body style="margin:0;padding:0;background-color:#0e150c;font-family:Arial,Helvetica,sans-serif;">${WRAP_OPEN}<tr><td align="center" style="color:#f4f1e9;font-size:22px;font-weight:bold;">Nuevo suscriptor en AOVE &amp; Co</td></tr>${P("<strong>{{new_subscriber_email}}</strong> acaba de confirmar su suscripción a la newsletter.")}${FOOT}${WRAP_CLOSE}</body></html>`;
 
 export function render(template, vars) {
   let out = typeof template === "string" ? template : template.es;
