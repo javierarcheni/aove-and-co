@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reseña básica de aceite",
+  "type": "object",
+  "required": ["name", "brand", "tasting", "score"],
+  "properties": {
+    "name": {"type": "string", "description": "Nombre del aceite"},
+    "brand": {"type": "string"},
+    "producer": {"type": "string"},
+    "merge_key_producer": {"type": "string", "description": "Opcional, para cruzar con tus listas"},
+    "variety": {"type": "array", "items": {"type": "string"}},
+    "country": {"type": "string"},
+    "region": {"type": "string"},
+    "harvest": {"type": "string"},
+    "price_eur": {"type": "number"},
+    "format_ml": {"type": "integer"},
+    "image_url": {"type": "string"},
+    "source_url": {"type": "string"},
+    "tasting": {
+      "type": "object",
+      "properties": {
+        "smell": {"type": "string"},
+        "taste": {"type": "string"},
+        "bitter_pungent": {"type": "string", "enum": ["nada", "suave", "medio", "fuerte"]},
+        "use": {"type": "string"}
+      }
+    },
+    "score": {"type": "integer", "minimum": 1, "maximum": 5, "description": "Nota personal"},
+    "verdict": {"type": "string", "description": "Una frase"},
+    "awards": {
+      "type": "array",
+      "description": "Opcional",
+      "items": {
+        "type": "object",
+        "properties": {
+          "list": {"type": "string"},
+          "edition": {"type": "string"},
+          "category": {"type": "string"},
+          "position": {"type": "string"},
+          "source_url": {"type": "string"}
+        }
+      }
+    }
+  }
+}

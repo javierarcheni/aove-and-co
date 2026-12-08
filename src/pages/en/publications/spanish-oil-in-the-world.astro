@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import Navbar from '../../../components/Navbar.astro'
+import Footer from '../../../components/Footer.astro'
+import MundoPage from '../../../components/MundoPage.astro'
+import { pathFor } from '../../../i18n/config'
+import { mundoCopy } from '../../../data/mundo-copy'
+
+const lang = 'en'
+const copy = mundoCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaMundo', lang)}
+>
+	<Navbar />
+	<MundoPage lang={lang} />
+	<Footer />
+</BaseLayout>

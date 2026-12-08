@@ -53,6 +53,10 @@ export const historiasHub: Record<
 		fritoText: string;
 		romaTitle: string;
 		romaText: string;
+		maquinaTitle: string;
+		maquinaText: string;
+		mundoTitle: string;
+		mundoText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -114,7 +118,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Nueve recursos para consultar cuando quieras: premios, variedades, seis guías y dos historias locales.",
+			"Once recursos para consultar cuando quieras: premios, variedades, nueve guías y dos historias locales.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
@@ -142,6 +146,12 @@ export const historiasHub: Record<
 		romaTitle: "El aceite de los romanos",
 		romaText:
 			"Viveros, prensas de viga y ánforas: qué aceite consumían y qué no sabemos.",
+		maquinaTitle: "La máquina italiana",
+		maquinaText:
+			"Pieralisi, Alfa Laval y GEA: quién hizo tu almazara y qué son dos o tres fases.",
+		mundoTitle: "El aceite español en el mundo",
+		mundoText:
+			"Quién compra, la amenaza de EEUU, Túnez y rivales, emergentes y marca España.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -203,7 +213,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Nine resources to come back to: awards, varieties, six guides and two local stories.",
+			"Eleven resources to come back to: awards, varieties, nine guides and two local stories.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
@@ -231,6 +241,12 @@ export const historiasHub: Record<
 		romaTitle: "The Romans' oil",
 		romaText:
 			"Nurseries, beam presses and amphorae: what oil they consumed — and didn't.",
+		maquinaTitle: "The Italian machine",
+		maquinaText:
+			"Pieralisi, Alfa Laval and GEA: who built your mill and what two or three phases mean.",
+		mundoTitle: "Spanish oil in the world",
+		mundoText:
+			"Who buys, the US threat, Tunisia and rivals, emerging markets and Marca España.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

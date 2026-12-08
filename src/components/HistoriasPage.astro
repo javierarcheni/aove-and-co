@@ -22,6 +22,8 @@ const esmorzarPath = pathFor('historiaEsmorzar', lang)
 const saludPath = pathFor('historiaSalud', lang)
 const fritoPath = pathFor('historiaFrito', lang)
 const romaPath = pathFor('historiaRoma', lang)
+const maquinaPath = pathFor('historiaMaquina', lang)
+const mundoPath = pathFor('historiaMundo', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -43,7 +45,9 @@ const contentItems = [
 	{ pageId: 'historiaEsmorzar' as const, title: copy.esmorzarTitle },
 	{ pageId: 'historiaSalud' as const, title: copy.saludTitle },
 	{ pageId: 'historiaFrito' as const, title: copy.fritoTitle },
-	{ pageId: 'historiaRoma' as const, title: copy.romaTitle }
+	{ pageId: 'historiaRoma' as const, title: copy.romaTitle },
+	{ pageId: 'historiaMaquina' as const, title: copy.maquinaTitle },
+	{ pageId: 'historiaMundo' as const, title: copy.mundoTitle }
 ]
 const site = Astro.site?.origin ?? 'https://aoveyco.com'
 
@@ -367,6 +371,42 @@ const imagenes = {
 						</h3>
 						<p class="mt-2 text-sm leading-relaxed text-cream-300">
 							{copy.romaText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={maquinaPath}
+						data-track="cta_historias_maquina"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.maquinaTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.maquinaText}
+						</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+							→
+						</span>
+					</a>
+					<a
+						href={mundoPath}
+						data-track="cta_historias_mundo"
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+							{lang === 'es' ? 'Guía' : 'Guide'}
+						</p>
+						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+							{copy.mundoTitle}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.mundoText}
 						</p>
 						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
 							→

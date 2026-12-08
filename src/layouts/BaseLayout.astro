@@ -38,6 +38,11 @@ const contactoPath = pathFor('contacto', lang)
 const privacyPath = pathFor('privacy', lang)
 const ogLocale = lang === 'es' ? 'es_ES' : 'en_GB'
 const ogLocaleAlternate = lang === 'es' ? 'en_GB' : 'es_ES'
+const organizationId = `${site}/#organization`
+const websiteId = `${site}/#website`
+const ogImage = `${site}${imagen}`
+const ogImageAlt =
+	lang === 'es' ? 'AOVE & Co. — El AOVE, más cerca' : 'AOVE & Co. — EVOO, closer'
 
 import '../styles/global.css'
 ---
@@ -69,12 +74,15 @@ import '../styles/global.css'
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={url} />
-		<meta property="og:image" content={`${site}${imagen}`} />
+		<meta property="og:image" content={ogImage} />
+		<meta property="og:image:alt" content={ogImageAlt} />
 		<meta property="og:locale" content={ogLocale} />
 		<meta property="og:locale:alternate" content={ogLocaleAlternate} />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={ogImage} />
+		<meta name="twitter:image:alt" content={ogImageAlt} />
 
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -87,14 +95,38 @@ import '../styles/global.css'
 			type="application/ld+json"
 			set:html={JSON.stringify({
 				'@context': 'https://schema.org',
-				'@type': 'Organization',
-				name: 'AOVE & Co — AOVE y Compañía',
-				url: site,
-				logo: `${site}/favicon.svg`,
-				description,
-				inLanguage: lang,
-				areaServed: ['Valencia', 'Comunidad Valenciana', 'Levante'],
-				founder: { '@type': 'Person', name: 'Javier Archeni' }
+				'@graph': [
+					{
+						'@type': 'Organization',
+						'@id': organizationId,
+						name: 'AOVE & Co — AOVE y Compañía',
+						url: site,
+						logo: {
+							'@type': 'ImageObject',
+							url: `${site}/apple-touch-icon.png`,
+							width: 180,
+							height: 180
+						},
+						description: tr('meta.home.description'),
+						areaServed: [
+							{ '@type': 'AdministrativeArea', name: 'Valencia' },
+							{ '@type': 'Country', name: 'Spain' }
+						],
+						founder: {
+							'@type': 'Person',
+							name: 'Javier Archeni'
+						},
+						sameAs: ['https://www.instagram.com/aoveyco/']
+					},
+					{
+						'@type': 'WebSite',
+						'@id': websiteId,
+						url: site,
+						name: 'AOVE & Co — AOVE y Compañía',
+						publisher: { '@id': organizationId },
+						inLanguage: lang
+					}
+				]
 			})}
 		/>
 		<script

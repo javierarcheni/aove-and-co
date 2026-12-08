@@ -74,6 +74,14 @@ export const routes = {
     es: "/publicaciones/que-aceite-consumian-los-romanos/",
     en: "/en/publications/what-oil-did-romans-consume/"
   },
+  historiaMaquina: {
+    es: "/publicaciones/por-que-tu-almazara-habla-italiano/",
+    en: "/en/publications/why-your-mill-speaks-italian/"
+  },
+  historiaMundo: {
+    es: "/publicaciones/aceite-espanol-en-el-mundo/",
+    en: "/en/publications/spanish-oil-in-the-world/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },
