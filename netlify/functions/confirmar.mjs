@@ -1,4 +1,4 @@
-import { WELCOME_HTML, ADMIN_HTML, render } from "./email-templates.mjs";
+import { WELCOME_HTML, ADMIN_HTML, pick, render } from "./email-templates.mjs";
 
 // GET /.netlify/functions/confirmar?token=..&email=..&lang=..
 // Réplica del confirm.ts de tipicolis: verifica el token, marca el contacto
@@ -54,7 +54,7 @@ export default async (req) => {
       From: { Email: sender, Name: "AOVE & Co" },
       To: [{ Email: email }],
       Subject: locale === "en" ? "Welcome to AOVE & Co!" : "¡Bienvenido/a a AOVE & Co!",
-      HTMLPart: render(WELCOME_HTML, { email }),
+      HTMLPart: render(pick(WELCOME_HTML, locale), { email }),
     });
     if (process.env.ADMIN_EMAIL) {
       messages.push({

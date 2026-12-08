@@ -1,5 +1,5 @@
 import { json } from "./_store.mjs";
-import { CONFIRM_HTML, render } from "./email-templates.mjs";
+import { CONFIRM_HTML, pick, render } from "./email-templates.mjs";
 
 const emailOk = (v) => /^\S+@\S+\.\S+$/.test(String(v || ""));
 
@@ -132,7 +132,7 @@ export default async (req) => {
   const confirmationUrl =
     `${site}/.netlify/functions/confirmar?token=${confirmationToken}` +
     `&email=${encodeURIComponent(email)}&lang=${locale}`;
-  const html = render(CONFIRM_HTML, { confirmation_link: confirmationUrl });
+  const html = render(pick(CONFIRM_HTML, locale), { confirmation_link: confirmationUrl });
 
   try {
     const sendResponse = await fetch("https://api.mailjet.com/v3.1/send", {

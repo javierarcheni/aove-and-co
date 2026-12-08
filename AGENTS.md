@@ -146,3 +146,19 @@ Backend `netlify/functions/`:
 
 - Si `aoveyco.com` da timeout solo desde España (sin página de error de Cloudflare) y el build es correcto: sospechar **bloqueo de LaLiga a IPs de Cloudflare** (`188.114.96.5` / `188.114.97.5`, plan gratuito). Ocurre en ventanas de partidos (fines de semana, martes/miércoles europeos). Comprobar desde otra red (móvil vs wifi, WARP) o vía proxy externo (p. ej. `r.jina.ai/https://aoveyco.com/`). El deploy de Netlify sigue sirviendo bien fuera del bloqueo.
 - Fix duradero si se repite: pasar el DNS en Cloudflare a solo-DNS (nube gris) apuntando directo a Netlify (apex `75.2.60.5` + `www` CNAME al sitio), y que Netlify gestione TLS. Solo entonces tocar DNS; nunca “arreglar” código por este síntoma.
+
+## 13. Diseño anti-slop (obligatorio en UI)
+
+Regla madre (gist `birep/LLM_UI_SMELLS`): **si una decisión visual solo existe para anunciar que sabías hacerla, bórrala.** Guía completa mapeada a este repo: `docs/design-anti-slop.md` (leer antes de tocar `src/components/**`, `src/pages/**` o `src/styles/global.css`).
+
+1. Paleta cerrada: lima `brand-*`, verde noche `ink-*`, crema `cream-*` + neutros. Prohibido `indigo/violet/purple/sky` y auroras moradas.
+2. Ambiente: los 3 radiales de `body` son la cuota. Cero capas radiales nuevas por sección.
+3. `backdrop-blur-sm` solo funcional (nav móvil, modales, overlays de reserva).
+4. ≤1 kicker por sección, sin `//` ni `font-mono` táctico ni numeración decorativa.
+5. Badges/contadores solo con estado real (p. ej. plazas en vivo de `ReservaWidget`); sin pulso en estáticos, sin `LIVE/VERIFIED`.
+6. Copy de tarea (cata, cosecha, territorio), nunca del stack. Lista negra: *elevate, supercharge, unleash, streamline, empower, unlock, seamless, intuitivo, cutting-edge*.
+7. Cards `rounded-3xl border-white/10 bg-ink-800 p-7` = techo; nada de card-inception. Cero emojis.
+8. Movimiento motivado, ≤1 continuo por elemento; al crear la primera animación nueva, añadir bloque `prefers-reduced-motion` en `global.css`.
+9. Excepciones con `<!-- motiva: … -->` en el `.astro`.
+
+Checklist pre-ship: motivación · kickers · badges · fuga · copy · contenedores · iconos · paleta · motion · `npm run build`.
