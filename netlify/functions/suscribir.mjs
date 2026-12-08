@@ -132,29 +132,36 @@ export default async (req) => {
     `&email=${encodeURIComponent(email)}&lang=${locale}`;
 
   const templateId = process.env.MAILJET_TEMPLATE_CONFIRM_ID;
-  if (templateId) {
-    try {
-      await fetch("https://api.mailjet.com/v3.1/send", {
-        method: "POST",
-        headers: { Authorization: authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          Messages: [
-            {
-              From: { Email: sender, Name: "AOVE & Co" },
-              To: [{ Email: email }],
-              TemplateID: parseInt(templateId),
-              TemplateLanguage: true,
-              Subject:
-                locale === "en" ? "Confirm your AOVE & Co subscription" : "Confirma tu suscripción a AOVE & Co",
-              Variables: { confirmation_link: confirmationUrl },
-            },
-          ],
-        }),
-      });
-    } catch (e) {
-      console.error("Mailjet send confirm:", e);
-      return json(500, { error: "Error interno del servidor." });
+  if (!templateId) {
+    console.error("Falta MAILJET_TEMPLATE_CONFIRM_ID en variables de entorno");
+    return json(500, { error: "Newsletter sin configurar (plantilla de confirmación)." });
+  }
+  try {
+    const sendResponse = await fetch("https://api.mailjet.com/v3.1/send", {
+      method: "POST",
+      headers: { Authorization: authHeader, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        Messages: [
+          {
+            From: { Email: sender, Name: "AOVE & Co" },
+            To: [{ Email: email }],
+            TemplateID: parseInt(templateId),
+            TemplateLanguage: true,
+            Subject:
+              locale === "en" ? "Confirm your AOVE & Co subscription" : "Confirma tu suscripción a AOVE & Co",
+            Variables: { confirmation_link: confirmationUrl },
+          },
+        ],
+      }),
+    });
+    if (!sendResponse.ok) {
+      const errBody = await sendResponse.text();
+      console.error("Mailjet send confirm failed:", sendResponse.status, errBody);
+      return json(500, { error: "Mailjet no pudo enviar el correo de confirmación." });
     }
+  } catch (e) {
+    console.error("Mailjet send confirm exception:", e);
+    return json(500, { error: "Mailjet no pudo enviar el correo de confirmación." });
   }
 
   return json(200, {
