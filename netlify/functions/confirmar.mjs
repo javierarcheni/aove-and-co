@@ -1,3 +1,5 @@
+import { WELCOME_HTML, ADMIN_HTML, render } from "./email-templates.mjs";
+
 // GET /.netlify/functions/confirmar?token=..&email=..&lang=..
 // Réplica del confirm.ts de tipicolis: verifica el token, marca el contacto
 // como confirmado, lo añade a la lista y redirige a la página de resultado.
@@ -45,29 +47,21 @@ export default async (req) => {
       body: JSON.stringify({ Action: "addforce", Email: email }),
     });
 
-    // 4. Bienvenida al usuario + aviso al admin (si hay plantillas)
+    // 4. Bienvenida al usuario + aviso al admin (HTML en línea, sin plantillas)
     const sender = process.env.SENDER_EMAIL || "hola@aoveyco.com";
-    const welcomeId = process.env.MAILJET_TEMPLATE_WELCOME_ID;
-    const adminId = process.env.MAILJET_TEMPLATE_WELCOME_ADMIN_ID;
     const messages = [];
-    if (welcomeId) {
-      messages.push({
-        From: { Email: sender, Name: "AOVE & Co" },
-        To: [{ Email: email }],
-        TemplateID: parseInt(welcomeId),
-        TemplateLanguage: true,
-        Subject: locale === "en" ? "Welcome to AOVE & Co!" : "¡Bienvenido/a a AOVE & Co!",
-        Variables: { email },
-      });
-    }
-    if (adminId && process.env.ADMIN_EMAIL) {
+    messages.push({
+      From: { Email: sender, Name: "AOVE & Co" },
+      To: [{ Email: email }],
+      Subject: locale === "en" ? "Welcome to AOVE & Co!" : "¡Bienvenido/a a AOVE & Co!",
+      HTMLPart: render(WELCOME_HTML, { email }),
+    });
+    if (process.env.ADMIN_EMAIL) {
       messages.push({
         From: { Email: sender, Name: "AOVE & Co" },
         To: [{ Email: process.env.ADMIN_EMAIL }],
-        TemplateID: parseInt(adminId),
-        TemplateLanguage: true,
         Subject: "Nuevo suscriptor en AOVE & Co",
-        Variables: { new_subscriber_email: email },
+        HTMLPart: render(ADMIN_HTML, { new_subscriber_email: email }),
       });
     }
     if (messages.length) {

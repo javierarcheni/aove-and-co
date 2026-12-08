@@ -1,4 +1,5 @@
 import { json } from "./_store.mjs";
+import { CONFIRM_HTML, render } from "./email-templates.mjs";
 
 const emailOk = (v) => /^\S+@\S+\.\S+$/.test(String(v || ""));
 
@@ -124,18 +125,15 @@ export default async (req) => {
     return json(500, { error: "Error interno del servidor." });
   }
 
-  // PASO 3: email de confirmación (doble opt-in)
+  // PASO 3: email de confirmación (doble opt-in) con HTML en línea:
+  // las plantillas creadas por API no admiten TemplateLanguage y se bloquean.
   const site = process.env.SITE_URL || "https://aoveyco.com";
   const sender = process.env.SENDER_EMAIL || "hola@aoveyco.com";
   const confirmationUrl =
     `${site}/.netlify/functions/confirmar?token=${confirmationToken}` +
     `&email=${encodeURIComponent(email)}&lang=${locale}`;
+  const html = render(CONFIRM_HTML, { confirmation_link: confirmationUrl });
 
-  const templateId = process.env.MAILJET_TEMPLATE_CONFIRM_ID;
-  if (!templateId) {
-    console.error("Falta MAILJET_TEMPLATE_CONFIRM_ID en variables de entorno");
-    return json(500, { error: "Newsletter sin configurar (plantilla de confirmación)." });
-  }
   try {
     const sendResponse = await fetch("https://api.mailjet.com/v3.1/send", {
       method: "POST",
@@ -145,11 +143,9 @@ export default async (req) => {
           {
             From: { Email: sender, Name: "AOVE & Co" },
             To: [{ Email: email }],
-            TemplateID: parseInt(templateId),
-            TemplateLanguage: true,
             Subject:
               locale === "en" ? "Confirm your AOVE & Co subscription" : "Confirma tu suscripción a AOVE & Co",
-            Variables: { confirmation_link: confirmationUrl },
+            HTMLPart: html,
           },
         ],
       }),
