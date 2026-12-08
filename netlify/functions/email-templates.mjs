@@ -8,14 +8,15 @@ const WRAP_CLOSE = `</table></td></tr></table>`;
 const PAGE = (lang, title, body) =>
   `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>${title}</title></head><body style="margin:0;padding:0;background-color:#0e150c;font-family:Arial,Helvetica,sans-serif;">${WRAP_OPEN}${body}${WRAP_CLOSE}</body></html>`;
 const H1 = (t) =>
-  `<tr><td align="center" style="font-size:48px;">🫒</td></tr><tr><td align="center" style="color:#f4f1e9;font-size:24px;font-weight:bold;padding-top:16px;">${t}</td></tr>`;
+  `<tr><td align="center" style="color:#f4f1e9;font-size:24px;font-weight:bold;padding-top:8px;">${t}</td></tr>`;
 const P = (t) =>
   `<tr><td align="center" style="color:#d9d3bf;font-size:15px;line-height:1.6;padding-top:16px;">${t}</td></tr>`;
 const BTN = (href, label) =>
   `<tr><td align="center" style="padding-top:24px;"><a href="${href}" style="display:inline-block;background-color:#addd10;color:#0e150c;font-size:16px;font-weight:bold;text-decoration:none;padding:14px 36px;border-radius:999px;">${label}</a></td></tr>`;
 const SMALL = (t) =>
   `<tr><td align="center" style="color:#a8a28a;font-size:12px;line-height:1.6;padding-top:24px;">${t}</td></tr>`;
-const FOOT = `<tr><td align="center" style="color:#a8a28a;font-size:12px;padding-top:16px;">AOVE &amp; Co · Valencia · hola@aoveyco.com</td></tr>`;
+const LOGO = `<tr><td align="center" style="padding-top:24px;"><img src="https://aoveyco.com/apple-touch-icon.png" alt="AOVE &amp; Co" width="96" style="display:block;width:96px;height:auto;border:0;"></td></tr>`;
+const FOOT = `${LOGO}<tr><td align="center" style="color:#a8a28a;font-size:12px;padding-top:12px;">AOVE &amp; Co · Valencia · hola@aoveyco.com</td></tr>`;
 
 export const CONFIRM_HTML = {
   es: PAGE(
