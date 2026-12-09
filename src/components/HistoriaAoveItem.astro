@@ -240,24 +240,16 @@ const premiosTexto = [
 				</div>
 			</div>
 
-			<div class="mt-4 flex flex-wrap gap-1.5">
-				{grupo.variedades.length > 0 ? (
-					grupo.variedades.map((variedad) => (
-						<span class="rounded-full border border-white/10 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-300">
-							{variedad}
-						</span>
-					))
-				) : (
-					<span class="rounded-full border border-white/5 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-500">
-						{tr('premios.noVariety')}
-					</span>
-				)}
-			</div>
+			<p class="mt-4 text-[11px] text-cream-300">
+				{grupo.variedades.length > 0
+					? grupo.variedades.join(' · ')
+					: tr('premios.noVariety')}
+			</p>
 
-			<div class="mt-4 space-y-2">
+			<div class="mt-4 divide-y divide-white/10 border-t border-white/10">
 				{hasEsao &&
 					grupo.premios.map((premio) => (
-						<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+						<div class="py-2.5">
 							<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
 								{positionLabel(positionKey(premio), lang)}
 							</p>
@@ -271,7 +263,7 @@ const premiosTexto = [
 					))}
 				{hasAwo &&
 					grupo.awoLogros.map((logro) => (
-						<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+						<div class="py-2.5">
 							<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
 								{tr('premios.awardSingular')}
 							</p>
@@ -285,7 +277,7 @@ const premiosTexto = [
 					))}
 				{hasEvo &&
 					grupo.evoLogros.map((logro) => (
-						<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+						<div class="py-2.5">
 							<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
 								{tr('premios.awardSingular')}
 							</p>
@@ -298,7 +290,7 @@ const premiosTexto = [
 						</div>
 					))}
 				{!hasEsao && !hasAwo && !hasEvo && (
-					<p class="rounded-2xl border border-dashed border-white/10 px-3 py-2 text-sm text-cream-500">
+					<p class="border-t border-white/10 py-2.5 text-sm text-cream-500">
 						{tr('premios.noAward')}
 					</p>
 				)}

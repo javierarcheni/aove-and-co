@@ -102,6 +102,16 @@ const dateFormatter = new Intl.DateTimeFormat(
 	{ day: 'numeric', month: 'long', year: 'numeric' }
 )
 const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
+
+const statItems = [
+	{ value: stats.total, label: tr('premios.stats.total') },
+	{ value: stats.esao, label: tr('premios.stats.esao') },
+	{ value: stats.evooleum, label: tr('premios.stats.evooleum') },
+	{ value: stats.aoveWorldCup, label: tr('premios.stats.aoveWorldCup') },
+	{ value: stats.marioSolinas, label: tr('premios.stats.marioSolinas') },
+	{ value: stats.wboo, label: tr('premios.stats.wboo') },
+	{ value: stats.flosOlei, label: tr('premios.stats.flosOlei') }
+]
 ---
 
 <main>
@@ -135,23 +145,9 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 
 	<section class="relative overflow-hidden">
 		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
-				AOVE & Co <span aria-hidden="true">·</span> Valencia
-			</p>
-			<p
-				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
-			>
-				<span class="relative flex size-2">
-					<span
-						class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"
-					></span>
-					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
-				</span>
-				{stats.listas} {tr('premios.badgeLists')} · {stats.total}{' '}
-				{tr('premios.badgeRecords')}
-			</p>
+			<p class="kicker">AOVE &amp; Co <span aria-hidden="true">·</span> Valencia</p>
 			<h1
-				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
 			>
 				{tr('premios.h1.lead')}{' '}
 				<span class="text-brand-400">{tr('premios.h1.highlight')}</span>
@@ -159,84 +155,26 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
 				{tr('premios.intro')}
 			</p>
-			<div class="mt-8 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.total}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.total')}
-					</p>
-				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.esao}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.esao')}
-					</p>
-				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.evooleum}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.evooleum')}
-					</p>
-				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.aoveWorldCup}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.aoveWorldCup')}
-					</p>
-				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.marioSolinas}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.marioSolinas')}
-					</p>
-				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.wboo}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.wboo')}
-					</p>
-				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{stats.flosOlei}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
-						{tr('premios.stats.flosOlei')}
-					</p>
-				</div>
-			</div>
+			<dl
+				class="mt-8 grid max-w-5xl grid-cols-2 gap-x-6 gap-y-5 border-y border-white/10 py-5 sm:grid-cols-4 lg:grid-cols-7"
+			>
+				{statItems.map((item) => (
+					<div>
+						<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
+							{item.label}
+						</dt>
+						<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+							{item.value}
+						</dd>
+					</div>
+				))}
+			</dl>
 		</div>
 	</section>
 
 	<section id="buscador" class="scroll-mt-8 border-t border-white/10">
 		<div
-			class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8"
+			class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8"
 			x-data="{
 				lista: '',
 				q: '',
@@ -749,29 +687,23 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 									</div>
 								</div>
 
-								<div class="mt-4 flex flex-wrap gap-1.5">
-										{entrada.variedades.length > 0 ? (
-											entrada.variedades.map((variety) => (
-												<span class="rounded-full border border-white/10 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-300">
-													{variety}
-												</span>
-											))
-										) : (
-											<span class="rounded-full border border-white/5 bg-ink-950/40 px-2.5 py-1 text-[11px] text-cream-500">
-												{tr('premios.noVariety')}
-											</span>
-										)}
-										{entrada.sellos.map((seal) => (
-											<span class="rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[11px] text-brand-200">
-												{sealLabel(seal, lang)}
-											</span>
-										))}
-									</div>
+								<div class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+									<p class="text-[11px] text-cream-300">
+										{entrada.variedades.length > 0
+											? entrada.variedades.join(' · ')
+											: tr('premios.noVariety')}
+									</p>
+									{entrada.sellos.map((seal) => (
+										<span class="rounded-full border border-brand-400/30 bg-brand-400/10 px-2.5 py-1 text-[11px] text-brand-200">
+											{sealLabel(seal, lang)}
+										</span>
+									))}
+								</div>
 
-								<div class="mt-4 space-y-2">
+								<div class="mt-4 divide-y divide-white/10 border-t border-white/10">
 									{entrada.premios.length > 0 ? (
 										entrada.premios.map((premio) => (
-											<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+											<div class="py-2.5">
 												<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
 													{positionLabel(positionKey(premio))}
 												</p>
@@ -785,7 +717,7 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 										))
 									) : entrada.logros.length > 0 ? (
 										entrada.logros.map((logro) => (
-											<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+											<div class="py-2.5">
 												<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
 													{tr('premios.awardSingular')}
 												</p>
@@ -798,7 +730,7 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 											</div>
 										))
 									) : (
-										<div class="rounded-2xl border border-white/10 bg-ink-950/50 px-3 py-2">
+										<div class="py-2.5">
 											<p class="text-[10px] font-bold tracking-widest text-brand-300 uppercase">
 												{esWboo
 													? wbooTypeLabel(entrada.wbooTipo, lang)
@@ -877,12 +809,12 @@ const lastUpdate = dateFormatter.format(new Date(`${extracted}T00:00:00`))
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<div
 				class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-ink-800 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
 			>
 				<div>
-					<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+					<p class="kicker">
 						{tr('premios.storyEyebrow')}
 					</p>
 					<h2 class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">

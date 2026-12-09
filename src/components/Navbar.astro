@@ -79,10 +79,7 @@ const navItems = [
 			isActive(premiosPath) ||
 			isActive(variedadesPath)
 	}
-].map((item, index) => ({
-	...item,
-	index: String(index + 1).padStart(2, '0')
-}))
+]
 const desktopItems = navItems.filter((item) => item.href !== homePath)
 ---
 
@@ -289,23 +286,11 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 										: 'hover:bg-white/5'
 								]}
 							>
-								<span
-									class:list={[
-										'mt-1 font-display text-[11px] font-bold tracking-widest',
-										item.active ? 'text-brand-300' : 'text-cream-500'
-									]}
-								>
-									{item.index}
-								</span>
 								<span class="min-w-0 flex-1">
 									<span
 										class:list={[
 											'font-display block text-[17px] leading-tight',
-											item.featured
-												? 'text-brand-300'
-												: item.active
-													? 'text-brand-300'
-													: 'text-cream-50'
+											item.active ? 'text-brand-300' : 'text-cream-50'
 										]}
 									>
 										{item.label}
@@ -329,7 +314,7 @@ const desktopItems = navItems.filter((item) => item.href !== homePath)
 
 		<div class="shrink-0 border-t border-white/10 px-5 py-5">
 			<p
-				class="text-[10px] font-bold tracking-[0.2em] text-cream-500 uppercase"
+				class="kicker kicker-muted"
 			>
 				{tr('nav.language')}
 			</p>

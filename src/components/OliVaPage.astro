@@ -21,19 +21,9 @@ const charLabel = tr('form.chars')
 	<section class="relative overflow-hidden">
 		<div class="mx-auto grid max-w-6xl items-start gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.1fr_0.9fr] md:py-20">
 			<div>
-			<p
-				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
-			>
-				<span class="relative flex size-2">
-					<span
-						class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"
-					></span>
-					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
-				</span>
-				{tr('oliva.badge')}
-			</p>
+			<p class="kicker">{tr('oliva.badge')}</p>
 			<h1
-				class="font-display mt-4 max-w-3xl text-4xl leading-tight font-bold text-balance sm:text-5xl"
+				class="font-display mt-4 max-w-3xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl"
 			>
 				{tr('oliva.h1.lead')}{' '}
 				<span class="text-brand-400">{tr('oliva.h1.highlight')}</span>
@@ -110,7 +100,7 @@ const charLabel = tr('form.chars')
 	<!-- PILARES -->
 	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+			<p class="kicker">
 				{tr('oliva.pillars.eyebrow')}
 			</p>
 			<h2
@@ -118,10 +108,8 @@ const charLabel = tr('form.chars')
 			>
 				{tr('oliva.pillars.title')}
 			</h2>
-			<div class="mt-10 grid gap-4 md:grid-cols-3">
-				<article
-					class="rounded-3xl border border-white/10 bg-ink-800 p-7"
-				>
+			<div class="mt-10 grid gap-x-8 gap-y-6 border-t border-white/10 pt-6 md:grid-cols-3">
+				<article>
 					<h3 class="font-display text-xl font-bold text-cream-50">
 						{tr('oliva.pillar1.title')}
 					</h3>
@@ -129,9 +117,7 @@ const charLabel = tr('form.chars')
 						{tr('oliva.pillar1.text')}
 					</p>
 				</article>
-				<article
-					class="rounded-3xl border border-white/10 bg-ink-800 p-7"
-				>
+				<article>
 					<h3 class="font-display text-xl font-bold text-cream-50">
 						{tr('oliva.pillar2.title')}
 					</h3>
@@ -139,9 +125,7 @@ const charLabel = tr('form.chars')
 						{tr('oliva.pillar2.text')}
 					</p>
 				</article>
-				<article
-					class="rounded-3xl border border-white/10 bg-ink-800 p-7"
-				>
+				<article>
 					<h3 class="font-display text-xl font-bold text-cream-50">
 						{tr('oliva.pillar3.title')}
 					</h3>
@@ -156,7 +140,7 @@ const charLabel = tr('form.chars')
 	<!-- PARA QUIÉN -->
 	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+			<p class="kicker">
 				{tr('oliva.for.eyebrow')}
 			</p>
 			<h2
@@ -205,7 +189,7 @@ const charLabel = tr('form.chars')
 			<div class="grid gap-8 md:grid-cols-[1fr_1fr] md:items-start">
 				<div>
 					<p
-						class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase"
+						class="kicker"
 					>
 						{tr('oliva.event.eyebrow')}
 					</p>
@@ -274,7 +258,7 @@ const charLabel = tr('form.chars')
 			x-data="{ nombre: '', email: '', perfil: '', mensaje: '', privacidad: false, get valido() { return this.privacidad && this.perfil && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) && this.mensaje.trim().length > 5 } }"
 		>
 			<div>
-				<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				<p class="kicker">
 					{tr('oliva.contact.eyebrow')}
 				</p>
 				<h2 class="font-display mt-2 text-3xl font-bold text-balance sm:text-4xl">

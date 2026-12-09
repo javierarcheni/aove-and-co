@@ -195,11 +195,11 @@ const jsonLd = {
 				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
 			</nav>
 
-			<p class="mt-8 text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+			<p class="mt-8 kicker">
 				{copy.eyebrow}
 			</p>
 			<h1
-				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl"
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl"
 			>
 				{copy.h1}
 			</h1>
@@ -207,32 +207,40 @@ const jsonLd = {
 				{copy.lead}
 			</p>
 
-			<div class="mt-8 grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4">
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">{cv.length}</p>
-					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+			<dl class="mt-8 grid max-w-3xl grid-cols-2 gap-x-6 gap-y-5 border-y border-white/10 py-5 sm:grid-cols-4">
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.references}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{cv.length}
+					</dd>
 				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">{awardedCount}</p>
-					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.awarded}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{awardedCount}
+					</dd>
 				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">{finalists.length}</p>
-					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.finalists}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{finalists.length}
+					</dd>
 				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">{podiumCount}</p>
-					<p class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.podiums}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{podiumCount}
+					</dd>
 				</div>
-			</div>
+			</dl>
 		</div>
 	</section>
 

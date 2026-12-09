@@ -105,22 +105,9 @@ const updated = dateFormatter.format(
 
 	<section class="relative overflow-hidden">
 		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
-				{copy.eyebrow}
-			</p>
-			<p
-				class="mt-4 inline-flex items-center gap-2 rounded-full border border-brand-400/40 bg-brand-400/10 px-4 py-1.5 text-xs font-bold tracking-widest text-brand-300 uppercase"
-			>
-				<span class="relative flex size-2">
-					<span
-						class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"
-					></span>
-					<span class="relative inline-flex size-2 rounded-full bg-brand-400"></span>
-				</span>
-				{copy.badge}
-			</p>
+			<p class="kicker">{copy.eyebrow}</p>
 			<h1
-				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
 			>
 				{copy.h1Lead}{' '}
 				<span class="text-brand-400">{copy.h1Highlight}</span>
@@ -128,50 +115,42 @@ const updated = dateFormatter.format(
 			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
 				{copy.lead}
 			</p>
-			<div
-				class="mt-8 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-4"
+			<dl
+				class="mt-8 grid max-w-5xl grid-cols-2 gap-x-6 gap-y-5 border-y border-white/10 py-5 sm:grid-cols-4"
 			>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{estadisticas.total}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.total}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{estadisticas.total}
+					</dd>
 				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{formatCompact(estadisticas.aceiteHa)}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.aceite}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{formatCompact(estadisticas.aceiteHa)}
+					</dd>
 				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{formatPercent(estadisticas.top4Share)}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.top4}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{formatPercent(estadisticas.top4Share)}
+					</dd>
 				</div>
-				<div class="rounded-2xl border border-white/10 bg-ink-800/80 p-4">
-					<p class="font-display text-3xl font-bold text-brand-300">
-						{estadisticas.dopVerificadas}
-					</p>
-					<p
-						class="mt-1 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
-					>
+				<div>
+					<dt class="text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 						{copy.stats.dop}
-					</p>
+					</dt>
+					<dd class="font-display mt-1 text-2xl font-bold text-brand-300">
+						{estadisticas.dopVerificadas}
+					</dd>
 				</div>
-			</div>
+			</dl>
 			<p class="mt-4 max-w-2xl text-[11px] leading-relaxed text-cream-500">
 				{copy.heroNote}
 			</p>
@@ -179,11 +158,11 @@ const updated = dateFormatter.format(
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
 				<div>
 					<p
-						class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase"
+						class="kicker"
 					>
 						{copy.mapEyebrow}
 					</p>
@@ -245,7 +224,7 @@ const updated = dateFormatter.format(
 
 	<section id="variedades" class="scroll-mt-8 border-t border-white/10">
 		<div
-			class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8"
+			class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8"
 			x-data="{
 				q: '',
 				dop: false,
@@ -618,8 +597,8 @@ const updated = dateFormatter.format(
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+			<p class="kicker">
 				{copy.tipsEyebrow}
 			</p>
 			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
@@ -644,8 +623,8 @@ const updated = dateFormatter.format(
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+			<p class="kicker">
 				{copy.patioEyebrow}
 			</p>
 			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
@@ -673,8 +652,8 @@ const updated = dateFormatter.format(
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+			<p class="kicker">
 				{copy.cosechaEyebrow}
 			</p>
 			<h2 class="font-display mt-2 text-3xl font-bold text-balance">
@@ -716,12 +695,12 @@ const updated = dateFormatter.format(
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<div
 				class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-ink-800 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]"
 			>
 				<div>
-					<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+					<p class="kicker">
 						{copy.ctaEyebrow}
 					</p>
 					<h2 class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">
@@ -760,7 +739,7 @@ const updated = dateFormatter.format(
 
 	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+			<p class="kicker">
 				{copy.methodEyebrow}
 			</p>
 			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">

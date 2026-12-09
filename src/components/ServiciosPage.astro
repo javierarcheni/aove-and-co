@@ -31,11 +31,11 @@ const contactoPath = pathFor('contacto', lang)
 
 	<section class="relative overflow-hidden">
 		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+			<p class="kicker">
 				{copy.eyebrow}
 			</p>
 			<h1
-				class="font-display mt-4 max-w-4xl text-4xl leading-tight font-bold text-balance sm:text-5xl lg:text-6xl"
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
 			>
 				{copy.h1Lead}{' '}
 				<span class="text-brand-400">{copy.h1Highlight}</span>
@@ -57,30 +57,25 @@ const contactoPath = pathFor('contacto', lang)
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<h2 class="font-display text-3xl font-bold text-balance">
 				{copy.servicesTitle}
 			</h2>
-			<div class="mt-6 grid gap-4 md:grid-cols-2">
-				{copy.services.map((service, index) => (
-					<div
+			<div class="mt-8 divide-y divide-white/10 border-y border-white/10">
+				{copy.services.map((service) => (
+					<article
 						id={service.id}
-						class:list={[
-							'scroll-mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6',
-							index === copy.services.length - 1 && 'md:col-span-2'
-						]}
+						class="scroll-mt-8 grid gap-3 py-8 sm:grid-cols-[170px_minmax(0,1fr)] sm:gap-8"
 					>
-						<div class="border-t border-brand-400/40 pt-4">
-							<p class="text-[11px] font-bold tracking-[0.16em] text-brand-300 uppercase">
-								{service.verb}
-							</p>
-							<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+						<p class="kicker sm:pt-1">{service.verb}</p>
+						<div class="max-w-2xl">
+							<h3 class="font-display text-xl font-bold text-cream-50">
 								{service.title}
 							</h3>
 							<p class="mt-2 text-sm leading-relaxed text-cream-300">
 								{service.text}
 							</p>
-							<ul class="mt-4 space-y-1.5">
+							<ul class="mt-4 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
 								{service.bullets.map((bullet) => (
 									<li class="flex gap-2 text-sm text-cream-300">
 										<span class="mt-1.5 size-1 shrink-0 rounded-full bg-brand-400" />
@@ -89,20 +84,20 @@ const contactoPath = pathFor('contacto', lang)
 								))}
 							</ul>
 						</div>
-					</div>
+					</article>
 				))}
 			</div>
 		</div>
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<h2 class="font-display text-3xl font-bold text-balance">
 				{copy.audienceTitle}
 			</h2>
-			<div class="mt-6 grid gap-4 sm:grid-cols-2">
+			<div class="mt-8 grid gap-x-10 border-t border-white/10 sm:grid-cols-2">
 				{copy.audiences.map((audience) => (
-					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+					<div class="border-b border-white/10 py-5">
 						<h3 class="font-display text-lg font-bold text-cream-50">
 							{audience.title}
 						</h3>
@@ -116,16 +111,16 @@ const contactoPath = pathFor('contacto', lang)
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<div class="grid gap-8 lg:grid-cols-2">
 				<div>
 					<h2 class="font-display text-3xl font-bold text-balance">
 						{copy.processTitle}
 					</h2>
-					<div class="mt-6 space-y-4">
+					<div class="mt-6 border-t border-white/10">
 						{copy.process.map((step, index) => (
-							<div class="flex gap-4 rounded-3xl border border-white/10 bg-ink-800 p-5">
-								<span class="font-display text-xl font-bold text-brand-400/70">
+							<div class="flex gap-5 border-b border-white/10 py-5">
+								<span class="font-display w-8 shrink-0 text-lg font-bold text-brand-400/70">
 									{String(index + 1).padStart(2, '0')}
 								</span>
 								<div>
@@ -145,7 +140,7 @@ const contactoPath = pathFor('contacto', lang)
 					<h2 class="font-display text-3xl font-bold text-balance">
 						{copy.modelTitle}
 					</h2>
-					<ul class="mt-6 space-y-3 rounded-3xl border border-white/10 bg-ink-800 p-6">
+					<ul class="mt-6 space-y-3 border-t border-white/10 pt-5">
 						{copy.model.map((item) => (
 							<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
 								<span class="mt-1 size-1.5 shrink-0 rounded-full bg-brand-400" />
@@ -159,7 +154,7 @@ const contactoPath = pathFor('contacto', lang)
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-4xl px-4 py-16 sm:px-6">
 			<h2 class="font-display text-3xl font-bold text-balance">
 				{copy.faqTitle}
 			</h2>
@@ -185,7 +180,7 @@ const contactoPath = pathFor('contacto', lang)
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
 			<div class="grid items-center gap-6 rounded-3xl border border-brand-400/20 bg-ink-800 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr]">
 				<div>
 					<h2 class="font-display text-2xl font-bold text-balance sm:text-3xl">

@@ -75,8 +75,10 @@ netlify/functions/_store.mjs + encuentros-disponibilidad/reservar/lista.mjs + st
 ## 5. Diseño
 
 - Colores logo: lima `#ADDD10` (acentos/CTA → `brand-400`), verde noche `#182311` (fondo → `ink-900/950`), crema `#F3F0E9` (texto → `cream-*`). Ver `src/styles/global.css`.
-- Fuentes: `Fraunces` (`.font-display`, titulares) + `Inter` (texto). No cambiar sin motivo.
+- Fuentes: `Martel Sans` (`.font-display` y texto). No cambiar sin motivo.
 - Patrones: hero 2 col (texto + imagen `aspect-[3/4] rotate-1 rounded-3xl border`), cards `rounded-3xl border-white/10 bg-ink-800 p-7`, pills `rounded-full border-brand-400/40`, CTA primario `bg-brand-400 text-ink-950`. Header global con línea superior degradada lima (`h-1 bg-gradient-to-r from-brand-400 via-brand-300 to-transparent`).
+- Kicker único: clase `.kicker` en `src/styles/global.css` (11px, `0.18em`, brand-400). No repetir `text-xs font-bold tracking-[0.2em] uppercase` inline; variante atenuada: `.kicker-muted`.
+- Movimiento: sin dots pulsantes en badges estáticos (solo estado real). `prefers-reduced-motion` ya está en `global.css`.
 - Imágenes: `astro:assets Image` con `widths + sizes`. Hero `loading="eager"`, resto `lazy`. Cartel ya genera WebP (59–140kB).
 - Alpine en contenedor, **NO en `<form>`** (Netlify reescribe el form y rompe `x-data`). Ver `HomePage`/`OliVaPage`/`EncuentrosPage`.
 

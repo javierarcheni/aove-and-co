@@ -84,11 +84,11 @@ const imagenes = {
 
 	<section class="relative overflow-hidden">
 		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
-			<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+			<p class="kicker">
 				{copy.eyebrow}
 			</p>
 			<h1
-				class="font-display mt-4 max-w-3xl text-4xl leading-tight font-bold text-balance sm:text-5xl"
+				class="font-display mt-4 max-w-3xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl"
 			>
 				{copy.h1}
 			</h1>
@@ -99,7 +99,7 @@ const imagenes = {
 	</section>
 
 	<section class="border-t border-white/10">
-		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+		<div class="mx-auto max-w-5xl px-4 py-16 sm:px-6">
 			<a
 				href={pathFor(copy.featured.pageId, lang)}
 				data-track="cta_historias_palmares"
@@ -126,28 +126,28 @@ const imagenes = {
 							</span>
 						</p>
 					</div>
-					<div class="grid grid-cols-3 gap-2 text-center">
-						<div class="rounded-2xl border border-white/10 bg-ink-950/50 p-3">
+					<div class="grid grid-cols-3 gap-4 text-center md:border-l md:border-white/10 md:pl-8">
+						<div>
 							<p class="font-display text-2xl font-bold text-brand-300">
 								{formatNumber(records)}
 							</p>
-							<p class="mt-1 text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+							<p class="mt-1 text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 								{copy.featured.stats.records}
 							</p>
 						</div>
-						<div class="rounded-2xl border border-white/10 bg-ink-950/50 p-3">
+						<div>
 							<p class="font-display text-2xl font-bold text-brand-300">
 								{sources}
 							</p>
-							<p class="mt-1 text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+							<p class="mt-1 text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 								{copy.featured.stats.sources}
 							</p>
 						</div>
-						<div class="rounded-2xl border border-white/10 bg-ink-950/50 p-3">
+						<div>
 							<p class="font-display text-2xl font-bold text-brand-300">
 								{formatNumber(consenso.productores)}
 							</p>
-							<p class="mt-1 text-[10px] font-bold tracking-widest text-cream-500 uppercase">
+							<p class="mt-1 text-[10px] font-bold tracking-[0.16em] text-cream-500 uppercase">
 								{copy.featured.stats.producers}
 							</p>
 						</div>
@@ -204,7 +204,7 @@ const imagenes = {
 			</div>
 
 			<div class="mt-10 border-t border-white/10 pt-10">
-				<p class="text-xs font-bold tracking-[0.2em] text-brand-400 uppercase">
+				<p class="kicker">
 					{copy.guidesEyebrow}
 				</p>
 				<h2 class="font-display mt-2 text-2xl font-bold text-balance sm:text-3xl">

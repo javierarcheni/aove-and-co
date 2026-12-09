@@ -44,8 +44,22 @@ body {
 
 .font-display {
   font-family: var(--font-display);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   font-weight: 700;
+}
+
+/* Un único formato de kicker para toda la web (AGENTS.md §13.4). */
+.kicker {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-brand-400);
+}
+
+.kicker-muted {
+  color: var(--color-cream-500);
 }
 
 [x-cloak] {
@@ -55,4 +69,24 @@ body {
 ::selection {
   background: var(--color-brand-400);
   color: var(--color-ink-950);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-400);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
