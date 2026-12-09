@@ -383,6 +383,7 @@ const es = {
 
   // Footer
   "footer.instagram": "Instagram de AOVE & Co",
+  "footer.youtube": "Canal de YouTube de AOVE & Co",
   "footer.tagline": "AOVE & Co — El AOVE, más cerca.",
   "footer.legalNav": "Páginas legales",
   "footer.legal": "Aviso legal",
@@ -793,6 +794,7 @@ const en: Record<keyof typeof es, string> = {
 
   // Footer
   "footer.instagram": "AOVE & Co on Instagram",
+  "footer.youtube": "AOVE & Co on YouTube",
   "footer.tagline": "AOVE & Co — EVOO, closer.",
   "footer.legalNav": "Legal pages",
   "footer.legal": "Legal notice",
