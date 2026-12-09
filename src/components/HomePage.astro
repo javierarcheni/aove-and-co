@@ -22,6 +22,7 @@ const actividadesPath = pathFor('actividades', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const olivaPath = pathFor('oliva', lang)
 const historiasPath = pathFor('historias', lang)
+const aceiteValenciaPath = pathFor('aceiteValencia', lang)
 ---
 
 <main>
@@ -95,13 +96,22 @@ const historiasPath = pathFor('historias', lang)
 			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">
 				{homeCopy.whatText}
 			</p>
-			<a
-				href={proyectoPath}
-				data-track="cta_home_proyecto"
-				class="mt-5 inline-flex text-sm font-bold text-brand-300 hover:text-brand-400"
-			>
-				{homeCopy.projectCta} →
-			</a>
+			<div class="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+				<a
+					href={proyectoPath}
+					data-track="cta_home_proyecto"
+					class="inline-flex text-sm font-bold text-brand-300 hover:text-brand-400"
+				>
+					{homeCopy.projectCta} →
+				</a>
+				<a
+					href={aceiteValenciaPath}
+					data-track="cta_home_aceite_valencia"
+					class="inline-flex text-sm font-bold text-cream-300 hover:text-brand-300"
+				>
+					{tr('home.valenciaLink')} →
+				</a>
+			</div>
 			<div class="mt-8 grid gap-6 border-t border-brand-400/30 pt-5 sm:grid-cols-3">
 				{homeCopy.levels.map((level) => (
 					<div class="border-t border-white/10 pt-4 first:border-t-0 first:pt-0 sm:first:border-t sm:first:pt-4">

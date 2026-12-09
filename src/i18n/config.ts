@@ -17,6 +17,10 @@ export const defaultLang: Lang = "es";
  */
 export const routes = {
   home: { es: "/", en: "/en/" },
+  aceiteValencia: {
+    es: "/aceite-de-oliva-virgen-extra-valencia/",
+    en: "/en/extra-virgin-olive-oil-valencia/"
+  },
   oliva: { es: "/oli-va-market/", en: "/en/oli-va-market/" },
   encuentros: { es: "/encuentros/", en: "/en/encuentros/" },
   premios: { es: "/aceites-premiados/", en: "/en/award-winning-olive-oils/" },

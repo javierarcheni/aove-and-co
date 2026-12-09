@@ -36,9 +36,9 @@ const es = {
 
   // Meta
   "meta.home.title":
-    "AOVE & Co — El AOVE, más cerca | Valencia",
+    "Aceite de oliva virgen extra en Valencia | AOVE & Co",
   "meta.home.description":
-    "Plataforma independiente en Valencia para acercar el AOVE al mercado: promoción, desarrollo comercial, actividades y contenidos.",
+    "Guías, catas y encuentros para entender el aceite de oliva virgen extra en Valencia: AOVE gourmet y premium, variedades, productores y cómo elegir.",
   "meta.thanks.title": "Gracias — AOVE & Co",
   "meta.thanks.description": "Mensaje recibido. Te respondemos en 48h.",
   "meta.legal.title": "Aviso legal — AOVE & Co",
@@ -67,9 +67,10 @@ const es = {
   "home.h1.highlight": "mejor en compañía.",
   "home.tagline": "Descubrir. Conectar. Acercar.",
   "home.intro1":
-    "Soy Javier. Quiero crecer profesionalmente en el mundo del aceite de oliva y ayudar a que más personas descubran su riqueza. Me gustaría hacerlo junto a marcas pequeñas con un gran producto: contarlo mejor y buscar cómo llevarlo a más gente.",
+    "Soy Javier. Quiero crecer profesionalmente en el mundo del aceite de oliva virgen extra y ayudar a que más personas descubran su riqueza, también en Valencia. Me gustaría hacerlo junto a marcas pequeñas con un gran producto: contarlo mejor y buscar cómo llevarlo a más gente.",
   "home.intro2":
-    "Desde Valencia, y en construcción.",
+    "Desde Valencia, con guías, catas y encuentros sobre aceite de oliva virgen extra.",
+  "home.valenciaLink": "Aceite de oliva virgen extra en Valencia",
   "home.portraitAlt": "Javier Archeni, fundador de AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
   "home.oliva.eyebrow": "Idea en desarrollo · Valencia 2027",
@@ -396,6 +397,7 @@ const es = {
   "footer.groupContent": "Contenidos",
   "footer.premios": "Guía de premios 2025/26",
   "footer.historias": "Publicaciones",
+  "footer.aceiteValencia": "Aceite de oliva virgen extra en Valencia",
 
   // WhatsApp
   "wa.openLabel": "Escríbenos por WhatsApp",
@@ -453,9 +455,9 @@ const en: Record<keyof typeof es, string> = {
 
   // Meta
   "meta.home.title":
-    "AOVE & Co — EVOO, closer | Valencia",
+    "Extra virgin olive oil in Valencia | AOVE & Co",
   "meta.home.description":
-    "An independent platform in Valencia bringing EVOO closer to the market: promotion, commercial development, activities and content.",
+    "Guides, tastings and gatherings to understand extra virgin olive oil in Valencia: gourmet and premium EVOO, varieties, producers and how to choose.",
   "meta.thanks.title": "Thank you — AOVE & Co",
   "meta.thanks.description": "Message received. We will reply within 48 hours.",
   "meta.legal.title": "Legal notice — AOVE & Co",
@@ -484,9 +486,10 @@ const en: Record<keyof typeof es, string> = {
   "home.h1.highlight": "better in company.",
   "home.tagline": "Discover. Connect. Bring closer.",
   "home.intro1":
-    "I’m Javier. I want to grow professionally in the olive oil world and help more people discover its richness. I’d like to do that alongside small brands making a great product: tell its story and find ways to bring it to more people.",
+    "I’m Javier. I want to grow professionally in the world of extra virgin olive oil and help more people discover its richness, in Valencia too. I’d like to do that alongside small brands making a great product: tell its story and find ways to bring it to more people.",
   "home.intro2":
-    "From Valencia, and still taking shape.",
+    "From Valencia, with guides, tastings and gatherings about extra virgin olive oil.",
+  "home.valenciaLink": "Extra virgin olive oil in Valencia",
   "home.portraitAlt": "Javier Archeni, founder of AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
   "home.oliva.eyebrow": "Taking shape · Valencia 2027",
@@ -807,6 +810,7 @@ const en: Record<keyof typeof es, string> = {
   "footer.groupContent": "Content",
   "footer.premios": "Awards guide 2025/26",
   "footer.historias": "Publications",
+  "footer.aceiteValencia": "Extra virgin olive oil in Valencia",
 
   // WhatsApp
   "wa.openLabel": "Message us on WhatsApp",

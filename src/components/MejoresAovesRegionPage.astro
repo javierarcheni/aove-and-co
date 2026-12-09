@@ -30,6 +30,7 @@ const historiasPath = pathFor('historias', lang)
 const guidePath = pathFor('premios', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const olivePath = pathFor('oliva', lang)
+const aceiteValenciaPath = pathFor('aceiteValencia', lang)
 const currentPath = pathFor(pageId, lang)
 
 const cv = agruparEntradas(
@@ -206,6 +207,18 @@ const jsonLd = {
 			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
 				{copy.lead}
 			</p>
+			{pageId === 'historiaCv' && (
+				<p class="mt-4 max-w-3xl">
+					<a
+						href={aceiteValenciaPath}
+						class="text-sm font-bold text-brand-300 hover:text-brand-400"
+					>
+						{lang === 'es'
+							? 'Aceite de oliva virgen extra en Valencia: cómo elegirlo y comprarlo'
+							: 'Extra virgin olive oil in Valencia: how to choose and buy it'} →
+					</a>
+				</p>
+			)}
 
 			<dl class="mt-8 grid max-w-3xl grid-cols-2 gap-x-6 gap-y-5 border-y border-white/10 py-5 sm:grid-cols-4">
 				<div>

@@ -14,6 +14,7 @@ const encuentrosPath = pathFor('encuentros', lang)
 const premiosPath = pathFor('premios', lang)
 const variedadesPath = pathFor('variedades', lang)
 const historiasPath = pathFor('historias', lang)
+const aceiteValenciaPath = pathFor('aceiteValencia', lang)
 ---
 
 <footer class="border-t border-white/10">
@@ -173,6 +174,15 @@ const historiasPath = pathFor('historias', lang)
 							class="text-cream-300 hover:text-brand-300"
 						>
 							{tr('nav.variedades')}
+						</a>
+					</li>
+					<li>
+						<a
+							href={aceiteValenciaPath}
+							data-track="cta_footer_aceite_valencia"
+							class="text-cream-300 hover:text-brand-300"
+						>
+							{tr('footer.aceiteValencia')}
 						</a>
 					</li>
 				</ul>

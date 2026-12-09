@@ -39,6 +39,8 @@ export const historiasHub: Record<
 		premiosText: string;
 		variedadesTitle: string;
 		variedadesText: string;
+		valenciaTitle: string;
+		valenciaText: string;
 		etiquetasTitle: string;
 		etiquetasText: string;
 		controlesTitle: string;
@@ -127,6 +129,9 @@ export const historiasHub: Record<
 		variedadesTitle: "Variedades de aceituna",
 		variedadesText:
 			"Las 24 variedades principales para AOVE, ordenadas por superficie destinada a aceite.",
+		valenciaTitle: "Aceite de oliva virgen extra en Valencia",
+		valenciaText:
+			"Qué variedades se cultivan aquí y cómo reconocer un gourmet o premium antes de comprar.",
 		etiquetasTitle: "La etiqueta sin mitos",
 		etiquetasText:
 			"Virgen extra, prensado en frío y primera presión: qué significan de verdad y qué mirar en 10 segundos.",
@@ -225,6 +230,9 @@ export const historiasHub: Record<
 		variedadesTitle: "Olive varieties",
 		variedadesText:
 			"The 24 main varieties for EVOO, ordered by the area destined for oil.",
+		valenciaTitle: "Extra virgin olive oil in Valencia",
+		valenciaText:
+			"Which varieties grow here and how to spot a gourmet or premium oil before buying.",
 		etiquetasTitle: "Labels without myths",
 		etiquetasText:
 			"Extra virgin, cold pressed and first press: what they really mean and what to check in 10 seconds.",
