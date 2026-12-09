@@ -43,6 +43,8 @@ export const historiasHub: Record<
 		etiquetasText: string;
 		controlesTitle: string;
 		controlesText: string;
+		porcentajesTitle: string;
+		porcentajesText: string;
 		maridajeTitle: string;
 		maridajeText: string;
 		esmorzarTitle: string;
@@ -118,7 +120,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Once recursos para consultar cuando quieras: premios, variedades, nueve guías y dos historias locales.",
+			"Doce recursos para consultar cuando quieras: premios, variedades, diez guías y dos historias locales.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
@@ -131,6 +133,9 @@ export const historiasHub: Record<
 		controlesTitle: "Controles de almazara en llano",
 		controlesText:
 			"Acidez, peróxidos y cata explicados sin laboratorio, más tu mini-control en casa.",
+		porcentajesTitle: "Los porcentajes de la aceituna",
+		porcentajesText:
+			"Humedad, grasa y rendimiento industrial: qué significa cada número y por qué el 22% del agricultor no es el 19,5% de la almazara.",
 		maridajeTitle: "Maridaje por variedad",
 		maridajeText:
 			"Delicado, medio o intenso: tres preguntas, afinidad o contraste y mini-cata en casa.",
@@ -213,7 +218,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Eleven resources to come back to: awards, varieties, nine guides and two local stories.",
+			"Twelve resources to come back to: awards, varieties, ten guides and two local stories.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
@@ -226,6 +231,9 @@ export const historiasHub: Record<
 		controlesTitle: "Mill controls, plainly",
 		controlesText:
 			"Acidity, peroxides and tasting with no lab coat, plus your mini-check at home.",
+		porcentajesTitle: "Olive percentages",
+		porcentajesText:
+			"Moisture, fat and industrial yield: what each number means and why the farmer's 22% is not the mill's 19.5%.",
 		maridajeTitle: "Pairing by variety",
 		maridajeText:
 			"Delicate, medium or intense: three questions, affinity or contrast, and a mini-tasting at home.",

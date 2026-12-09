@@ -54,6 +54,10 @@ export const routes = {
     es: "/publicaciones/controles-calidad-aceite-almazara/",
     en: "/en/publications/olive-oil-quality-controls-mill/"
   },
+  historiaPorcentajes: {
+    es: "/publicaciones/porcentajes-aceituna-rendimiento/",
+    en: "/en/publications/olive-percentages-yield/"
+  },
   historiaMaridaje: {
     es: "/publicaciones/maridaje-aceite-oliva-por-variedad/",
     en: "/en/publications/olive-oil-pairing-by-variety/"
