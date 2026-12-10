@@ -1,4 +1,5 @@
 import { json } from "./_store.mjs";
+import { senderFrom } from "./_mailjet.mjs";
 import { CONFIRM_HTML, pick, render } from "./email-templates.mjs";
 
 const emailOk = (v) => /^\S+@\S+\.\S+$/.test(String(v || ""));
@@ -128,7 +129,7 @@ export default async (req) => {
   // PASO 3: email de confirmación (doble opt-in) con HTML en línea:
   // las plantillas creadas por API no admiten TemplateLanguage y se bloquean.
   const site = process.env.SITE_URL || "https://aoveyco.com";
-  const sender = process.env.SENDER_EMAIL || "hola@aoveyco.com";
+  const sender = senderFrom();
   const confirmationUrl =
     `${site}/.netlify/functions/confirmar?token=${confirmationToken}` +
     `&email=${encodeURIComponent(email)}&lang=${locale}`;
@@ -141,7 +142,7 @@ export default async (req) => {
       body: JSON.stringify({
         Messages: [
           {
-            From: { Email: sender, Name: "AOVE & Co" },
+            From: sender,
             To: [{ Email: email }],
             Subject:
               locale === "en" ? "Confirm your AOVE & Co subscription" : "Confirma tu suscripción a AOVE & Co",

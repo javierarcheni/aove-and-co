@@ -1,3 +1,4 @@
+import { senderFrom } from "./_mailjet.mjs";
 import { WELCOME_HTML, ADMIN_HTML, pick, render } from "./email-templates.mjs";
 
 // GET /.netlify/functions/confirmar?token=..&email=..&lang=..
@@ -48,17 +49,17 @@ export default async (req) => {
     });
 
     // 4. Bienvenida al usuario + aviso al admin (HTML en línea, sin plantillas)
-    const sender = process.env.SENDER_EMAIL || "hola@aoveyco.com";
+    const sender = senderFrom();
     const messages = [];
     messages.push({
-      From: { Email: sender, Name: "AOVE & Co" },
+      From: sender,
       To: [{ Email: email }],
       Subject: locale === "en" ? "Welcome to AOVE & Co!" : "¡Bienvenido/a a AOVE & Co!",
       HTMLPart: render(pick(WELCOME_HTML, locale), { email }),
     });
     if (process.env.ADMIN_EMAIL) {
       messages.push({
-        From: { Email: sender, Name: "AOVE & Co" },
+        From: sender,
         To: [{ Email: process.env.ADMIN_EMAIL }],
         Subject: "Nuevo suscriptor en AOVE & Co",
         HTMLPart: render(ADMIN_HTML, { new_subscriber_email: email }),
@@ -66,11 +67,15 @@ export default async (req) => {
     }
     if (messages.length) {
       try {
-        await fetch("https://api.mailjet.com/v3.1/send", {
+        const sendResponse = await fetch("https://api.mailjet.com/v3.1/send", {
           method: "POST",
           headers: { Authorization: authHeader, "Content-Type": "application/json" },
           body: JSON.stringify({ Messages: messages }),
         });
+        if (!sendResponse.ok) {
+          const body = await sendResponse.text();
+          console.error("Mailjet rechazó los correos de bienvenida:", sendResponse.status, body);
+        }
       } catch (e) {
         console.error("La suscripción se completó, pero falló el envío de correos:", e);
       }
