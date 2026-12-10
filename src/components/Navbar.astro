@@ -26,6 +26,7 @@ const encuentrosPath = pathFor('encuentros', lang)
 const historiasPath = pathFor('historias', lang)
 const premiosPath = pathFor('premios', lang)
 const variedadesPath = pathFor('variedades', lang)
+const quizPath = pathFor('quiz', lang)
 const olivaPath = pathFor('oliva', lang)
 
 const esPath = lang === 'es' ? Astro.url.pathname : otherPath
@@ -77,7 +78,8 @@ const navItems = [
 		active:
 			isActive(historiasPath) ||
 			isActive(premiosPath) ||
-			isActive(variedadesPath)
+			isActive(variedadesPath) ||
+			isActive(quizPath)
 	}
 ]
 const desktopItems = navItems.filter((item) => item.href !== homePath)

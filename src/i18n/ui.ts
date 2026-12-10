@@ -71,6 +71,11 @@ const es = {
   "home.intro2":
     "Desde Valencia, con guías, catas y encuentros sobre aceite de oliva virgen extra.",
   "home.valenciaLink": "Aceite de oliva virgen extra en Valencia",
+  "home.quizEyebrow": "Juego",
+  "home.quizTitle": "¿Cuánto sabes de aceite de oliva?",
+  "home.quizText":
+    "10 preguntas, 2 minutos y una puntuación final. Sin registro.",
+  "home.quizCta": "Jugar al test",
   "home.portraitAlt": "Javier Archeni, fundador de AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
   "home.oliva.eyebrow": "Idea en desarrollo · Valencia 2027",
@@ -398,6 +403,7 @@ const es = {
   "footer.premios": "Guía de premios 2025/26",
   "footer.historias": "Publicaciones",
   "footer.aceiteValencia": "Aceite de oliva virgen extra en Valencia",
+  "footer.quiz": "Test: ¿cuánto sabes de AOVE?",
 
   // WhatsApp
   "wa.openLabel": "Escríbenos por WhatsApp",
@@ -490,6 +496,11 @@ const en: Record<keyof typeof es, string> = {
   "home.intro2":
     "From Valencia, with guides, tastings and gatherings about extra virgin olive oil.",
   "home.valenciaLink": "Extra virgin olive oil in Valencia",
+  "home.quizEyebrow": "Quiz",
+  "home.quizTitle": "How much do you know about olive oil?",
+  "home.quizText":
+    "10 questions, 2 minutes and a final score. No sign-up.",
+  "home.quizCta": "Take the quiz",
   "home.portraitAlt": "Javier Archeni, founder of AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
   "home.oliva.eyebrow": "Taking shape · Valencia 2027",
@@ -811,6 +822,7 @@ const en: Record<keyof typeof es, string> = {
   "footer.premios": "Awards guide 2025/26",
   "footer.historias": "Publications",
   "footer.aceiteValencia": "Extra virgin olive oil in Valencia",
+  "footer.quiz": "Quiz: how much do you know about EVOO?",
 
   // WhatsApp
   "wa.openLabel": "Message us on WhatsApp",

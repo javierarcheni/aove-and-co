@@ -23,6 +23,7 @@ const encuentrosPath = pathFor('encuentros', lang)
 const olivaPath = pathFor('oliva', lang)
 const historiasPath = pathFor('historias', lang)
 const aceiteValenciaPath = pathFor('aceiteValencia', lang)
+const quizPath = pathFor('quiz', lang)
 ---
 
 <main>
@@ -330,6 +331,24 @@ const aceiteValenciaPath = pathFor('aceiteValencia', lang)
 					</a>
 				))}
 			</div>
+			<a
+				href={quizPath}
+				data-track="cta_home_quiz"
+				class="mt-8 flex flex-col gap-4 rounded-3xl border border-brand-400/30 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/60 sm:flex-row sm:items-center sm:justify-between"
+			>
+				<div>
+					<p class="kicker">{tr('home.quizEyebrow')}</p>
+					<p class="font-display mt-2 text-xl font-bold text-cream-50 sm:text-2xl">
+						{tr('home.quizTitle')}
+					</p>
+					<p class="mt-1 text-sm leading-relaxed text-cream-300">
+						{tr('home.quizText')}
+					</p>
+				</div>
+				<span class="inline-flex shrink-0 rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950">
+					{tr('home.quizCta')} →
+				</span>
+			</a>
 			<a
 				href={historiasPath}
 				data-track="cta_home_contenidos"

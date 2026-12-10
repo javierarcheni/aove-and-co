@@ -1,0 +1,393 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import { quizCopy } from '../data/quiz-data'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = quizCopy[lang]
+
+const homePath = pathFor('home', lang)
+const historiasPath = pathFor('historias', lang)
+const currentPath = pathFor('quiz', lang)
+
+const questions = copy.questions.map((question) => ({
+	...question,
+	href: question.link ? pathFor(question.link.pageId, lang) : null,
+	linkLabel: question.link?.label ?? null
+}))
+
+const quizData = `{
+	step: 'intro',
+	index: 0,
+	selected: null,
+	answered: false,
+	answers: [],
+	score: 0,
+	copied: false,
+	total: ${questions.length},
+	questions: ${JSON.stringify(questions)},
+	bands: ${JSON.stringify(copy.bands)},
+	labels: ${JSON.stringify({
+		question: copy.questionLabel,
+		of: copy.ofLabel,
+		next: copy.nextCta,
+		result: copy.seeResultCta,
+		correct: copy.correctLabel,
+		wrong: copy.wrongLabel,
+		share: copy.shareCta,
+		copied: copy.copied,
+		retry: copy.retryCta,
+		score: copy.scoreLabel
+	})},
+	get current() { return this.questions[this.index] },
+	get progress() { return Math.round(((this.index + 1) / this.total) * 100) },
+	get band() { return this.bands.find((b) => this.score >= b.min && this.score <= b.max) || this.bands[0] },
+	start() {
+		this.step = 'question'; this.index = 0; this.score = 0;
+		this.answers = []; this.selected = null; this.answered = false;
+		window.aovTrack && window.aovTrack('quiz_inicio', { lang: '${lang}' });
+	},
+	choose(i) {
+		if (this.answered) return;
+		this.selected = i; this.answered = true;
+		this.answers[this.index] = i;
+		if (i === this.current.correct) this.score++;
+		window.aovTrack && window.aovTrack('quiz_respuesta', {
+			lang: '${lang}', question: this.current.id, correct: i === this.current.correct
+		});
+	},
+	next() {
+		if (this.index < this.total - 1) {
+			this.index++; this.selected = null; this.answered = false;
+		} else {
+			this.step = 'result';
+			window.aovTrack && window.aovTrack('quiz_completado', {
+				lang: '${lang}', score: this.score, total: this.total
+			});
+		}
+	},
+	restart() { this.start() },
+	async share() {
+		const text = this.score + '/' + this.total + ' · ' + this.band.title + ' — ' + document.title;
+		const url = window.location.href;
+		if (navigator.share) {
+			try { await navigator.share({ title: document.title, text: text, url: url }); return; } catch (e) {}
+		}
+		try {
+			if (navigator.clipboard && navigator.clipboard.writeText) {
+				await navigator.clipboard.writeText(text + ' — ' + url);
+			} else {
+				const field = document.createElement('textarea');
+				field.value = text + ' — ' + url;
+				field.setAttribute('readonly', '');
+				field.style.position = 'fixed';
+				field.style.opacity = '0';
+				document.body.appendChild(field);
+				field.select();
+				document.execCommand('copy');
+				document.body.removeChild(field);
+			}
+			this.copied = true;
+			setTimeout(() => { this.copied = false }, 2500);
+		} catch (e) {}
+	}
+}`
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Quiz',
+			name: `${copy.h1Lead} ${copy.h1Highlight}`,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			url: `https://aoveyco.com${currentPath}`,
+			educationalLevel: lang === 'es' ? 'Divulgativo' : 'Introductory',
+			learningResourceType: 'Quiz',
+			about: {
+				'@type': 'Thing',
+				name: lang === 'es' ? 'Aceite de oliva virgen extra' : 'Extra virgin olive oil'
+			},
+			author: { '@type': 'Person', name: 'Javier Archeni' },
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com',
+				logo: 'https://aoveyco.com/apple-touch-icon.png'
+			},
+			hasPart: copy.questions.map((question) => ({
+				'@type': 'Question',
+				name: question.question,
+				acceptedAnswer: {
+					'@type': 'Answer',
+					text: question.options[question.correct]
+				},
+				suggestedAnswer: question.options
+					.filter((_, index) => index !== question.correct)
+					.map((option) => ({ '@type': 'Answer', text: option }))
+			}))
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{
+					'@type': 'ListItem',
+					position: 1,
+					name: copy.breadcrumbHome,
+					item: `https://aoveyco.com${homePath}`
+				},
+				{
+					'@type': 'ListItem',
+					position: 2,
+					name: copy.breadcrumbHistorias,
+					item: `https://aoveyco.com${historiasPath}`
+				},
+				{
+					'@type': 'ListItem',
+					position: 3,
+					name: copy.breadcrumbCurrent,
+					item: `https://aoveyco.com${currentPath}`
+				}
+			]
+		}
+	]
+}
+---
+
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<a href={historiasPath} class="hover:text-brand-300">{copy.breadcrumbHistorias}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+			<p class="kicker mt-8">{copy.eyebrow}</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
+			<div x-data={quizData} class="rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-8">
+				<div x-show="step === 'intro'">
+					<p class="kicker">{copy.startNote}</p>
+					<h2 class="font-display mt-3 text-2xl font-bold text-balance sm:text-3xl">
+						{lang === 'es' ? 'Diez preguntas, una puntuación y ninguna trampa.' : 'Ten questions, one score and no tricks.'}
+					</h2>
+					<p class="mt-3 leading-relaxed text-cream-300">
+						{lang === 'es'
+							? 'Etiquetas, variedades, rendimiento, salud, fritura y algún mito de sobremesa. Cada respuesta se explica al momento.'
+							: 'Labels, varieties, yield, health, frying and a few dinner-table myths. Every answer is explained on the spot.'}
+					</p>
+					<div class="mt-5 flex flex-wrap gap-2 text-[11px] font-bold tracking-[0.14em] text-brand-300 uppercase">
+						<span class="rounded-full border border-brand-400/30 px-3 py-1">Etiquetas</span>
+						<span class="rounded-full border border-brand-400/30 px-3 py-1">Variedades</span>
+						<span class="rounded-full border border-brand-400/30 px-3 py-1">Rendimiento</span>
+						<span class="rounded-full border border-brand-400/30 px-3 py-1">Salud</span>
+						<span class="rounded-full border border-brand-400/30 px-3 py-1">Mitos</span>
+					</div>
+					<button
+						type="button"
+						@click="start()"
+						data-track="quiz_empezar"
+						class="mt-6 inline-flex rounded-full bg-brand-400 px-6 py-3 font-bold text-ink-950 transition hover:bg-brand-300"
+					>
+						{copy.startCta} →
+					</button>
+				</div>
+
+				<div x-show="step === 'question'" x-cloak>
+					<div class="flex items-baseline justify-between gap-4">
+						<p class="inline-flex flex-wrap items-center gap-x-1.5 text-xs font-bold tracking-[0.14em] text-brand-300 uppercase">
+							<span x-text="labels.question"></span>
+							<span x-text="index + 1"></span>
+							<span x-text="labels.of"></span>
+							<span x-text="total"></span>
+						</p>
+						<p class="text-xs font-bold tracking-[0.14em] text-cream-500 uppercase">
+							<span x-text="score"></span> / <span x-text="total"></span>
+						</p>
+					</div>
+					<div
+						class="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10"
+						role="progressbar"
+						aria-label={lang === 'es' ? 'Progreso del test' : 'Quiz progress'}
+						aria-valuemin="0"
+						aria-valuemax="100"
+						:aria-valuenow="progress"
+					>
+						<div class="h-full rounded-full bg-brand-400 transition-all duration-300" :style="`width: ${progress}%`"></div>
+					</div>
+
+					<h2 class="font-display mt-6 text-2xl leading-snug font-bold text-balance sm:text-3xl" x-text="current.question"></h2>
+
+					<div class="mt-5 grid gap-2.5">
+						<template x-for="(option, i) in current.options" :key="i">
+							<button
+								type="button"
+								@click="choose(i)"
+								:disabled="answered"
+								class="group flex w-full items-start gap-3 rounded-2xl border p-4 text-left transition"
+								:class="answered
+									? (i === current.correct
+										? 'border-brand-400 bg-brand-400/10'
+										: (i === selected ? 'border-red-400/60 bg-red-400/5' : 'border-white/10 opacity-60'))
+									: 'border-white/15 hover:border-brand-400/50 hover:bg-white/5'"
+							>
+								<span
+									class="grid size-7 shrink-0 place-items-center rounded-full border border-current text-xs font-bold"
+									:class="answered && i === current.correct ? 'text-brand-300' : (answered && i === selected ? 'text-red-300' : 'text-cream-500')"
+									x-text="String.fromCharCode(65 + i)"
+								></span>
+								<span class="pt-0.5 text-sm leading-relaxed text-cream-100 sm:text-base" x-text="option"></span>
+							</button>
+						</template>
+					</div>
+
+					<div
+						x-show="answered"
+						x-cloak
+						role="status"
+						aria-live="polite"
+						class="mt-5 rounded-2xl border p-4"
+						:class="selected === current.correct ? 'border-brand-400/40 bg-brand-400/10' : 'border-red-400/30 bg-red-400/5'"
+					>
+						<p class="font-display text-lg font-bold" :class="selected === current.correct ? 'text-brand-300' : 'text-red-300'" x-text="selected === current.correct ? labels.correct : labels.wrong"></p>
+						<p class="mt-1 text-sm leading-relaxed text-cream-300" x-text="current.explanation"></p>
+						<a
+							x-show="current.href"
+							:href="current.href"
+							class="mt-2 inline-flex text-sm font-bold text-brand-300 underline decoration-brand-400/40 underline-offset-4 hover:text-brand-400"
+							x-text="current.linkLabel + ' →'"
+						></a>
+					</div>
+
+					<div class="mt-5 flex items-center justify-between gap-3">
+						<p class="text-xs text-cream-500" x-show="!answered">
+							{lang === 'es' ? 'Elige una respuesta.' : 'Pick an answer.'}
+						</p>
+						<button
+							type="button"
+							@click="next()"
+							:disabled="!answered"
+							class="ml-auto inline-flex rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300 disabled:cursor-not-allowed disabled:opacity-40"
+						>
+							<span x-text="index === total - 1 ? labels.result : labels.next"></span> →
+						</button>
+					</div>
+				</div>
+
+				<div x-show="step === 'result'" x-cloak>
+					<p class="kicker">{lang === 'es' ? 'Resultado' : 'Result'}</p>
+					<div class="mt-3 flex flex-wrap items-end gap-x-4 gap-y-2">
+						<p class="font-display text-6xl leading-none font-bold text-brand-300">
+							<span x-text="score"></span><span class="text-2xl text-cream-500">/<span x-text="total"></span></span>
+						</p>
+						<p class="font-display text-2xl font-bold text-balance text-cream-50" x-text="band.title"></p>
+					</div>
+					<p class="mt-3 max-w-2xl leading-relaxed text-cream-300" x-text="band.text"></p>
+
+					<div class="mt-5 flex flex-wrap gap-3">
+						<button
+							type="button"
+							@click="share()"
+							data-track="quiz_compartir"
+							class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+						>
+							<span x-text="copied ? labels.copied : labels.share"></span>
+						</button>
+						<button
+							type="button"
+							@click="restart()"
+							data-track="quiz_repetir"
+							class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+						>
+							<span x-text="labels.retry"></span>
+						</button>
+					</div>
+
+					<div class="mt-6 rounded-2xl border border-white/10 bg-ink-950/60 p-4">
+						<p class="font-display text-lg font-bold text-cream-50">{copy.newsletterTitle}</p>
+						<p class="mt-1 text-sm leading-relaxed text-cream-300">{copy.newsletterText}</p>
+						<a
+							href="#newsletter"
+							data-track="quiz_newsletter"
+							class="mt-3 inline-flex text-sm font-bold text-brand-300 underline decoration-brand-400/40 underline-offset-4 hover:text-brand-400"
+						>
+							{copy.newsletterCta} ↓
+						</a>
+					</div>
+
+					<div class="mt-8 border-t border-white/10 pt-6">
+						<div x-show="score < total">
+							<h3 class="font-display text-xl font-bold text-cream-50">{copy.reviewTitle}</h3>
+							<p class="mt-1 text-sm text-cream-300">{copy.reviewText}</p>
+							<template x-for="(question, i) in questions" :key="question.id">
+								<div x-show="answers[i] !== question.correct" class="mt-4 border-l-2 border-brand-400/50 pl-4">
+									<p class="text-sm font-bold text-cream-100" x-text="question.question"></p>
+									<p class="mt-1 text-sm text-cream-300">
+										<span class="mr-1 text-brand-300">✓</span>
+										<span x-text="question.options[question.correct]"></span>
+									</p>
+									<a
+										x-show="question.href"
+										:href="question.href"
+										class="mt-1 inline-flex text-xs font-bold text-brand-300 underline decoration-brand-400/40 underline-offset-4 hover:text-brand-400"
+										x-text="question.linkLabel + ' →'"
+									></a>
+								</div>
+							</template>
+						</div>
+						<p x-show="score === total" class="text-sm font-bold text-brand-300">
+							{lang === 'es' ? 'Nada que repasar: pleno al diez.' : 'Nothing to review: perfect score.'}
+						</p>
+					</div>
+
+				</div>
+			</div>
+
+			<p class="mt-4 text-xs leading-relaxed text-cream-500">{copy.disclaimer}</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="kicker">{copy.learnEyebrow}</p>
+			<h2 class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl">
+				{copy.learnTitle}
+			</h2>
+			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.learnText}</p>
+			<div class="mt-8 grid gap-4 md:grid-cols-2">
+				{copy.learnLinks.map((item) => (
+					<a
+						href={pathFor(item.pageId, lang)}
+						data-track={`quiz_guia_${item.pageId}`}
+						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+					>
+						<h3 class="font-display text-xl font-bold text-cream-50 group-hover:text-brand-300">
+							{item.title}
+						</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.text}</p>
+						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">→</span>
+					</a>
+				))}
+			</div>
+		</div>
+	</section>
+</main>

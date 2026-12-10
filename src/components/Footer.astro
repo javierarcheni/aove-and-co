@@ -15,11 +15,12 @@ const premiosPath = pathFor('premios', lang)
 const variedadesPath = pathFor('variedades', lang)
 const historiasPath = pathFor('historias', lang)
 const aceiteValenciaPath = pathFor('aceiteValencia', lang)
+const quizPath = pathFor('quiz', lang)
 ---
 
 <footer class="border-t border-white/10">
 	<div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-		<div class="rounded-3xl border border-brand-400/20 bg-gradient-to-br from-ink-800 to-ink-950 p-6 sm:p-10">
+		<div id="newsletter" class="rounded-3xl border border-brand-400/20 bg-gradient-to-br from-ink-800 to-ink-950 p-6 sm:p-10">
 			<div class="grid items-center gap-6 md:grid-cols-[1fr_1.1fr]">
 				<div class="text-center md:text-left">
 					<p class="kicker">
@@ -183,6 +184,15 @@ const aceiteValenciaPath = pathFor('aceiteValencia', lang)
 							class="text-cream-300 hover:text-brand-300"
 						>
 							{tr('footer.aceiteValencia')}
+						</a>
+					</li>
+					<li>
+						<a
+							href={quizPath}
+							data-track="cta_footer_quiz"
+							class="text-cream-300 hover:text-brand-300"
+						>
+							{tr('footer.quiz')}
 						</a>
 					</li>
 				</ul>

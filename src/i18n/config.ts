@@ -30,6 +30,10 @@ export const routes = {
   actividades: { es: "/actividades/", en: "/en/activities/" },
   contacto: { es: "/contacto/", en: "/en/contact/" },
   historias: { es: "/publicaciones/", en: "/en/publications/" },
+  quiz: {
+    es: "/cuanto-sabes-de-aceite-de-oliva/",
+    en: "/en/how-much-do-you-know-about-olive-oil/"
+  },
   historiaCv: {
     es: "/publicaciones/mejores-aoves-comunitat-valenciana/",
     en: "/en/publications/best-valencian-olive-oils/"
