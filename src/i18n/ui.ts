@@ -273,6 +273,7 @@ const es = {
     "El buen aceite merece salir de la despensa y encontrarse con la gente.",
   "oliva.cta.primary": "Quiero exponer / colaborar",
   "oliva.cta.secondary": "Quiero asistir",
+  "oliva.cta.dossier": "Descargar dossier (PDF)",
   "oliva.status.title": "¿En qué punto está?",
   "oliva.status.text":
     "Ahora mismo Oli va! está en fase de diseño: estamos hablando con productores, espacios en Valencia y aliados para definir formato, fecha y programa. Esta página será el tablón oficial: aquí publicaremos avances, programa y expositores confirmados.",
@@ -692,6 +693,7 @@ const en: Record<keyof typeof es, string> = {
   "oliva.story.come3": "Good oil deserves to come out of the pantry and meet people.",
   "oliva.cta.primary": "I want to exhibit / collaborate",
   "oliva.cta.secondary": "I want to attend",
+  "oliva.cta.dossier": "Download dossier (PDF)",
   "oliva.status.title": "Where does it stand?",
   "oliva.status.text":
     "Right now Oli va! is in design phase: we are talking with producers, venues in Valencia and partners to define format, date and programme. This page will be the official board: we will publish progress, programme and confirmed exhibitors here.",

@@ -14,6 +14,7 @@ const tr = useTranslations(lang)
 const thanksPath = pathFor('thanks', lang)
 const privacyPath = pathFor('privacy', lang)
 const charLabel = tr('form.chars')
+const dossierPath = '/dossier/dossier-presentacion-oli-va-2027.pdf'
 ---
 
 <main>
@@ -48,6 +49,14 @@ const charLabel = tr('form.chars')
 					class="rounded-full border border-brand-400/40 px-6 py-3 font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
 				>
 					{tr('oliva.cta.secondary')}
+				</a>
+				<a
+					href={dossierPath}
+					download
+					data-track="cta_oliva_dossier"
+					class="rounded-full border border-white/15 px-6 py-3 font-bold text-cream-100 transition hover:border-brand-400/50 hover:text-brand-300"
+				>
+					{tr('oliva.cta.dossier')}
 				</a>
 			</div>
 			</div>
