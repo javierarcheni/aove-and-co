@@ -151,7 +151,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 				{
 					title: "Copa",
 					text:
-						"Frutado limpio, amargor y picor equilibrados. Si huele a vinagre, humedad o cartón, hay defecto, no carácter."
+						"Frutado limpio, amargor y picor equilibrados, y un final donde los aromas no desaparecen al primer trago. Si huele a vinagre, humedad o cartón, hay defecto, no carácter."
 				}
 			],
 			callout:
@@ -328,7 +328,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 				{
 					title: "The glass",
 					text:
-						"Clean fruitiness, balanced bitterness and pungency. If it smells of vinegar, damp or cardboard, that is a defect, not character."
+						"Clean fruitiness, balanced bitterness and pungency, and a finish where the aromas do not vanish at the first sip. If it smells of vinegar, damp or cardboard, that is a defect, not character."
 				}
 			],
 			callout:

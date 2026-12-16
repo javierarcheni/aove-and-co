@@ -206,7 +206,7 @@ const es = {
   "premios.viewSource": "Ver en la fuente",
   "premios.producerWeb": "Web del productor",
   "premios.sourceNote":
-    "Datos de premios y clasificaciones de la campaña 2025/26 recopilados de fuentes públicas. Esta página es una referencia independiente de AOVE & Co y no está vinculada a las entidades organizadoras.",
+    "Datos de premios y clasificaciones de la campaña 2025/26 recopilados de fuentes públicas. Una medalla señala una banda alcanzada en una lista y categoría concretas; no ordena todos los aceites entre sí. Esta página es una referencia independiente de AOVE & Co y no está vinculada a las entidades organizadoras.",
   "premios.storyEyebrow": "Publicaciones · por territorio",
   "premios.storyTitle": "Los AOVEs más premiados por territorio",
   "premios.storyText":
@@ -630,7 +630,7 @@ const en: Record<keyof typeof es, string> = {
   "premios.viewSource": "View at source",
   "premios.producerWeb": "Producer website",
   "premios.sourceNote":
-    "Award and ranking data for the 2025/26 season compiled from public sources. This page is an independent AOVE & Co reference and is not linked to the organising bodies.",
+    "Award and ranking data for the 2025/26 season compiled from public sources. A medal marks a band reached within a specific list and category; it does not rank all oils against each other. This page is an independent AOVE & Co reference and is not linked to the organising bodies.",
   "premios.storyEyebrow": "Publications · by territory",
   "premios.storyTitle": "The most awarded EVOOs by territory",
   "premios.storyText":

@@ -178,7 +178,7 @@ export const palmaresCopy: Record<Lang, PalmaresCopy> = {
 		},
 		closing: {
 			eyebrow: "Cómo usarlo",
-			title: "Tres reglas para leer un palmarés",
+			title: "Cuatro reglas para leer un palmarés",
 			tips: [
 				{
 					title: "Mira la categoría antes que la medalla",
@@ -191,6 +191,10 @@ export const palmaresCopy: Record<Lang, PalmaresCopy> = {
 				{
 					title: "Prueba el aceite",
 					text: "El palmarés es una pista; la cosecha, el suelo y tu gusto mandan."
+				},
+				{
+					title: "Compara año y cosecha",
+					text: "Una medalla cuenta el aceite de su edición. Si tu botella es de otra campaña, tómala como referencia del productor, no como garantía de esta cosecha."
 				}
 			],
 			ctaPremios: "Explorar la guía de premios",
@@ -299,7 +303,7 @@ export const palmaresCopy: Record<Lang, PalmaresCopy> = {
 		},
 		closing: {
 			eyebrow: "How to use it",
-			title: "Three rules for reading an awards list",
+			title: "Four rules for reading an awards list",
 			tips: [
 				{
 					title: "Look at the category before the medal",
@@ -312,6 +316,10 @@ export const palmaresCopy: Record<Lang, PalmaresCopy> = {
 				{
 					title: "Taste the oil",
 					text: "The awards list is a clue; the harvest, the soil and your taste decide."
+				},
+				{
+					title: "Compare award year and harvest",
+					text: "A medal describes the oil from its edition. If your bottle is from another harvest, take it as a reference for the producer, not a guarantee for this crop."
 				}
 			],
 			ctaPremios: "Explore the awards guide",

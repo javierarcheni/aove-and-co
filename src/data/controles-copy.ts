@@ -158,7 +158,7 @@ export const controlesCopy: Record<Lang, ControlesCopy> = {
 				},
 				{
 					title: "Cata",
-					text: "Un panel entrenado busca frutado y equilibrio, y penaliza defectos: avinado, atrojado, rancio, metálico. Sin cata no hay virgen extra."
+					text: "Un panel entrenado no busca solo que pique: se fija en si los aromas son reconocibles y vuelven al tragar, en si amargo y picante dejan sitio al frutado, en si ninguna sensación tapa a las demás y en qué queda en boca al final. También penaliza defectos: avinado, atrojado, rancio, metálico. Sin cata no hay virgen extra."
 				}
 			],
 			callout: "Química + cata: ningún número solo hace un virgen extra."
@@ -194,7 +194,7 @@ export const controlesCopy: Record<Lang, ControlesCopy> = {
 				},
 				{
 					title: "Prueba un sorbo corto",
-					text: "Deja que cubra la lengua y aspira un poco de aire. Amargo equilibrado y picor limpio en garganta son señal de frescura."
+					text: "Deja que cubra la lengua, aspira un poco de aire y traga despacio: los aromas que regresan desde la garganta forman parte de la cata. Amargo equilibrado y picor limpio son señal de frescura."
 				},
 				{
 					title: "Mira y guarda",
@@ -346,7 +346,7 @@ export const controlesCopy: Record<Lang, ControlesCopy> = {
 				},
 				{
 					title: "Tasting",
-					text: "A trained panel looks for fruitiness and balance and penalises defects: winey, fusty, rancid, metallic. No tasting, no extra virgin."
+					text: "A trained panel does not look only for pungency: it checks whether aromas are recognisable and return on swallowing, whether bitterness and pungency leave room for fruitiness, whether any sensation covers the others, and what remains in the mouth at the end. It also penalises defects: winey, fusty, rancid, metallic. No tasting, no extra virgin."
 				}
 			],
 			callout: "Chemistry + tasting: no single number makes extra virgin."
@@ -382,7 +382,7 @@ export const controlesCopy: Record<Lang, ControlesCopy> = {
 				},
 				{
 					title: "Take a short sip",
-					text: "Let it cover your tongue and breathe in a little air. Balanced bitterness and clean throat pungency mean freshness."
+					text: "Let it cover your tongue, breathe in a little air and swallow slowly: aromas returning from the throat are part of the tasting. Balanced bitterness and clean pungency mean freshness."
 				},
 				{
 					title: "Look and store",

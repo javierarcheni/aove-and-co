@@ -170,6 +170,10 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 					text: "Cristal oscuro o lata, lote visible. La luz y el calor son enemigos del aroma."
 				},
 				{
+					title: "La medalla, con medida",
+					text: "Si la botella lleva un oro, busca qué concurso lo dio y de qué año es. En muchos concursos el oro es una banda de puntuación que pueden compartir varios aceites, no un primer puesto. Y mira la cosecha de esta botella: no siempre es la que cató el jurado."
+				},
+				{
 					title: "Pica y amarga un poco",
 					text: "En un virgen extra fresco, el picor y el amargor equilibrados son señal de vida, no defecto."
 				}
@@ -196,6 +200,10 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 			{
 				q: "¿Por qué pica en la garganta?",
 				a: "Por los compuestos fenólicos del aceite fresco, sobre todo en aceitunas verdes y de cosecha temprana. Si el picor es limpio y se va, es buena señal."
+			},
+			{
+				q: "¿Una medalla de oro significa que es el número uno?",
+				a: "No necesariamente. En muchos concursos, el oro indica que el aceite alcanzó una banda de puntuación dentro de una lista y una categoría concretas. El puesto exacto, cuando existe, hay que buscarlo en los resultados oficiales de esa edición. La medalla es una pista; la cosecha de tu botella y tu gusto mandan."
 			},
 			{
 				q: "¿Esta guía copia el libro?",
@@ -323,6 +331,10 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 					text: "Dark glass or tin, visible batch. Light and heat are aroma killers."
 				},
 				{
+					title: "Medals, in proportion",
+					text: "If the bottle carries a gold, look for which competition awarded it and in what year. In many competitions gold is a scoring band several oils can share, not a first place. Then check this bottle's harvest: it is not always the one the jury tasted."
+				},
+				{
 					title: "A little bite",
 					text: "In fresh extra virgin, balanced pungency and bitterness mean life, not fault."
 				}
@@ -349,6 +361,10 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 			{
 				q: "Why does it sting my throat?",
 				a: "Because of the phenolic compounds in fresh oil, especially from green, early-harvest olives. If the sting is clean and fades, it is a good sign."
+			},
+			{
+				q: "Does a gold medal mean it came first?",
+				a: "Not necessarily. In many competitions, gold means the oil reached a scoring band within a specific list and category. Any exact placing has to be checked in that edition's official results. A medal is a clue; your bottle's harvest and your taste decide."
 			},
 			{
 				q: "Does this guide copy the book?",
