@@ -86,6 +86,14 @@ export interface VariedadesCopy {
 	cosechaText: string;
 	cosechaScale: { title: string; text: string }[];
 	cosechaNote: string;
+	pajarera: {
+		eyebrow: string;
+		title: string;
+		lead: string;
+		items: { title: string; text: string }[];
+		note: string;
+		premiosLink: string;
+	};
 	faqTitle: string;
 	faq: { q: string; a: string }[];
 	ctaEyebrow: string;
@@ -136,7 +144,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		guideEyebrow: "Fichas",
 		guideTitle: "Las 24 variedades, una a una",
 		guideText:
-			"Ordenadas por hectáreas destinadas a aceite. Cada ficha mezcla datos verificados (superficie, origen COI) con notas sensoriales orientativas.",
+			"Ordenadas por hectáreas destinadas a aceite. Cada ficha mezcla datos verificados (superficie, origen COI) con notas sensoriales orientativas. Al final sumamos una ficha extra fuera del ranking: la Pajarera.",
 		filters: {
 			title: "Filtros",
 			search: "Buscar",
@@ -251,6 +259,31 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		],
 		cosechaNote:
 			"En patio se separa vuelo —del árbol, más limpio— de suelo —con tierra y piedras, necesita lavado fuerte—. Y se evita el atrojado: amontonar y tardar en moler fermenta el fruto y sube la acidez.",
+		pajarera: {
+			eyebrow: "Ficha extra · Fuera del ranking",
+			title: "Pajarera, la autóctona que vuelve",
+			lead: "No entra en el ranking por superficie: ESYRCE 2024 no la desglosa entre las 24 principales. Aun así merece ficha propia. Es una variedad cordobesa minoritaria, en recuperación, que ha vuelto a los primeros planos tras ganar la Guía EVOOLEUM 2026 con un monovarietal de Carcabuey.",
+			items: [
+				{
+					title: "Origen y nombre",
+					text: "Nace en la Subbética y la Campiña de Córdoba, en tierras calizas como las de Castro del Río. Su nombre cuenta el resto: en la tradición local, los zorzales y otros pájaros buscan este fruto antes que otros del campo, quizá por su dulzor al madurar."
+				},
+				{
+					title: "El fruto",
+					text: "Aceituna de calibre relativamente pequeño frente a las variedades vecinas, ovalada y algo alargada, con maduración progresiva del verde al negro. Da aceites más que mesa: su relación pulpa-hueso es baja y su rentabilidad agronómica, escasa. Por eso retrocedió desde mediados del siglo XX y hoy se conserva en explotaciones concretas que la han recuperado."
+				},
+				{
+					title: "El aceite",
+					text: "Frutado verde de intensidad media, con notas herbáceas y de almendra, y en algunos aceites manzana, plátano maduro o frutos secos. Entrada dulce, amargor y picor moderados y equilibrados. El perfil baila con la cosecha: una recolección muy temprana puede sonar mucho más verde e intensa."
+				},
+				{
+					title: "Un premio que la sacó del olvido",
+					text: "Oleum Hispania Nature Premium Pajarera, elaborado en Carcabuey (Córdoba), logró 96 puntos en la Guía EVOOLEUM 2026: mejor aceite de España y mejor de su variedad en esa edición. Es un dato de ese aceite y esa cosecha, no una promesa para cualquier botella de la variedad."
+				}
+			],
+			note: "Sin hectáreas ESYRCE desglosadas, sin cifra de estabilidad Rancimat publicada y sin DOP documentada en esta guía: por eso va fuera del ranking de superficie, no mezclada con las 24. Perfil orientativo, como en el resto de fichas.",
+			premiosLink: "Verla en la guía de premios"
+		},
 		faqTitle: "Dudas de patio y cosecha",
 		faq: [
 			{
@@ -283,7 +316,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		methodEyebrow: "Método",
 		methodTitle: "Cómo se ha hecho esta guía",
 		method: [
-			"Partimos de 24 variedades cultivadas mayoritariamente en España para aceite. Quedan fuera las internacionales y las de mesa pura.",
+			"Partimos de 24 variedades cultivadas mayoritariamente en España para aceite. Quedan fuera las internacionales y las de mesa pura. La Pajarera se suma como ficha extra fuera del ranking, sin superficie ESYRCE desglosada.",
 			"El orden usa las hectáreas destinadas a aceite de ESYRCE 2024 (MAPA). La superficie total incluye otros usos, por eso Hojiblanca baja al cuarto puesto.",
 			"Origen y agronomía: catálogo del COI cuando existe; si no, fuentes secundarias. 18 de las 24 fichas tienen origen secundario. Las cifras de superficie son siempre ESYRCE 2024; los textos de origen pueden citar cifras históricas del COI.",
 			"Perfil, estabilidad y usos son orientativos: vienen de fuentes secundarias y cambian con la cosecha, el suelo y la extracción. No es una recomendación agronómica."
@@ -327,7 +360,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		guideEyebrow: "Profiles",
 		guideTitle: "The 24 varieties, one by one",
 		guideText:
-			"Ordered by hectares destined for oil. Each profile mixes verified data (area, COI origin) with indicative sensory notes.",
+			"Ordered by hectares destined for oil. Each profile mixes verified data (area, COI origin) with indicative sensory notes. At the end we add an extra profile outside the ranking: Pajarera.",
 		filters: {
 			title: "Filters",
 			search: "Search",
@@ -442,6 +475,31 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		],
 		cosechaNote:
 			"In the yard, tree-picked fruit —cleaner— is kept apart from ground-picked fruit —with soil and stones, needing strong washing—. And piling up and delaying milling is avoided: it ferments the fruit and raises acidity.",
+		pajarera: {
+			eyebrow: "Extra profile · Outside the ranking",
+			title: "Pajarera, the native variety making a comeback",
+			lead: "It does not enter the area ranking: ESYRCE 2024 does not break it out among the 24 main varieties. It still deserves its own profile. A minor Cordoban variety, now being recovered, brought back into the spotlight after a single-variety oil from Carcabuey won the 2026 EVOOLEUM Guide.",
+			items: [
+				{
+					title: "Origin and name",
+					text: "It comes from the Subbética and Campiña districts of Córdoba, on limestone soils such as those of Castro del Río. The name tells the rest: in local tradition, thrushes and other birds seek this fruit before others in the field, perhaps for its sweetness as it ripens."
+				},
+				{
+					title: "The fruit",
+					text: "A relatively small olive compared with neighbouring varieties, oval and slightly elongated, ripening progressively from green to black. It gives oil more than table olives: its flesh-to-stone ratio is low and its agronomic profitability scarce. That is why it receded from the mid-twentieth century and is now kept by specific estates that have recovered it."
+				},
+				{
+					title: "The oil",
+					text: "Green fruitiness of medium intensity, with herbaceous and almond notes, and in some oils apple, ripe banana or nuts. A sweet entry, moderate balanced bitterness and pungency. The profile shifts with the harvest: a very early picking can sound much greener and more intense."
+				},
+				{
+					title: "An award that revived it",
+					text: "Oleum Hispania Nature Premium Pajarera, made in Carcabuey (Córdoba), scored 96 points in the 2026 EVOOLEUM Guide: best oil in Spain and best in its variety in that edition. That describes that oil and that harvest, not a promise for every bottle of the variety."
+				}
+			],
+			note: "No broken-out ESYRCE hectares, no published Rancimat stability figure and no DOP documented in this guide: that is why it sits outside the area ranking, not mixed in with the 24. Indicative profile, as in the other profiles.",
+			premiosLink: "See it in the awards guide"
+		},
 		faqTitle: "Yard and harvest questions",
 		faq: [
 			{
@@ -474,7 +532,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 		methodEyebrow: "Method",
 		methodTitle: "How this guide was made",
 		method: [
-			"We started from 24 varieties grown mainly in Spain for oil. International and purely table varieties are excluded.",
+			"We started from 24 varieties grown mainly in Spain for oil. International and purely table varieties are excluded. Pajarera joins as an extra profile outside the ranking, with no broken-out ESYRCE area.",
 			"The order uses hectares destined for oil from ESYRCE 2024 (MAPA). Total area includes other uses, which is why Hojiblanca drops to fourth place.",
 			"Origin and agronomy: COI catalogue where available; otherwise secondary sources. 18 of the 24 profiles have a secondary origin. Area figures are always ESYRCE 2024; origin texts may cite historical COI figures.",
 			"Profile, stability and uses are indicative: they come from secondary sources and change with the harvest, soil and extraction. This is not agronomic advice."
