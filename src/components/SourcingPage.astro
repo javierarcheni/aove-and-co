@@ -1,0 +1,554 @@
+---
+import { pathFor } from '../i18n/config'
+import { sourcingCopy } from '../data/sourcing-copy'
+
+const copy = sourcingCopy
+const lang = 'en' as const
+const homePath = pathFor('home', lang)
+const thanksPath = pathFor('thanks', lang)
+const privacyPath = pathFor('privacy', lang)
+const currentPath = pathFor('sourcing', lang)
+
+const dateFormatter = new Intl.DateTimeFormat('en-GB', {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(new Date('2026-12-16T00:00:00'))
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'ProfessionalService',
+			'@id': `https://aoveyco.com${currentPath}#service`,
+			name: 'Premium Spanish EVOO sourcing and export liaison — AOVE & Co',
+			description: copy.metaDescription,
+			inLanguage: lang,
+			url: `https://aoveyco.com${currentPath}`,
+			provider: {
+				'@type': 'Person',
+				name: 'Javier Archeni',
+				jobTitle: 'Spanish EVOO sourcing and matchmaking advisor'
+			},
+			areaServed: { '@type': 'Country', name: 'Spain' },
+			serviceType: [
+				'Spanish EVOO sourcing',
+				'Private label olive oil Spain',
+				'Boutique Spanish olive oil producers',
+				'Bulk and foodservice olive oil import from Spain'
+			]
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: copy.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.q,
+				acceptedAnswer: { '@type': 'Answer', text: item.a }
+			}))
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{
+					'@type': 'ListItem',
+					position: 1,
+					name: copy.breadcrumbHome,
+					item: `https://aoveyco.com${homePath}`
+				},
+				{
+					'@type': 'ListItem',
+					position: 2,
+					name: copy.breadcrumbCurrent,
+					item: `https://aoveyco.com${currentPath}`
+				}
+			]
+		}
+	]
+}
+---
+
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<!-- HERO -->
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+			<p class="kicker mt-8">{copy.eyebrow}</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<ul class="mt-6 flex flex-wrap gap-2">
+				{copy.heroBullets.map((bullet) => (
+					<li
+						class="rounded-full border border-brand-400/40 px-4 py-1.5 text-sm font-bold text-brand-300"
+					>
+						{bullet}
+					</li>
+				))}
+			</ul>
+			<div class="mt-8 flex flex-wrap items-center gap-3">
+				<a
+					href="#sourcing-request"
+					data-track="cta_sourcing_hero_form"
+					class="rounded-full bg-brand-400 px-6 py-3 font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.primaryCta} →
+				</a>
+				<a
+					href="#how-it-works"
+					data-track="cta_sourcing_hero_process"
+					class="rounded-full border border-white/15 px-6 py-3 font-bold text-cream-100 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.secondaryCta}
+				</a>
+			</div>
+			<p class="mt-4 text-sm text-cream-500">{copy.secondaryNote}</p>
+			<p class="mt-8 text-xs font-bold tracking-widest text-cream-500 uppercase">
+				{copy.varietiesLabel}
+			</p>
+			<p class="mt-2 max-w-3xl text-sm leading-relaxed text-cream-300">
+				{copy.varieties.join(' · ')}
+			</p>
+		</div>
+	</section>
+
+	<!-- PAINS -->
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.painsEyebrow}</p>
+			<h2
+				class="font-display mt-2 max-w-2xl text-3xl font-bold text-balance sm:text-4xl"
+			>
+				{copy.painsTitle}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.painsText}
+			</p>
+			<div class="mt-10 grid gap-4 md:grid-cols-3">
+				{copy.pains.map((pain) => (
+					<article class="rounded-3xl border border-white/10 bg-ink-800 p-7">
+						<h3 class="font-display text-xl font-bold text-cream-50">
+							{pain.title}
+						</h3>
+						<p class="mt-2 leading-relaxed text-cream-300">{pain.text}</p>
+					</article>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<!-- PROCESS -->
+	<section id="how-it-works" class="scroll-mt-8 border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.processEyebrow}</p>
+			<h2
+				class="font-display mt-2 max-w-2xl text-3xl font-bold text-balance sm:text-4xl"
+			>
+				{copy.processTitle}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.processText}
+			</p>
+			<ol class="mt-10 grid gap-8 md:grid-cols-2">
+				{copy.process.map((step, index) => (
+					<li class="flex gap-4">
+						<span
+							class="font-display shrink-0 text-2xl font-bold text-brand-400"
+							aria-hidden="true"
+						>
+							{String(index + 1).padStart(2, '0')}
+						</span>
+						<span>
+							<h3 class="font-display text-xl font-bold text-cream-50">
+								{step.title}
+							</h3>
+							<p class="mt-2 leading-relaxed text-cream-300">{step.text}</p>
+						</span>
+					</li>
+				))}
+			</ol>
+		</div>
+	</section>
+
+	<!-- SUPPLY -->
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.supplyEyebrow}</p>
+			<h2
+				class="font-display mt-2 max-w-2xl text-3xl font-bold text-balance sm:text-4xl"
+			>
+				{copy.supplyTitle}
+			</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">
+				{copy.supplyText}
+			</p>
+			<div class="mt-10 grid gap-4 lg:grid-cols-3">
+				{copy.supply.map((route) => (
+					<article class="rounded-3xl border border-white/10 bg-ink-800 p-7">
+						<h3 class="font-display text-xl font-bold text-cream-50">
+							{route.title}
+						</h3>
+						<p class="mt-2 leading-relaxed text-cream-300">{route.text}</p>
+						<ul class="mt-4 space-y-2 text-sm leading-relaxed text-cream-300">
+							{route.points.map((point) => (
+								<li class="flex gap-2">
+									<span class="text-brand-400" aria-hidden="true">·</span>
+									<span>{point}</span>
+								</li>
+							))}
+						</ul>
+					</article>
+				))}
+			</div>
+			<p
+				class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100"
+			>
+				{copy.supplyNote}
+			</p>
+		</div>
+	</section>
+
+	<!-- ROLE -->
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.roleEyebrow}</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance sm:text-4xl">
+				{copy.roleTitle}
+			</h2>
+			<div class="mt-6 space-y-4 text-lg leading-relaxed text-cream-100">
+				{copy.roleText.map((paragraph) => <p>{paragraph}</p>)}
+			</div>
+			<ul class="mt-6 space-y-2 leading-relaxed text-cream-300">
+				{copy.rolePoints.map((point) => (
+					<li class="flex gap-2">
+						<span class="text-brand-400" aria-hidden="true">·</span>
+						<span>{point}</span>
+					</li>
+				))}
+			</ul>
+		</div>
+	</section>
+
+	<!-- FAQ -->
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
+			<div class="mt-8 grid gap-6 md:grid-cols-2">
+				{copy.faq.map((item) => (
+					<div>
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.q}</h3>
+						<p class="mt-2 leading-relaxed text-cream-300">{item.a}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-8 text-xs text-cream-500">
+				{copy.updated}: {updated}
+			</p>
+		</div>
+	</section>
+
+	<!-- FORM -->
+	<section id="sourcing-request" class="scroll-mt-8 border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<div class="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+				<div
+					x-data="{
+						nombre: '',
+						email: '',
+						pais: '',
+						perfil: '',
+						suministro: '',
+						mensaje: '',
+						privacidad: false,
+						get valido() {
+							return this.privacidad && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) && this.pais.trim().length > 1 && this.perfil && this.suministro && this.mensaje.trim().length > 5;
+						}
+					}"
+					class="rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-8"
+				>
+					<div>
+						<p class="kicker">{copy.formEyebrow}</p>
+						<h2 class="font-display mt-2 text-2xl font-bold text-cream-50 sm:text-3xl">
+							{copy.formTitle}
+						</h2>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">
+							{copy.formText}
+						</p>
+					</div>
+
+					<form
+						name="sourcing-b2b"
+						method="POST"
+						action={thanksPath}
+						data-netlify="true"
+						netlify-honeypot="bot-field"
+						class="relative mt-6"
+					>
+						<input type="hidden" name="form-name" value="sourcing-b2b" />
+						<input
+							type="hidden"
+							name="lead-source"
+							value="en-spanish-olive-oil-sourcing"
+						/>
+						<p
+							class="absolute top-auto -left-[9999px] h-px w-px overflow-hidden"
+							aria-hidden="true"
+						>
+							<label>
+								If you are human, leave this empty:
+								<input name="bot-field" tabindex="-1" autocomplete="off" />
+							</label>
+						</p>
+
+						<div class="grid gap-4 sm:grid-cols-2">
+							<div>
+								<label
+									for="sourcing-nombre"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.name}
+								</label>
+								<input
+									id="sourcing-nombre"
+									name="nombre"
+									x-model="nombre"
+									required
+									autocomplete="name"
+									placeholder={copy.namePlaceholder}
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+								/>
+							</div>
+							<div>
+								<label
+									for="sourcing-email"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.email}
+								</label>
+								<input
+									id="sourcing-email"
+									name="email"
+									type="email"
+									x-model="email"
+									required
+									autocomplete="email"
+									placeholder={copy.emailPlaceholder}
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+								/>
+							</div>
+							<div>
+								<label
+									for="sourcing-empresa"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.company}
+								</label>
+								<input
+									id="sourcing-empresa"
+									name="empresa"
+									autocomplete="organization"
+									placeholder={copy.companyPlaceholder}
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+								/>
+							</div>
+							<div>
+								<label
+									for="sourcing-web"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.website}
+								</label>
+								<input
+									id="sourcing-web"
+									name="web"
+									type="url"
+									inputmode="url"
+									autocomplete="url"
+									placeholder={copy.websitePlaceholder}
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+								/>
+							</div>
+							<div>
+								<label
+									for="sourcing-telefono"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.phone}
+								</label>
+								<input
+									id="sourcing-telefono"
+									name="telefono"
+									type="tel"
+									autocomplete="tel"
+									placeholder={copy.phonePlaceholder}
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+								/>
+							</div>
+							<div>
+								<label
+									for="sourcing-pais"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.country}
+								</label>
+								<input
+									id="sourcing-pais"
+									name="pais"
+									x-model="pais"
+									required
+									autocomplete="country-name"
+									placeholder={copy.countryPlaceholder}
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+								/>
+							</div>
+						</div>
+
+						<div class="mt-4 grid gap-4 sm:grid-cols-2">
+							<div>
+								<label
+									for="sourcing-perfil"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.buyerProfile}
+								</label>
+								<select
+									id="sourcing-perfil"
+									name="perfil"
+									x-model="perfil"
+									required
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+								>
+									<option value="">{copy.buyerProfilePlaceholder}</option>
+									{copy.buyerProfiles.map((profile) => (
+										<option value={profile.value}>{profile.label}</option>
+									))}
+								</select>
+							</div>
+							<div>
+								<label
+									for="sourcing-suministro"
+									class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+								>
+									{copy.supplyType}
+								</label>
+								<select
+									id="sourcing-suministro"
+									name="suministro"
+									x-model="suministro"
+									required
+									class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+								>
+									<option value="">{copy.supplyTypePlaceholder}</option>
+									{copy.supplyTypes.map((type) => (
+										<option value={type.value}>{type.label}</option>
+									))}
+								</select>
+							</div>
+						</div>
+
+						<div class="mt-4">
+							<label
+								for="sourcing-mensaje"
+								class="text-xs font-bold tracking-wider text-cream-300 uppercase"
+							>
+								{copy.message}
+							</label>
+							<textarea
+								id="sourcing-mensaje"
+								name="mensaje"
+								x-model="mensaje"
+								required
+								rows="5"
+								placeholder={copy.messagePlaceholder}
+								class="mt-1.5 w-full resize-y rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 transition outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+							></textarea>
+						</div>
+
+						<label class="mt-4 flex cursor-pointer items-start gap-3 text-sm text-cream-300">
+							<input
+								type="checkbox"
+								name="privacidad"
+								x-model="privacidad"
+								required
+								class="mt-0.5 size-4 shrink-0 accent-[#addd10]"
+							/>
+							<span>
+								{copy.privacyBefore}{' '}
+								<a
+									href={privacyPath}
+									target="_blank"
+									rel="noopener"
+									class="underline decoration-brand-400 underline-offset-4 hover:text-brand-300"
+								>
+									{copy.privacyLink}
+								</a>
+								{copy.privacyAfter}
+							</span>
+						</label>
+
+						<button
+							type="submit"
+							data-track="cta_sourcing_submit"
+							:disabled="!valido"
+							:class="valido ? 'bg-brand-400 text-ink-950 hover:bg-brand-300' : 'cursor-not-allowed bg-white/10 text-cream-500'"
+							class="mt-6 flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-bold transition"
+						>
+							{copy.submit} →
+						</button>
+					</form>
+				</div>
+
+				<aside class="space-y-4">
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<h2 class="font-display text-xl font-bold text-cream-50">
+							{copy.formAsideTitle}
+						</h2>
+						<p class="mt-3 text-sm leading-relaxed text-cream-300">
+							{copy.formAsideText}{' '}
+							<a
+								href="mailto:hola@aoveyco.com"
+								class="font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+							>
+								{copy.formAsideMail}
+							</a>
+						</p>
+					</div>
+
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<h2 class="font-display text-xl font-bold text-cream-50">
+							{copy.formEyebrow}
+						</h2>
+						<ol class="mt-4 space-y-3">
+							{copy.formAsideSteps.map((step, index) => (
+								<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+									<span class="font-display shrink-0 text-brand-400">
+										{String(index + 1).padStart(2, '0')}
+									</span>
+									<span>
+										<span class="font-bold text-cream-100">{step.title}.</span>{' '}
+										{step.text}
+									</span>
+								</li>
+							))}
+						</ol>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</section>
+</main>

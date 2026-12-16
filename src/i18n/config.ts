@@ -29,6 +29,10 @@ export const routes = {
   servicios: { es: "/servicios/", en: "/en/services/" },
   actividades: { es: "/actividades/", en: "/en/activities/" },
   contacto: { es: "/contacto/", en: "/en/contact/" },
+  sourcing: {
+    es: "/abastecimiento-aceite-oliva-espanol/",
+    en: "/en/spanish-olive-oil-sourcing/"
+  },
   historias: { es: "/publicaciones/", en: "/en/publications/" },
   quiz: {
     es: "/cuanto-sabes-de-aceite-de-oliva/",

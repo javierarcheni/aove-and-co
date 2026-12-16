@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import SourcingPage from '../../components/SourcingPage.astro'
+import { pathFor } from '../../i18n/config'
+import { sourcingCopy } from '../../data/sourcing-copy'
+
+const ruta = pathFor('sourcing', 'en')
+---
+
+<BaseLayout
+	title={sourcingCopy.metaTitle}
+	description={sourcingCopy.metaDescription}
+	ruta={ruta}
+>
+	<Navbar />
+	<SourcingPage />
+	<Footer />
+</BaseLayout>

@@ -1,0 +1,52 @@
+---
+/**
+ * Puente ES (noindex) de la landing B2B en inglés.
+ * Existe para que el hreflang `es` de `/en/spanish-olive-oil-sourcing/`
+ * apunte a una URL real (200) en lugar de a un 404. No está enlazada
+ * en nav ni footer y no debe indexarse: el contenido de captación
+ * internacional vive solo en la versión inglesa.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import { pathFor } from '../i18n/config'
+
+const ruta = pathFor('sourcing', 'es')
+const enPath = pathFor('sourcing', 'en')
+---
+
+<BaseLayout
+	title="Abastecimiento de AOVE español — versión en inglés | AOVE & Co"
+	description="Servicio de búsqueda y enlace con productores españoles de AOVE para compradores internacionales. Contenido disponible en inglés."
+	ruta={ruta}
+	noindex={true}
+>
+	<Navbar />
+	<main>
+		<section class="relative overflow-hidden">
+			<div class="mx-auto max-w-3xl px-4 py-14 text-center sm:px-6 md:py-20">
+				<p class="kicker">Compradores internacionales</p>
+				<h1
+					class="font-display mt-4 text-4xl leading-[1.06] font-bold text-balance sm:text-5xl"
+				>
+					Abastecimiento de AOVE español:{' '}
+					<span class="text-brand-400">contenido en inglés.</span>
+				</h1>
+				<p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-cream-100">
+					Esta página de captación está escrita para importadores,
+					distribuidores y compradores del canal gourmet y HORECA fuera de
+					España, y solo existe en versión inglesa.
+				</p>
+				<a
+					href={enPath}
+					hreflang="en"
+					data-track="cta_sourcing_bridge_en"
+					class="mt-8 inline-flex rounded-full bg-brand-400 px-6 py-3 font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					View the English page →
+				</a>
+			</div>
+		</section>
+	</main>
+	<Footer />
+</BaseLayout>

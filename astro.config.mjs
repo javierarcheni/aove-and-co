@@ -20,8 +20,10 @@ export default defineConfig({
   integrations: [
     alpinejs(),
     sitemap({
-      // /gracias/ y las páginas de suscripción son funcionales, no deben indexarse
-      filter: (page) => !/\/(gracias|thank-you|suscripcion-confirmada|suscripcion-fallida|subscription-confirmed|subscription-failed)\/$/.test(page),
+      // /gracias/ y las páginas de suscripción son funcionales, no deben indexarse.
+      // El puente ES de la landing B2B (`sourcing`) es noindex por diseño:
+      // la captación internacional vive solo en la URL inglesa.
+      filter: (page) => !/\/(gracias|thank-you|suscripcion-confirmada|suscripcion-fallida|subscription-confirmed|subscription-failed|abastecimiento-aceite-oliva-espanol)\/$/.test(page),
     }),
   ],
   vite: {
