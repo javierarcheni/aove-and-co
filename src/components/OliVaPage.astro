@@ -264,7 +264,7 @@ const dossierPath = '/dossier/dossier-presentacion-oli-va-2027.pdf'
 	>
 		<div
 			class="mx-auto max-w-2xl px-4 py-14 text-center sm:px-6 md:py-20"
-			x-data="{ nombre: '', email: '', perfil: '', mensaje: '', privacidad: false, get valido() { return this.privacidad && this.perfil && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) && this.mensaje.trim().length > 5 } }"
+			x-data="{ nombre: '', email: '', perfil: '', mensaje: '', guardTs: Date.now(), privacidad: false, get valido() { return this.privacidad && this.perfil && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) && this.mensaje.trim().length > 5 } }"
 		>
 			<div>
 				<p class="kicker">
@@ -280,7 +280,7 @@ const dossierPath = '/dossier/dossier-presentacion-oli-va-2027.pdf'
 			<form
 				name="oliva"
 				method="POST"
-				action={thanksPath}
+				action="/.netlify/functions/form-guard"
 				data-netlify="true"
 				netlify-honeypot="bot-field"
 				class="relative mt-10 overflow-hidden rounded-3xl border border-white/10 bg-ink-800 p-6 text-left shadow-2xl shadow-black/30 sm:p-8"
@@ -290,6 +290,8 @@ const dossierPath = '/dossier/dossier-presentacion-oli-va-2027.pdf'
 					aria-hidden="true"
 				></div>
 				<input type="hidden" name="form-name" value="oliva" />
+				<input type="hidden" name="_guard_redirect" value={thanksPath} />
+				<input type="hidden" name="_guard_ts" x-model="guardTs" />
 				<p
 					class="absolute top-auto -left-[9999px] h-px w-px overflow-hidden"
 					aria-hidden="true"
@@ -412,6 +414,12 @@ const dossierPath = '/dossier/dossier-presentacion-oli-va-2027.pdf'
 							.
 						</span>
 					</label>
+					<div
+						class="cf-turnstile"
+						data-sitekey="0x4AAAAAAGkzwio7SBI93hEi"
+						data-theme="dark"
+					></div>
+					<p class="text-xs text-cream-500">{tr('form.captchaHint')}</p>
 					<button
 						:disabled="!valido"
 						:class="valido ? 'bg-brand-400 text-ink-950 hover:bg-brand-300 hover:shadow-lg hover:shadow-brand-400/20' : 'cursor-not-allowed bg-white/10 text-cream-500'"

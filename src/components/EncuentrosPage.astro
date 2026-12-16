@@ -121,12 +121,14 @@ function estadoLabel(estado: string) {
 	</section>
 
 	<section id="participa" class="scroll-mt-8 border-t border-white/10">
-		<div class="mx-auto max-w-2xl px-4 py-14 text-center sm:px-6" x-data="{ nombre: '', email: '', mensaje: '', privacidad: false, get valido() { return this.privacidad && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) } }">
+		<div class="mx-auto max-w-2xl px-4 py-14 text-center sm:px-6" x-data="{ nombre: '', email: '', mensaje: '', guardTs: Date.now(), privacidad: false, get valido() { return this.privacidad && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) } }">
 			<p class="kicker">{tr('encuentros.formTitle')}</p>
 			<h2 class="font-display mt-2 text-3xl font-bold text-balance">{tr('encuentros.notify.title')}</h2>
 			<p class="mx-auto mt-4 max-w-md leading-relaxed text-cream-300">{tr('encuentros.notify.text')}</p>
-			<form name="encuentros" method="POST" action={thanksPath} data-netlify="true" netlify-honeypot="bot-field" class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6 text-left sm:p-8">
+			<form name="encuentros" method="POST" action="/.netlify/functions/form-guard" data-netlify="true" netlify-honeypot="bot-field" class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6 text-left sm:p-8">
 				<input type="hidden" name="form-name" value="encuentros" />
+				<input type="hidden" name="_guard_redirect" value={thanksPath} />
+				<input type="hidden" name="_guard_ts" x-model="guardTs" />
 				<p class="absolute top-auto -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true"><label>{tr('form.honeypot')} <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
 				<div class="space-y-4">
 					<div class="grid gap-4 sm:grid-cols-2">
@@ -147,6 +149,8 @@ function estadoLabel(estado: string) {
 						<input type="checkbox" name="privacidad" x-model="privacidad" required class="mt-1 size-4 shrink-0 accent-[#addd10]" />
 						<span>{tr('form.consentBefore')} <a href={privacyPath} target="_blank" class="underline decoration-brand-400 underline-offset-4">{tr('form.consentLink')}</a>.</span>
 					</label>
+					<div class="cf-turnstile" data-sitekey="0x4AAAAAAGkzwio7SBI93hEi" data-theme="dark"></div>
+					<p class="text-xs text-cream-500">{tr('form.captchaHint')}</p>
 					<button :disabled="!valido" :class="valido ? 'bg-brand-400 text-ink-950 hover:bg-brand-300' : 'cursor-not-allowed bg-white/10 text-cream-500'" class="flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-bold transition">{tr('encuentros.notify.submit')} →</button>
 				</div>
 			</form>

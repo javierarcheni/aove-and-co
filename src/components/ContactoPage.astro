@@ -1,9 +1,11 @@
 ---
 import { pathFor, type Lang } from '../i18n/config'
+import { useTranslations } from '../i18n/ui'
 import { marketingCopy } from '../data/marketing-copy'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
+const tr = useTranslations(lang)
 const copy = marketingCopy[lang].contacto
 const thanksPath = pathFor('thanks', lang)
 const privacyPath = pathFor('privacy', lang)
@@ -47,6 +49,7 @@ const privacyPath = pathFor('privacy', lang)
 						email: '',
 						perfil: '',
 						mensaje: '',
+						guardTs: Date.now(),
 						privacidad: false,
 						get valido() {
 							return this.privacidad && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) && this.perfil && this.mensaje.trim().length > 5;
@@ -64,12 +67,14 @@ const privacyPath = pathFor('privacy', lang)
 					<form
 						name="contacto"
 						method="POST"
-						action={thanksPath}
+						action="/.netlify/functions/form-guard"
 						data-netlify="true"
 						netlify-honeypot="bot-field"
 						class="relative mt-6"
 					>
 						<input type="hidden" name="form-name" value="contacto" />
+						<input type="hidden" name="_guard_redirect" value={thanksPath} />
+						<input type="hidden" name="_guard_ts" x-model="guardTs" />
 						<p
 							class="absolute top-auto -left-[9999px] h-px w-px overflow-hidden"
 							aria-hidden="true"
@@ -180,6 +185,13 @@ const privacyPath = pathFor('privacy', lang)
 								{copy.privacyAfter}
 							</span>
 						</label>
+
+						<div
+							class="cf-turnstile mt-4"
+							data-sitekey="0x4AAAAAAGkzwio7SBI93hEi"
+							data-theme="dark"
+						></div>
+						<p class="mt-2 text-xs text-cream-500">{tr('form.captchaHint')}</p>
 
 						<button
 							type="submit"

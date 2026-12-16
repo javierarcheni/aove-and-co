@@ -1,9 +1,11 @@
 ---
 import { pathFor } from '../i18n/config'
+import { useTranslations } from '../i18n/ui'
 import { sourcingCopy } from '../data/sourcing-copy'
 
 const copy = sourcingCopy
 const lang = 'en' as const
+const tr = useTranslations(lang)
 const homePath = pathFor('home', lang)
 const thanksPath = pathFor('thanks', lang)
 const privacyPath = pathFor('privacy', lang)
@@ -274,6 +276,7 @@ const jsonLd = {
 						perfil: '',
 						suministro: '',
 						mensaje: '',
+						guardTs: Date.now(),
 						privacidad: false,
 						get valido() {
 							return this.privacidad && this.nombre.trim().length > 1 && /.+@.+\..+/.test(this.email) && this.pais.trim().length > 1 && this.perfil && this.suministro && this.mensaje.trim().length > 5;
@@ -294,12 +297,14 @@ const jsonLd = {
 					<form
 						name="sourcing-b2b"
 						method="POST"
-						action={thanksPath}
+						action="/.netlify/functions/form-guard"
 						data-netlify="true"
 						netlify-honeypot="bot-field"
 						class="relative mt-6"
 					>
 						<input type="hidden" name="form-name" value="sourcing-b2b" />
+						<input type="hidden" name="_guard_redirect" value={thanksPath} />
+						<input type="hidden" name="_guard_ts" x-model="guardTs" />
 						<input
 							type="hidden"
 							name="lead-source"
@@ -500,6 +505,13 @@ const jsonLd = {
 								{copy.privacyAfter}
 							</span>
 						</label>
+
+						<div
+							class="cf-turnstile mt-4"
+							data-sitekey="0x4AAAAAAGkzwio7SBI93hEi"
+							data-theme="dark"
+						></div>
+						<p class="mt-2 text-xs text-cream-500">{tr('form.captchaHint')}</p>
 
 						<button
 							type="submit"

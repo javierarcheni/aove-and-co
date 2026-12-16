@@ -348,6 +348,8 @@ const es = {
   "form.consentLink": "política de privacidad",
   "form.submit": "Enviar mensaje",
   "form.honeypot": "Si eres humano, deja esto vacío:",
+  "form.captchaHint":
+    "Completa la verificación anti-robots antes de enviar.",
   "form.dataTitle": "Protección de datos",
   "form.dataBefore":
     "Responsable: Francisco Javier Archeni Sanz. Finalidad: gestionar tu consulta o propuesta. Legitimación: tu consentimiento al enviar este formulario. No se cederán datos a terceros salvo obligación legal o proveedores necesarios. Puedes ejercer tus derechos escribiendo a hola@aoveyco.com. Más información en la",
@@ -768,6 +770,7 @@ const en: Record<keyof typeof es, string> = {
   "form.consentLink": "privacy policy",
   "form.submit": "Send message",
   "form.honeypot": "If you are human, leave this empty:",
+  "form.captchaHint": "Please complete the anti-robot check before sending.",
   "form.dataTitle": "Data protection",
   "form.dataBefore":
     "Controller: Francisco Javier Archeni Sanz. Purpose: to handle your enquiry or proposal. Legal basis: your consent when submitting this form. Data will not be shared with third parties except where legally required or with necessary providers. You can exercise your rights by writing to hola@aoveyco.com. More information in the",
