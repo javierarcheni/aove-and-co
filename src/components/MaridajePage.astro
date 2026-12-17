@@ -1,6 +1,7 @@
 ---
 import { pathFor, type Lang } from '../i18n/config'
 import { maridajeCopy } from '../data/maridaje-copy'
+import { platos, perfiles, perfilPorId, grupos } from '../data/maridaje-datos'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -18,7 +19,7 @@ const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB',
 	month: 'long',
 	year: 'numeric'
 })
-const updated = dateFormatter.format(new Date('2026-12-07T00:00:00'))
+const updated = dateFormatter.format(new Date('2026-12-17T00:00:00'))
 
 const jsonLd = {
 	'@context': 'https://schema.org',
@@ -29,7 +30,7 @@ const jsonLd = {
 			description: copy.metaDescription,
 			inLanguage: lang,
 			datePublished: '2026-12-07',
-			dateModified: '2026-12-07',
+			dateModified: '2026-12-17',
 			image: 'https://aoveyco.com/og-aove-co.jpg',
 			author: { '@type': 'Person', name: 'Javier Archeni' },
 			publisher: {
@@ -206,6 +207,160 @@ const jsonLd = {
 					</div>
 				))}
 			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.preparacion.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl font-bold text-balance sm:text-4xl">{copy.preparacion.title}</h2>
+			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">{copy.preparacion.intro}</p>
+			<div class="mt-8 divide-y divide-white/10 border-y border-white/10">
+				{copy.preparacion.items.map((item) => (
+					<div class="grid gap-2 py-6 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] sm:gap-8">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.title}</h3>
+						<p class="leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.preparacion.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div
+			class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20"
+			x-data="{
+				q: '',
+				grupo: '',
+				visibles: 0,
+				normaliza(value) {
+					return (value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+				},
+				coincide(el) {
+					const d = el.dataset;
+					if (this.grupo && d.grupo !== this.grupo) return false;
+					const q = this.normaliza(this.q);
+					if (q) {
+						const hay = this.normaliza(d.search || '');
+						if (!q.split(/\s+/).filter(Boolean).every((term) => hay.includes(term))) return false;
+					}
+					return true;
+				},
+				limpia() { this.q = ''; this.grupo = ''; }
+			}"
+			x-effect="visibles = [...$root.querySelectorAll('[data-plato]')].filter((el) => coincide(el)).length"
+		>
+			<p class="kicker">{copy.buscador.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl font-bold text-balance sm:text-4xl">{copy.buscador.title}</h2>
+			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">{copy.buscador.intro}</p>
+
+			<div class="mt-8 grid gap-4 sm:grid-cols-[1fr_240px] sm:items-end">
+				<div>
+					<label for="maridaje-q" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
+						{copy.buscador.searchLabel}
+					</label>
+					<input
+						id="maridaje-q"
+						type="search"
+						x-model.debounce.150ms="q"
+						placeholder={copy.buscador.searchPlaceholder}
+						class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+					/>
+				</div>
+				<div>
+					<label for="maridaje-grupo" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
+						{copy.buscador.allGroups}
+					</label>
+					<select
+						id="maridaje-grupo"
+						x-model="grupo"
+						class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+					>
+						<option value="">{copy.buscador.allGroups}</option>
+						{grupos.map((g) => <option value={g.id}>{g.nombre[lang]}</option>)}
+					</select>
+				</div>
+			</div>
+
+			<div class="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+				<p class="text-sm text-cream-300" aria-live="polite">
+					<span class="font-display text-2xl font-bold text-brand-300" x-text="visibles">{platos.length}</span>
+					{' '}{copy.buscador.countOf} {platos.length} {copy.buscador.dishes}
+				</p>
+				<button
+					type="button"
+					@click="limpia()"
+					x-show="q || grupo"
+					x-cloak
+					class="text-xs font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+				>
+					{copy.buscador.reset}
+				</button>
+			</div>
+
+			<div class="mt-6 divide-y divide-white/10 border-y border-white/10">
+				{platos.map((plato) => (
+					<article
+						data-plato
+						data-grupo={plato.grupo}
+						data-search={`${plato.nombre.es} ${plato.nombre.en} ${plato.buscar}`}
+						x-show="coincide($el)"
+						class="py-6 sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] sm:gap-8"
+					>
+						<div>
+							<p class="text-[11px] font-bold tracking-widest text-brand-300 uppercase">
+								{grupos.find((g) => g.id === plato.grupo)?.nombre[lang]}
+							</p>
+							<h3 class="font-display mt-1.5 text-lg leading-snug font-bold text-cream-50">{plato.nombre[lang]}</h3>
+						</div>
+						<div class="mt-3 sm:mt-0">
+							<p class="text-xs font-bold tracking-wider text-cream-500 uppercase">{copy.buscador.profileLabel}</p>
+							<div class="mt-2 flex flex-wrap gap-2">
+								{plato.perfiles.map((id) => (
+									<span class="rounded-full border border-brand-400/40 px-3 py-1 text-xs font-bold text-brand-300">
+										{perfilPorId[id].nombre[lang]}
+									</span>
+								))}
+							</div>
+							<p class="mt-3 text-sm leading-relaxed text-cream-300">{plato.nota[lang]}</p>
+						</div>
+					</article>
+				))}
+			</div>
+			<p x-show="visibles === 0" x-cloak class="mt-6 text-sm leading-relaxed text-cream-300">
+				{copy.buscador.noResults}
+			</p>
+			<p class="mt-6 max-w-3xl text-sm leading-relaxed text-cream-500">{copy.buscador.note}</p>
+
+			<h3 class="font-display mt-14 text-2xl font-bold text-balance">{copy.buscador.profilesTitle}</h3>
+			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.buscador.profilesIntro}</p>
+			<div class="mt-6 divide-y divide-white/10 border-y border-white/10">
+				{perfiles.map((perfil) => (
+					<div class="grid gap-2 py-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] sm:gap-8">
+						<div>
+							<h4 class="font-display text-base font-bold text-cream-50">{perfil.nombre[lang]}</h4>
+							<p class="mt-1 text-xs leading-relaxed text-cream-500">
+								{copy.buscador.frutado}: {copy.buscador.levels[String(perfil.frutado)]} · {copy.buscador.amargo}: {copy.buscador.levels[String(perfil.amargo)]} · {copy.buscador.picante}: {copy.buscador.levels[String(perfil.picante)]}
+							</p>
+						</div>
+						<div>
+							<p class="text-sm leading-relaxed text-cream-300">{perfil.nota[lang]}</p>
+							<p class="mt-1 text-sm text-cream-500">
+								<span class="font-bold text-cream-300">{copy.buscador.aromas}:</span> {perfil.aromas[lang]}
+							</p>
+							<p class="mt-1 text-sm text-cream-500">
+								<span class="font-bold text-cream-300">{copy.buscador.typicalVar}:</span> {perfil.variedades}
+							</p>
+						</div>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.buscador.callout}
+			</p>
 		</div>
 	</section>
 
