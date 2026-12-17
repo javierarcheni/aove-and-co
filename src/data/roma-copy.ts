@@ -123,25 +123,37 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 			callout: "Seis prensas, 1.600 hectáreas, 1.620 ánforas al año por molino."
 		},
 		viaje: {
-			eyebrow: "04 · El viaje",
-			title: "Decantar, guardar y embarcar",
-			p1: "Naves escalonadas en ladera con lagos, canales y balsas de decantación abajo: separar por densidad y trasvasar. Bodega fresca, granel en dolia y, para exportar, envasado en ánforas Dressel 20 junto al embarcadero.",
-			p2: "Y dos misterios con enjundia:",
+			eyebrow: "04 · Así viajaba",
+			title: "Decantar, guardar y embarcar hacia Roma",
+			p1: "Naves escalonadas en ladera con lagos, canales y balsas de decantación abajo: separar por densidad y trasvasar. Bodega fresca, granel en dolia y, para exportar, envasado en ánforas Dressel 20 junto al embarcadero. De ahí, río abajo por el Guadalquivir —la gran zona oleícola bética estaba entre Córdoba y Sevilla— y mar en temporada hasta la desembocadura del Tíber.",
+			p2: "El viaje se puede seguir en la propia arcilla: sellos, rótulos pintados y, al final, una colina entera de ánforas rotas en Roma. Y quedan dos enigmas con enjundia:",
 			items: [
 				{
-					title: "Roma lo prueba",
-					text: "El aceite bético acababa en el Monte Testaccio; hay ánforas marcadas del distrito fiscal de Cástulo. Jaén pagaba el aceite de Roma, literalmente en su colina."
+					title: "La Dressel 20, el bidón romano",
+					text: "Ánfora globular de dos asas, cuerpo casi esférico y tapón de arcilla en la base: entre 40 y 80 litros (los grafitos de volumen más frecuentes dan 7–8 modios, unos 61–70 litros). Grande, pesada y poco reutilizable: por eso al vaciarla se rompía. Una mula no la movía; el río y el mar, sí."
+				},
+				{
+					title: "Sello en el asa, etiqueta en el hombro",
+					text: "En lo alto del asa solía ir un sello —alfar, hacienda o familia—; en el hombro, entre las asas, un rótulo pintado en tinta negra o roja (titulus pictus) con pesos del vaso y del aceite, nombre del comerciante o del distrito fiscal y, a veces, fecha consular. Es la trazabilidad de hace dos mil años: quién, cuánto y cuándo, escrito en barro."
+				},
+				{
+					title: "Río abajo, mar de abril a septiembre",
+					text: "La navegación antigua era costera y estacional: el grueso del tráfico corría entre abril y septiembre, y los barcos variaban mucho de tamaño. Para un producto pesado y voluminoso como el aceite, el agua era infinitamente más barata que la tierra. Cada eslabón —barcaza fluvial, bodega del puerto, nave de altura— bajaba el coste por kilo."
+				},
+				{
+					title: "Ostia, el Tíber y el Testaccio",
+					text: "Los puertos de Claudio y Trajano a la boca del Tíber recibieron el grueso del tráfico; desde allí, las ánforas subían en barcaza hasta los almacenes del puerto fluvial de Roma, al pie del Aventino. Vacías, se rompían en un vertedero ordenado que, entre los siglos I y III, se convirtió en una colina artificial: el Monte Testaccio, formado sobre todo con ánforas béticas —hay piezas marcadas del distrito fiscal de Cástulo—. Jaén está, literalmente, en esa colina."
 				},
 				{
 					title: "Los alfares que faltan",
-					text: "Con 1.620 ánforas al año por molino grande, los alfares del Alto Guadalquivir aún no han aparecido. O se envasaba abajo, en el río, o nos falta media historia."
+					text: "Con 1.620 ánforas al año por molino grande, los alfares del Alto Guadalquivir aún no han aparecido. O se envasaba abajo, en el río, o nos falta media historia. Que el eslabón más visible —la fábrica de envases— siga sin aparecer debería hacernos humildes con el resto del mapa."
 				},
 				{
 					title: "Adriano legisla",
 					text: "El Rescriptum de Re Olearia de Cástulo, atribuido a Adriano, comprometía al Estado a comprar al menos un tercio de la cosecha. Un emperador no legisla tu aceite si produces poco."
 				}
 			],
-			callout: "Del lagar al Tíber: el aceite viajaba, y el Estado lo contaba."
+			callout: "Del lagar al Tíber: el aceite viajaba en ánforas selladas, se contaba en rótulos pintados, y al acabar hacía una colina."
 		},
 		madurez: {
 			eyebrow: "05 · El punto",
@@ -178,12 +190,28 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 				{
 					title: "Rendimientos orientativos",
 					text: "El 10 % y las 1.600 ha son cálculos a la baja del autor, no facturas. Útiles para dimensionar, no para citar como exactos."
+				},
+				{
+					title: "Millones de ánforas, con prudencia",
+					text: "Las cifras redondas tipo «53 millones de ánforas» para el Testaccio son extrapolaciones divulgativas, no recuentos. Lo sólido es otra cosa: una colina artificial de siglos I–III, sobre todo bética, documentada por excavación."
+				},
+				{
+					title: "La ruta tiene eslabones por documentar",
+					text: "Barcaza, puerto y nave están bien atestiguados en conjunto, pero el tramo exacto entre molino y embarcadero —y dónde se fabricaban las ánforas del Alto Guadalquivir— sigue siendo reconstrucción, no fotografía."
 				}
 			],
 			callout: "Contar solo lo probado también es contar historia."
 		},
 		faqTitle: "Preguntas frecuentes",
 		faq: [
+			{
+				q: "¿Cómo llegaba el aceite de Jaén a Roma?",
+				a: "En ánforas Dressel 20 (unos 60–70 litros) por el Guadalquivir hasta los puertos de la zona de Córdoba-Sevilla, luego por mar —navegación costera, sobre todo de abril a septiembre— hasta los puertos de la boca del Tíber (Ostia, y los de Claudio y Trajano), y río arriba hasta los almacenes de Roma junto al Aventino. Vacías, las ánforas acababan rotas en el Monte Testaccio."
+			},
+			{
+				q: "¿Qué son los rótulos pintados (tituli picti)?",
+				a: "Inscripciones en tinta sobre el hombro del ánfora —entre las asas— con datos del envío: pesos del vaso y del aceite, comerciante o distrito fiscal y a veces fecha consular. Junto al sello estampado en el asa, forman un sistema de trazabilidad en barro: quién produjo, cuánto llevaba y cuándo salió."
+			},
 			{
 				q: "¿El Picual viene de los romanos?",
 				a: "No se puede afirmar. Hay selección por rendimiento desde entonces, pero ninguna variedad moderna está documentada en época romana. El paisaje extensivo de secano sí es heredero de aquel modelo."
@@ -222,11 +250,12 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 			"Base: Serrano Peña (2021), caps. 4–5: vivero CE 519, prensas de Cuétara y Los Robles, rendimientos y cronología ss. I a.C.–IV d.C.",
 			"Rescripto de Cástulo según González y Mangas (1991), Chic, Remesal y Martín (2001, ley ateniense y rescripto); omphacium como contexto clásico general.",
 			"Agrónomos (Columela, Plinio) solo para marco técnico general, no como prueba local.",
+			"Logística contrastada: tipología y capacidad de la Dressel 20 (Tyers, Internet Archaeology, sobre Williams & Peacock), sellos y tituli picti (Rodríguez Almeida; Remesal Rodríguez) y el proyecto Testaccio del CEIPAC (Universitat de Barcelona): colina artificial de los siglos I–III, mayoritariamente bética, y navegación estacional abril–septiembre.",
 			"Página independiente, sin patrocinio."
 		],
 		sourcesTitle: "Bibliografía esencial",
 		sourceBook:
-			"Serrano Peña, J. L. (2021). Origen y desarrollo de la producción de aceite en la campiña de Jaén en época romana. UJA; Martín, F. (2001). De re olearia; Columela, De re rustica; Plinio, Nat. Hist.",
+			"Serrano Peña, J. L. (2021). Origen y desarrollo de la producción de aceite en la campiña de Jaén en época romana. UJA; Martín, F. (2001). De re olearia; Columela, De re rustica; Plinio, Nat. Hist. — Sobre el viaje: Tyers, P. Dressel 20 (Internet Archaeology, proyecto de ánforas romanas); CEIPAC, Universitat de Barcelona, proyecto Monte Testaccio; Rodríguez Almeida, E. (1984/1989), Testaccio y tituli picti; Remesal Rodríguez, J., estudios sobre sellos y exportación bética.",
 		sourceNote:
 			"Guía original de AOVE & Co. Para plantas, secciones y catálogos de yacimiento, consulta la monografía en tu biblioteca.",
 		updated: "Última actualización",
@@ -282,25 +311,37 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 			callout: "Six presses, 1,600 hectares, 1,620 amphorae a year per mill."
 		},
 		viaje: {
-			eyebrow: "04 · The journey",
-			title: "Settle, store and ship",
-			p1: "Stepped sheds on slopes with settling basins, channels and tanks below: separate by density and rack off. Cool cellar, bulk in dolia and, for export, packing in Dressel 20 amphorae by the Wharf.",
-			p2: "Plus two mysteries with substance:",
+			eyebrow: "04 · How it travelled",
+			title: "Settle, store and ship to Rome",
+			p1: "Stepped sheds on slopes with settling basins, channels and tanks below: separate by density and rack off. Cool cellar, bulk in dolia and, for export, packing in Dressel 20 amphorae by the wharf. From there, down the Guadalquivir — the great Baetican oil zone lay between Córdoba and Seville — and by sea in season to the mouth of the Tiber.",
+			p2: "The journey can be read in the clay itself: stamps, painted labels and, at the end, a whole hill of broken amphorae in Rome. And two mysteries with substance remain:",
 			items: [
 				{
-					title: "Rome tastes it",
-					text: "Baetican oil ended on Monte Testaccio; amphorae marked with the Cástulo fiscal district survive. Jaén paid Rome's oil, literally on its hill."
+					title: "Dressel 20, the Roman jerry-can",
+					text: "A globular two-handled amphora with a near-spherical body and a clay plug at the base: between 40 and 80 litres (the commonest volume graffiti give 7–8 modii, about 61–70 litres). Big, heavy and barely reusable: once empty, it was broken. No mule could carry it far; river and sea could."
+				},
+				{
+					title: "Stamp on the handle, label on the shoulder",
+					text: "On top of the handle usually went a stamp — kiln, estate or family; on the shoulder, between the handles, a label painted in black or red ink (titulus pictus) with the weights of vessel and oil, merchant or fiscal district and sometimes a consular date. It is traceability from two thousand years ago: who, how much and when, written in clay."
+				},
+				{
+					title: "Downriver, sea from April to September",
+					text: "Ancient sailing was coastal and seasonal: most traffic ran from April to September, and ships varied widely in size. For a heavy, bulky product like oil, water was infinitely cheaper than land. Every link — river barge, port store, high-sea ship — lowered the cost per kilo."
+				},
+				{
+					title: "Ostia, up the Tiber, to the Testaccio",
+					text: "The Claudian and Trajanic ports at the Tiber mouth took the bulk of the traffic; from there amphorae went upriver by barge to the warehouses of Rome's river port, at the foot of the Aventine. Emptied, they were broken at an orderly dump that, between the 1st and 3rd centuries, became an artificial hill: Monte Testaccio, formed chiefly of Baetican amphorae — pieces marked with the Cástulo fiscal district survive. Jaén is, literally, on that hill."
 				},
 				{
 					title: "The missing kilns",
-					text: "At 1,620 amphorae a year per big mill, the Upper Guadalquivir kilns haven't shown up. Either packing happened downriver — or half the story is missing."
+					text: "At 1,620 amphorae a year per big mill, the Upper Guadalquivir kilns haven't shown up. Either packing happened downriver — or half the story is missing. That the most visible link, the jar factory, is still unfound should make us humble about the rest of the map."
 				},
 				{
 					title: "Hadrian legislates",
 					text: "The De Re Olearia rescript from Cástulo, attributed to Hadrian, bound the state to buy at least a third of the harvest. No emperor legislates your oil if you produce little."
 				}
 			],
-			callout: "From press bed to the Tiber: the oil travelled, and the state counted it."
+			callout: "From press bed to the Tiber: the oil travelled in stamped amphorae, was counted in painted labels, and at the end made a hill."
 		},
 		madurez: {
 			eyebrow: "05 · The point",
@@ -337,12 +378,28 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 				{
 					title: "Indicative yields",
 					text: "The 10% and 1,600 ha are the author's low estimates, not invoices. Good for scale, not for quoting as exact."
+				},
+				{
+					title: "Millions of amphorae, with care",
+					text: "Round figures like “53 million amphorae” for the Testaccio are popular extrapolations, not counts. The solid part is elsewhere: an artificial 1st–3rd-century hill, mostly Baetican, documented by excavation."
+				},
+				{
+					title: "The route has undocumented links",
+					text: "Barge, port and ship are well attested as a whole, but the exact stretch between mill and wharf — and where Upper Guadalquivir amphorae were made — remains reconstruction, not a photograph."
 				}
 			],
 			callout: "Telling only what is proven is also telling history."
 		},
 		faqTitle: "Frequently asked questions",
 		faq: [
+			{
+				q: "How did Jaén oil reach Rome?",
+				a: "In Dressel 20 amphorae (about 60–70 litres) down the Guadalquivir to the ports of the Córdoba–Seville area, then by sea — coastal sailing, mostly April to September — to the ports at the Tiber mouth (Ostia, and Claudius's and Trajan's), and upriver to Rome's warehouses by the Aventine. Emptied, the amphorae ended broken on Monte Testaccio."
+			},
+			{
+				q: "What are the painted labels (tituli picti)?",
+				a: "Ink inscriptions on the amphora's shoulder — between the handles — with shipment data: weights of vessel and oil, merchant or fiscal district and sometimes a consular date. Together with the stamp on the handle, they form a clay traceability system: who produced it, how much it carried and when it left."
+			},
 			{
 				q: "Does Picual come from the Romans?",
 				a: "It cannot be claimed. Yield selection goes back that far, but no modern variety is documented in Roman times. The extensive dry-farming landscape is the heir of that model."
@@ -381,11 +438,12 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 			"Base: Serrano Peña (2021), ch. 4–5: nursery CE 519, Cuétara and Los Robles presses, yields and timeline 1st c. BC–4th c. AD.",
 			"Cástulo rescript per González y Mangas (1991), Chic, Remesal and Martín (2001, Athenian law and rescript); omphacium as general classical context.",
 			"Agronomists (Columella, Pliny) only for general technical framing, not as local proof.",
+			"Logistics checked: Dressel 20 typology and capacity (Tyers, Internet Archaeology, after Williams & Peacock), stamps and tituli picti (Rodríguez Almeida; Remesal Rodríguez), and the CEIPAC Testaccio project (University of Barcelona): an artificial 1st–3rd-century hill, mostly Baetican, and April–September sailing season.",
 			"An independent page, sponsored by no one."
 		],
 		sourcesTitle: "Essential bibliography",
 		sourceBook:
-			"Serrano Peña, J. L. (2021). Roman-era oil in the Jaén countryside. UJA; Martín, F. (2001). De re olearia; Columella, De re rustica; Pliny, Nat. Hist.",
+			"Serrano Peña, J. L. (2021). Roman-era oil in the Jaén countryside. UJA; Martín, F. (2001). De re olearia; Columella, De re rustica; Pliny, Nat. Hist. — On the journey: Tyers, P. Dressel 20 (Internet Archaeology Roman amphorae project); CEIPAC, University of Barcelona, Monte Testaccio project; Rodríguez Almeida, E. (1984/1989), Testaccio and tituli picti; Remesal Rodríguez, J., studies on stamps and Baetican exports.",
 		sourceNote:
 			"An original AOVE & Co guide. For plans, sections and site catalogues, check the monograph at your library.",
 		updated: "Last updated",
