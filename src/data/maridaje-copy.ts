@@ -377,7 +377,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		methodItems: [
 			"Síntesis divulgativa original: no reproduce frases del libro ni vuelca las tablas de la matriz, solo adapta sus ideas y cruces al aceite con palabras llanas.",
 			"Marco del libro: comparar para decidir, relativizar según persona y momento, jerarquía de peso y gusto, afinidad y contraste, y la intensidad del plato como límite.",
-			"Buscador construido desde una matriz interna de más de cien cruces plato × perfil (docs/guia-maridaje.md) cruzada con sus notas narrativas de preparación (docs/alimentacion.md): se han consolidado platos repetidos —un solo canelón/lasaña vale por seis—, se explicita el porqué de cada acuerdo y se refina por preparación cuando la tabla era demasiado ancha (patata, cordero, quesos, yogur).",
+			"Buscador construido desde una matriz interna de más de cien cruces plato × perfil, cruzada con notas narrativas de preparación: se han consolidado platos repetidos —un solo canelón/lasaña vale por seis—, se explicita el porqué de cada acuerdo y se refina por preparación cuando la tabla era demasiado ancha (patata, cordero, quesos, yogur).",
 			"Seis perfiles (frutado, amargo y picante bajos/medios/altos) leídos en tres bandas —delicado, medio, intenso— para que encajen con la escala de la guía; cada cosecha y almazara mueve el perfil dentro de la misma variedad.",
 			"Ejemplos de variedades a partir de los perfiles orientativos de tus fichas (fuente secundaria) y la estabilidad como pista de carácter, no como nota de cata.",
 			"Esta página es independiente y no sustituye una cata profesional."

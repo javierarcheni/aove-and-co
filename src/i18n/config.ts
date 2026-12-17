@@ -74,6 +74,10 @@ export const routes = {
     es: "/publicaciones/maridaje-aceite-oliva-por-variedad/",
     en: "/en/publications/olive-oil-pairing-by-variety/"
   },
+  historiaPanel: {
+    es: "/publicaciones/panel-de-cata-aceite-oliva/",
+    en: "/en/publications/olive-oil-tasting-panel/"
+  },
   historiaEsmorzar: {
     es: "/publicaciones/esmorzar-valenciano-con-aove/",
     en: "/en/publications/valencian-mid-morning-feast-evoo/"

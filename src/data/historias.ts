@@ -45,6 +45,8 @@ export const historiasHub: Record<
 		etiquetasText: string;
 		controlesTitle: string;
 		controlesText: string;
+		panelTitle: string;
+		panelText: string;
 		porcentajesTitle: string;
 		porcentajesText: string;
 		maridajeTitle: string;
@@ -122,7 +124,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guías",
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
-			"Doce recursos para consultar cuando quieras: premios, variedades, diez guías y dos historias locales.",
+			"Recursos para consultar cuando quieras: premios, variedades, guías de cocina y laboratorio e historias locales.",
 		premiosTitle: "Guía de premios 2025/26",
 		premiosText:
 			"Todas las listas, con buscador por país, variedad, premio y puntuación.",
@@ -138,6 +140,9 @@ export const historiasHub: Record<
 		controlesTitle: "Controles de almazara en llano",
 		controlesText:
 			"Acidez, peróxidos y cata explicados sin laboratorio, más tu mini-control en casa.",
+		panelTitle: "Así trabaja un panel de cata",
+		panelText:
+			"8–12 catadores, copa a 28 °C y dos medianas: el método COI que decide si un aceite es virgen extra.",
 		porcentajesTitle: "Los porcentajes de la aceituna",
 		porcentajesText:
 			"Humedad, grasa y rendimiento industrial: qué significa cada número y por qué el 22% del agricultor no es el 19,5% de la almazara.",
@@ -223,7 +228,7 @@ export const historiasHub: Record<
 		guidesEyebrow: "Guides",
 		guidesTitle: "Keep learning",
 		guidesText:
-			"Twelve resources to come back to: awards, varieties, ten guides and two local stories.",
+			"Resources to come back to: awards, varieties, kitchen and lab guides, and local stories.",
 		premiosTitle: "2025/26 awards guide",
 		premiosText:
 			"Every list, with search by country, variety, award and score.",
@@ -239,6 +244,9 @@ export const historiasHub: Record<
 		controlesTitle: "Mill controls, plainly",
 		controlesText:
 			"Acidity, peroxides and tasting with no lab coat, plus your mini-check at home.",
+		panelTitle: "How a tasting panel works",
+		panelText:
+			"8–12 tasters, a glass at 28 °C and two medians: the IOC method that decides extra virgin.",
 		porcentajesTitle: "Olive percentages",
 		porcentajesText:
 			"Moisture, fat and industrial yield: what each number means and why the farmer's 22% is not the mill's 19.5%.",

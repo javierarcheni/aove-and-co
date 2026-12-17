@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import PanelPage from '../../components/PanelPage.astro'
+import { pathFor } from '../../i18n/config'
+import { panelCopy } from '../../data/panel-copy'
+
+const lang = 'es'
+const copy = panelCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaPanel', lang)}
+>
+	<Navbar />
+	<PanelPage lang={lang} />
+	<Footer />
+</BaseLayout>
