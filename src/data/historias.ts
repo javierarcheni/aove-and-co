@@ -55,6 +55,10 @@ export const historiasHub: Record<
 		esmorzarText: string;
 		saludTitle: string;
 		saludText: string;
+		pielTitle: string;
+		pielText: string;
+		andalusiTitle: string;
+		andalusiText: string;
 		fritoTitle: string;
 		fritoText: string;
 		romaTitle: string;
@@ -155,6 +159,12 @@ export const historiasHub: Record<
 		saludTitle: "AOVE y salud: lo que dice la ciencia",
 		saludText:
 			"Lo autorizado, el PREDIMED sin maquillaje y por qué los fenoles mandan.",
+		pielTitle: "Aceite de oliva y piel",
+		pielText:
+			"Lo que midió el ensayo de 2025, el riesgo del uso diario y cómo leer una crema de oliva sin humo.",
+		andalusiTitle: "El aceite andalusí: palabras, regadío y luz",
+		andalusiText:
+			"Aceite, aceituna, almazara y candil vienen del árabe. Huertas, alquerías y candiles de barro en la Valencia andalusí.",
 		fritoTitle: "Freír sin miedo",
 		fritoText:
 			"El humo no manda: datos abiertos, qué aceite para cada fritura y cómo reutilizar.",
@@ -259,6 +269,12 @@ export const historiasHub: Record<
 		saludTitle: "EVOO and health: what science says",
 		saludText:
 			"What is authorised, PREDIMED without makeup and why phenols rule.",
+		pielTitle: "Olive oil and skin",
+		pielText:
+			"What the 2025 trial measured, the daily-use risk and how to read an olive cream without hype.",
+		andalusiTitle: "Andalusi olive oil: words, irrigation and light",
+		andalusiText:
+			"Aceite, aceituna, almazara and candil come from Arabic. Huertas, alquerías and clay oil lamps in Andalusi Valencia.",
 		fritoTitle: "Frying without fear",
 		fritoText:
 			"Smoke doesn't rule: open data, which oil for each fry and how to reuse.",

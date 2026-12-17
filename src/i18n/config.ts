@@ -78,6 +78,14 @@ export const routes = {
     es: "/publicaciones/panel-de-cata-aceite-oliva/",
     en: "/en/publications/olive-oil-tasting-panel/"
   },
+  historiaPiel: {
+    es: "/publicaciones/aceite-de-oliva-y-piel/",
+    en: "/en/publications/olive-oil-and-skin/"
+  },
+  historiaAndalusi: {
+    es: "/publicaciones/aceite-andalusi-palabras-regadio-y-luz/",
+    en: "/en/publications/andalusi-olive-oil-words-irrigation-and-light/"
+  },
   historiaEsmorzar: {
     es: "/publicaciones/esmorzar-valenciano-con-aove/",
     en: "/en/publications/valencian-mid-morning-feast-evoo/"

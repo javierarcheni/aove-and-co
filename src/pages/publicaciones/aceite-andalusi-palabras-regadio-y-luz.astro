@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import AndalusiPage from '../../components/AndalusiPage.astro'
+import { pathFor } from '../../i18n/config'
+import { andalusiCopy } from '../../data/andalusi-copy'
+
+const lang = 'es'
+const copy = andalusiCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaAndalusi', lang)}
+>
+	<Navbar />
+	<AndalusiPage lang={lang} />
+	<Footer />
+</BaseLayout>
