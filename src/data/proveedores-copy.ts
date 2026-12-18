@@ -33,6 +33,7 @@ export interface ProveedoresCopy {
 		note: string;
 	};
 	faqTitle: string;
+	cv: { eyebrow: string; title: string; intro: string };
 	faq: { q: string; a: string }[];
 	ctaTitle: string;
 	ctaText: string;
@@ -93,6 +94,12 @@ export const proveedoresCopy: Record<Lang, ProveedoresCopy> = {
 				"El peso de premios es orientativo: suma podios y puestos en las seis listas que seguimos (ESAO, EVOOLEUM, AOVE World Cup, Mario Solinas, WBOO y Flos Olei), con más peso para puestos de honor. No es una liga única ni un ranking cerrado: es la señal pública más fiable de que una almazara sabe hacer virgen extra de forma consistente."
 		},
 		faqTitle: "Preguntas frecuentes",
+		cv: {
+			eyebrow: "Foco · Comunitat Valenciana",
+			title: "Los proveedores de la Comunitat Valenciana",
+			intro:
+				"Trece de las fichas del directorio son valencianas: de Relleu a Onil, de Requena a Enguera y Atzeneta del Maestrat, cubriendo Valencia, Alicante y Castellón. Si tu compra o tu proyecto es de aquí, empieza por esta lista — y cruza con variedad y certificación en el filtro de arriba."
+		},
 		faq: [
 			{
 				q: "¿Cómo se eligen los productores del directorio?",
@@ -178,6 +185,12 @@ export const proveedoresCopy: Record<Lang, ProveedoresCopy> = {
 				"Award weight is indicative: it adds podiums and positions across the six lists we track (ESAO, EVOOLEUM, AOVE World Cup, Mario Solinas, WBOO and Flos Olei), with more weight for honour positions. It is not a single league nor a closed ranking: it is the most reliable public signal that a mill consistently makes great virgin oil."
 		},
 		faqTitle: "Frequently asked questions",
+		cv: {
+			eyebrow: "Focus · Valencian Community",
+			title: "The suppliers of the Valencian Community",
+			intro:
+				"Thirteen of the directory's entries are Valencian: from Relleu to Onil, from Requena to Enguera and Atzeneta del Maestrat, covering Valencia, Alicante and Castellón. If your purchase or your project is from here, start with this list — and cross it with variety and certification in the filter above."
+		},
 		faq: [
 			{
 				q: "How are the directory's producers chosen?",

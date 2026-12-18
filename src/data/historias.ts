@@ -386,9 +386,9 @@ export interface HistoriaRegionContent {
 export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 	es: {
 		metaTitle:
-			"AOVEs de la Comunitat Valenciana 2025/26 | AOVE & Co",
+			"Mejores aceites de oliva de Valencia 2025/26 | AOVE & Co",
 		metaDescription:
-			"35 AOVEs valencianos en las listas de premios 2025/26: podios, finalistas y referencias de ESAO y AOVE World Cup, con enlaces a las fuentes originales.",
+			"35 AOVEs de Valencia y la Comunitat (Valencia, Alicante y Castellón) en las listas de premios 2025/26: podios, finalistas y referencias, con enlaces a las fuentes originales.",
 		eyebrow: "Publicaciones · Comunitat Valenciana",
 		h1: "Los AOVEs valencianos más premiados de 2025/26",
 		lead: "Una selección construida a partir de ESAO 2025/26 y AOVE World Cup 2026. 35 referencias valencianas, 19 con premio y 12 finalistas. Sin rankings inventados: cada ficha enlaza a su fuente original.",
@@ -471,9 +471,9 @@ export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 	},
 	en: {
 		metaTitle:
-			"Best Valencian olive oils 2025/26 (award-based) | AOVE & Co",
+			"Best olive oil in Valencia 2025/26 | AOVE & Co",
 		metaDescription:
-			"35 Valencian EVOOs from the 2025/26 awards: podiums, finalists and references from ESAO and AOVE World Cup, with links to the original sources.",
+			"35 EVOOs from Valencia and the Region (Valencia, Alicante and Castellón) in the 2025/26 awards: podiums, finalists and references, with links to the original sources.",
 		eyebrow: "Publications · Valencia Region",
 		h1: "The most awarded Valencian EVOOs of 2025/26",
 		lead: "A selection built from ESAO 2025/26 and AOVE World Cup 2026. 35 Valencian references, 19 with an award and 12 finalists. No invented rankings: every card links to its original source.",

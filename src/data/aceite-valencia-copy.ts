@@ -64,7 +64,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 		metaTitle:
 			"Aceite de oliva virgen extra en Valencia | AOVE & Co",
 		metaDescription:
-			"Qué es el AOVE, qué variedades valencianas existen y cómo reconocer un gourmet o premium. Criterios, catas y dónde probarlo en Valencia.",
+			"Qué es el AOVE, qué variedades valencianas existen, dónde comprarlo y cómo reconocer un gourmet o premium. Criterios, catas y encuentros en Valencia.",
 		eyebrow: "Guía · Valencia",
 		h1Lead: "Aceite de oliva virgen extra",
 		h1Highlight: "en Valencia.",
@@ -192,7 +192,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 		},
 		probar: {
 			eyebrow: "05 · En Valencia",
-			title: "Dónde probarlo antes de comprar",
+			title: "Dónde probarlo y comprarlo en Valencia",
 			text:
 				"La forma más rápida de entender un AOVE es ponerlo en una copa y compararlo con otro. En AOVE & Co preparamos encuentros y catas en Valencia, y damos forma a Oli va! Market de AOVE para 2027.",
 			bullets: [
@@ -226,6 +226,10 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 				a: "En almazaras y cooperativas, tiendas especializadas, ferias y catas, y también online. Antes de comprar, pide cosecha, variedad, almazara y fecha de molturación; y si puedes, prueba el aceite."
 			},
 			{
+				q: "¿Hay productores valencianos con palmarés y dónde encontrarlos?",
+				a: "Sí, y cada vez más: de Relleu a Onil, de Requena a Enguera y Atzeneta del Maestrat. El directorio de proveedores de AOVE & Co recoge más de una decena de productores valencianos verificados por premios y fuentes públicas, con su web y certificaciones."
+			},
+			{
 				q: "¿El aceite valenciano es diferente al de Jaén?",
 				a: "Sí, sobre todo por variedad y territorio. El Picual de Jaén tiene un perfil intenso y muy estable; en la Comunitat Valenciana conviven Farga, Blanqueta, Villalonga y otras variedades con perfiles más diversos. No es mejor ni peor: es distinto."
 			}
@@ -241,7 +245,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 		metaTitle:
 			"Extra virgin olive oil in Valencia | AOVE & Co",
 		metaDescription:
-			"What EVOO is, which Valencian varieties exist and how to spot a genuine gourmet or premium oil. Criteria, tastings and where to try it in Valencia.",
+			"What EVOO is, which Valencian varieties exist, where to buy it and how to spot a genuine gourmet or premium oil. Criteria, tastings and gatherings in Valencia.",
 		eyebrow: "Guide · Valencia",
 		h1Lead: "Extra virgin olive oil",
 		h1Highlight: "in Valencia.",
@@ -368,7 +372,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 		},
 		probar: {
 			eyebrow: "05 · In Valencia",
-			title: "Where to taste it before buying",
+			title: "Where to taste and buy it in Valencia",
 			text:
 				"The quickest way to understand an EVOO is to put it in a glass and compare it with another. At AOVE & Co we are preparing gatherings and tastings in Valencia, and we are shaping Oli va! Market de AOVE for 2027.",
 			bullets: [
@@ -400,6 +404,10 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 			{
 				q: "Where can I buy extra virgin olive oil in Valencia?",
 				a: "At mills and cooperatives, specialist shops, fairs and tastings, and online. Before buying, ask for harvest, variety, mill and milling date; and if you can, taste the oil."
+			},
+			{
+				q: "Are there award-winning Valencian producers, and where can I find them?",
+				a: "Yes, and increasingly so: from Relleu to Onil, from Requena to Enguera and Atzeneta del Maestrat. The AOVE & Co suppliers directory gathers over a dozen Valencian producers verified by awards and public sources, with their website and certifications."
 			},
 			{
 				q: "Is Valencian oil different from Jaén oil?",
