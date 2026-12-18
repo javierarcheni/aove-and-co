@@ -65,7 +65,7 @@ export const proveedoresCopy: Record<Lang, ProveedoresCopy> = {
 		heroNote:
 			"Fichas construidas desde las bases de premios verificadas por AOVE & Co y completadas solo con fuentes públicas. Sin listados de pago.",
 		intro: [
-			"Las bases de premios que seguimos en la guía de premios son, además, un mapa comercial: 291 productores con aceite premiado en la campaña 2025/26. Este directorio toma los más destacados —corte nacional de 30 empresas por peso de premios y reparto territorial— y los presenta como lo vería un comprador: qué produce, de dónde, con qué certificaciones y con qué respaldo en palmarés.",
+			"Las bases de premios que seguimos en la guía de premios son, además, un mapa comercial: 291 productores con aceite premiado en la campaña 2025/26. Este directorio toma los más destacados —corte de 36 empresas por peso de premios y reparto territorial, con un bloque propio de la Comunitat Valenciana— y los presenta como lo vería un comprador: qué produce, de dónde, con qué certificaciones y con qué respaldo en palmarés.",
 			"La regla del directorio es la misma de toda la web: solo dato verificable. Los campos comerciales (web, ecológico, DOP, formatos) se rellenan únicamente cuando hay fuente pública que los confirme; donde no la hay, la ficha no lo dice. La próxima pasada de verificación —y el propio productor, si quiere enviar su ficha— irá completando el cuadro."
 		],
 		filtros: {
@@ -96,7 +96,7 @@ export const proveedoresCopy: Record<Lang, ProveedoresCopy> = {
 		faq: [
 			{
 				q: "¿Cómo se eligen los productores del directorio?",
-				a: "Por peso verificado en premios: cruzamos las seis listas que seguimos y ordenamos por podios y puestos de honor, con cuota territorial. El corte inicial es de 30 empresas; se ampliará por tandas de verificación."
+				a: "Por peso verificado en premios: cruzamos las seis listas que seguimos y ordenamos por podios y puestos de honor, con cuota territorial. El corte inicial es de 36 empresas, con un bloque propio de proveedores de la Comunitat Valenciana; se ampliará por tandas de verificación."
 			},
 			{
 				q: "¿Puedo pagar por aparecer en el directorio?",
@@ -150,7 +150,7 @@ export const proveedoresCopy: Record<Lang, ProveedoresCopy> = {
 		heroNote:
 			"Entries built from the award databases verified by AOVE & Co and completed only with public sources. No paid listings.",
 		intro: [
-			"The award databases we follow in the awards guide are, in addition, a commercial map: 291 producers with awarded oil in the 2025/26 campaign. This directory takes the most outstanding ones — a national cut of 30 companies by award weight and territorial spread — and presents them as a buyer would see them: what they produce, from where, with which certifications and what awards backing.",
+			"The award databases we follow in the awards guide are, in addition, a commercial map: 291 producers with awarded oil in the 2025/26 campaign. This directory takes the most outstanding ones — a cut of 36 companies by award weight and territorial spread, with a dedicated Valencian Community block — and presents them as a buyer would see them: what they produce, from where, with which certifications and what awards backing.",
 			"The directory's rule is the same as the whole site: verifiable data only. Commercial fields (website, organic, PDO, formats) are filled only when a public source confirms them; where there is none, the entry does not say it. The next verification pass — and the producer, if they send their sheet — will complete the picture."
 		],
 		filtros: {
@@ -181,7 +181,7 @@ export const proveedoresCopy: Record<Lang, ProveedoresCopy> = {
 		faq: [
 			{
 				q: "How are the directory's producers chosen?",
-				a: "By verified award weight: we cross the six lists we track and order by podiums and honour positions, with territorial share. The initial cut is 30 companies; it will grow in verification passes."
+				a: "By verified award weight: we cross the six lists we track and order by podiums and honour positions, with territorial share. The initial cut is 36 companies, including a dedicated Valencian Community block; it will grow in verification passes."
 			},
 			{
 				q: "Can I pay to appear in the directory?",

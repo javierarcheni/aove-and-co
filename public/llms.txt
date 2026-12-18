@@ -12,7 +12,7 @@
 ## Reference tools / Herramientas de consulta
 
 - [Guía de premios 2025/26 (ES)](https://aoveyco.com/aceites-premiados/): searchable database of award-winning EVOOs (ESAO, EVOOLEUM, AOVE World Cup and more), with sources. EN: [award-winning olive oils](https://aoveyco.com/en/award-winning-olive-oils/).
-- [Proveedores de AOVE (ES)](https://aoveyco.com/proveedores-aove/): B2B directory of 30 award-verified producers, filterable by territory, variety and certification. For HORECA, distribution and export buyers. EN: [EVOO suppliers](https://aoveyco.com/en/evoo-suppliers/).
+- [Proveedores de AOVE (ES)](https://aoveyco.com/proveedores-aove/): B2B directory of 36 award-verified producers, filterable by territory, variety and certification. For HORECA, distribution and export buyers. EN: [EVOO suppliers](https://aoveyco.com/en/evoo-suppliers/).
 - [Variedades de aceituna (ES)](https://aoveyco.com/variedades-de-aceituna/): the 24 main olive varieties for EVOO, verified data (ESYRCE, COI catalogue). EN: [olive varieties](https://aoveyco.com/en/olive-varieties/).
 - [¿Cuánto sabes de aceite de oliva? (ES)](https://aoveyco.com/cuanto-sabes-de-aceite-de-oliva/): 16-question quiz with explanations. EN: [quiz](https://aoveyco.com/en/how-much-do-you-know-about-olive-oil/).
 
