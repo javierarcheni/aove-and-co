@@ -1,0 +1,355 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import { proveedoresCopy } from '../data/proveedores-copy'
+import { proveedores } from '../data/proveedores'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = proveedoresCopy[lang]
+
+const homePath = pathFor('home', lang)
+const historiasPath = pathFor('historias', lang)
+const premiosPath = pathFor('premios', lang)
+const contactoPath = pathFor('contacto', lang)
+const currentPath = pathFor('proveedores', lang)
+
+const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB', {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(new Date('2026-12-18T00:00:00'))
+
+const ccaas = [...new Set(proveedores.map((p) => p.ccaa))].sort((a, b) => a.localeCompare(b, lang === 'es' ? 'es' : 'en'))
+const variedades = [...new Set(proveedores.flatMap((p) => p.variedades))].sort((a, b) => a.localeCompare(b, lang === 'es' ? 'es' : 'en'))
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'CollectionPage',
+			headline: `${copy.h1Lead} ${copy.h1Highlight}`,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			datePublished: '2026-12-18',
+			dateModified: '2026-12-18',
+			image: 'https://aoveyco.com/og-aove-co.jpg',
+			author: { '@type': 'Person', name: 'Javier Archeni' },
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com',
+				logo: 'https://aoveyco.com/apple-touch-icon.png'
+			},
+			mainEntityOfPage: `https://aoveyco.com${currentPath}`,
+			mainEntity: {
+				'@type': 'ItemList',
+				numberOfItems: proveedores.length,
+				itemListElement: proveedores.map((p, i) => ({
+					'@type': 'ListItem',
+					position: i + 1,
+					name: `${p.empresa} — ${p.marca}`,
+					url: p.web || `https://aoveyco.com${currentPath}`
+				}))
+			}
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: copy.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.q,
+				acceptedAnswer: { '@type': 'Answer', text: item.a }
+			}))
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: copy.breadcrumbHome, item: `https://aoveyco.com${homePath}` },
+				{ '@type': 'ListItem', position: 2, name: copy.breadcrumbHistorias, item: `https://aoveyco.com${historiasPath}` },
+				{ '@type': 'ListItem', position: 3, name: copy.breadcrumbCurrent, item: `https://aoveyco.com${currentPath}` }
+			]
+		}
+	]
+}
+---
+
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<a href={historiasPath} class="hover:text-brand-300">{copy.breadcrumbHistorias}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+			<p class="kicker mt-8">
+				{copy.badge}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<p class="mt-4 max-w-3xl text-[11px] leading-relaxed text-cream-500">
+				{copy.heroNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl space-y-6 px-4 py-14 text-lg leading-relaxed text-cream-100 sm:px-6 md:py-20">
+			{copy.intro.map((paragraph) => <p>{paragraph}</p>)}
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div
+			class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20"
+			x-data="{
+				q: '',
+				ccaa: '',
+				variedad: '',
+				sello: '',
+				visibles: 0,
+				normaliza(v) {
+					return (v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+				},
+				coincide(el) {
+					const d = el.dataset;
+					if (this.ccaa && d.ccaa !== this.ccaa) return false;
+					if (this.variedad && !(d.variedades || '').includes(this.variedad)) return false;
+					if (this.sello && !(d.sellos || '').includes(this.sello)) return false;
+					const q = this.normaliza(this.q);
+					if (q) {
+						const hay = this.normaliza(d.search || '');
+						if (!q.split(/\s+/).filter(Boolean).every((term) => hay.includes(term))) return false;
+					}
+					return true;
+				},
+				limpia() { this.q = ''; this.ccaa = ''; this.variedad = ''; this.sello = ''; }
+			}"
+			x-effect="visibles = [...$root.querySelectorAll('[data-proveedor]')].filter((el) => coincide(el)).length"
+		>
+			<p class="kicker">{copy.filtros.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl font-bold text-balance sm:text-4xl">{copy.filtros.title}</h2>
+			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">{copy.filtros.intro}</p>
+
+			<div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:items-end">
+				<div>
+					<label for="prov-q" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
+						{copy.filtros.searchLabel}
+					</label>
+					<input
+						id="prov-q"
+						type="search"
+						x-model.debounce.150ms="q"
+						placeholder={copy.filtros.searchPlaceholder}
+						class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 placeholder:text-cream-500/70 outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-400/30"
+					/>
+				</div>
+				<div>
+					<label for="prov-ccaa" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
+						{copy.filtros.ccaaLabel}
+					</label>
+					<select
+						id="prov-ccaa"
+						x-model="ccaa"
+						class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+					>
+						<option value="">{copy.filtros.ccaaAll}</option>
+						{ccaas.map((c) => <option value={c}>{c}</option>)}
+					</select>
+				</div>
+				<div>
+					<label for="prov-variedad" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
+						{copy.filtros.variedadLabel}
+					</label>
+					<select
+						id="prov-variedad"
+						x-model="variedad"
+						class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+					>
+						<option value="">{copy.filtros.variedadAll}</option>
+						{variedades.map((v) => <option value={v}>{v}</option>)}
+					</select>
+				</div>
+				<div>
+					<label for="prov-sello" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
+						{copy.filtros.selloLabel}
+					</label>
+					<select
+						id="prov-sello"
+						x-model="sello"
+						class="mt-1.5 w-full rounded-2xl border border-white/15 bg-ink-950 px-4 py-3 text-cream-50 outline-none transition focus:border-brand-400"
+					>
+						<option value="">{copy.filtros.selloAll}</option>
+						<option value="Ecológico">Ecológico / Organic</option>
+						<option value="DOP">DOP</option>
+					</select>
+				</div>
+			</div>
+
+			<div class="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+				<p class="text-sm text-cream-300" aria-live="polite">
+					<span class="font-display text-2xl font-bold text-brand-300" x-text="visibles">{proveedores.length}</span>
+					{' '}{copy.filtros.countOf} {proveedores.length} {copy.filtros.proveedores}
+				</p>
+				<button
+					type="button"
+					@click="limpia()"
+					x-show="q || ccaa || variedad || sello"
+					x-cloak
+					class="text-xs font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+				>
+					{copy.filtros.reset}
+				</button>
+			</div>
+
+			<div class="mt-6 grid gap-4 md:grid-cols-2">
+				{proveedores.map((p) => (
+					<article
+						data-proveedor
+						data-ccaa={p.ccaa}
+						data-variedades={p.variedades.join('|')}
+						data-sellos={p.sellos.join('|')}
+						data-search={`${p.empresa} ${p.marca} ${p.provincia} ${p.ccaa}`}
+						x-show="coincide($el)"
+						class="flex flex-col rounded-3xl border border-white/10 bg-ink-800/80 p-6"
+					>
+						<div class="flex flex-wrap items-start justify-between gap-2">
+							<div>
+								<p class="text-[11px] font-bold tracking-widest text-brand-300 uppercase">
+									{p.ccaa}{p.provincia ? ` · ${p.provincia}` : ''}
+								</p>
+								<h3 class="font-display mt-1.5 text-xl font-bold text-cream-50">{p.marca}</h3>
+								<p class="mt-1 text-sm text-cream-300">{p.empresa}</p>
+							</div>
+							<p class="font-display text-3xl font-bold text-brand-400/60" title={copy.filtros.note}>{p.puntos}</p>
+						</div>
+
+						<div class="mt-4 flex flex-wrap gap-2">
+							{p.variedades.map((v) => (
+								<span class="rounded-full border border-white/10 px-3 py-1 text-xs font-bold text-cream-300">{v}</span>
+							))}
+							{p.sellos.map((s) => (
+								<span class="rounded-full border border-brand-400/40 px-3 py-1 text-xs font-bold text-brand-300">{s}</span>
+							))}
+						</div>
+
+						{p.premios.length > 0 && (
+							<div class="mt-4 border-t border-white/10 pt-4">
+								<p class="text-xs font-bold tracking-wider text-cream-500 uppercase">{copy.filtros.premiosLabel}</p>
+								<ul class="mt-2 space-y-1">
+									{p.premios.map((premio) => (
+										<li class="text-sm leading-relaxed text-cream-300">· {premio}</li>
+									))}
+								</ul>
+							</div>
+						)}
+
+						<div class="mt-auto pt-4">
+							<p class="text-[11px] leading-relaxed text-cream-500">
+								{p.listas.join(' · ')}
+							</p>
+							<div class="mt-3 flex flex-wrap items-center gap-3">
+								{p.web ? (
+									<a
+										href={p.web}
+										target="_blank"
+										rel="noopener nofollow"
+										class="text-sm font-bold text-brand-300 underline decoration-brand-400/50 underline-offset-4 hover:text-brand-400"
+									>
+										{p.web.replace('https://', '')} ↗
+									</a>
+								) : (
+									<span class="text-sm text-cream-500">{copy.filtros.sinWeb}</span>
+								)}
+								<span class="text-[11px] text-cream-500">{copy.filtros.verificado}</span>
+							</div>
+						</div>
+					</article>
+				))}
+			</div>
+
+			<p x-show="visibles === 0" x-cloak class="mt-6 text-sm leading-relaxed text-cream-300">
+				{copy.filtros.noResults}
+			</p>
+			<p class="mt-6 max-w-3xl text-sm leading-relaxed text-cream-500">{copy.filtros.note}</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl px-4 py-14 sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
+			<div class="mt-4 divide-y divide-white/10">
+				{copy.faq.map((item) => (
+					<div class="py-7">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.q}</h3>
+						<p class="mt-2 max-w-2xl leading-relaxed text-cream-300">{item.a}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 text-center sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.ctaTitle}</h2>
+			<p class="mx-auto mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.ctaText}</p>
+			<div class="mt-6 flex flex-wrap justify-center gap-3">
+				<a
+					href={contactoPath}
+					data-track="cta_proveedores_productor"
+					class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.ctaProductor} →
+				</a>
+				<a
+					href={contactoPath}
+					data-track="cta_proveedores_comprador"
+					class="rounded-full border border-brand-400/40 px-5 py-2.5 text-sm font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
+				>
+					{copy.ctaComprador}
+				</a>
+				<a
+					href={premiosPath}
+					data-track="cta_proveedores_premios"
+					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.ctaPremios}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.methodEyebrow}</p>
+			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">{copy.methodTitle}</h2>
+			<ol class="mt-5 space-y-3">
+				{copy.methodItems.map((paragraph, index) => (
+					<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+						<span class="font-display shrink-0 text-brand-400">{String(index + 1).padStart(2, '0')}</span>
+						<span>{paragraph}</span>
+					</li>
+				))}
+			</ol>
+			<div class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6">
+				<p class="text-xs font-bold tracking-widest text-cream-300 uppercase">{copy.sourcesTitle}</p>
+				<p class="mt-3 text-sm leading-relaxed text-cream-300">{copy.sourceBook}</p>
+				<p class="mt-3 text-xs leading-relaxed text-cream-500">{copy.sourceNote}</p>
+				<p class="mt-2 text-xs text-cream-500">{copy.updated}: {updated}</p>
+			</div>
+		</div>
+	</section>
+</main>

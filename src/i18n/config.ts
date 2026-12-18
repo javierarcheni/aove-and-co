@@ -90,6 +90,10 @@ export const routes = {
     es: "/publicaciones/denominaciones-origen-aceite-oliva-espana/",
     en: "/en/publications/spanish-olive-oil-pdo-pgi-guide/"
   },
+  proveedores: {
+    es: "/proveedores-aove/",
+    en: "/en/evoo-suppliers/"
+  },
   historiaEsmorzar: {
     es: "/publicaciones/esmorzar-valenciano-con-aove/",
     en: "/en/publications/valencian-mid-morning-feast-evoo/"

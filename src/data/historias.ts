@@ -65,6 +65,8 @@ export const historiasHub: Record<
 		andalusiText: string;
 		dopsTitle: string;
 		dopsText: string;
+		proveedoresTitle: string;
+		proveedoresText: string;
 		fritoTitle: string;
 		fritoText: string;
 		romaTitle: string;
@@ -184,6 +186,9 @@ export const historiasHub: Record<
 		dopsTitle: "Las DOPs e IGPs del AOVE en España",
 		dopsText:
 			"33 denominaciones y 3 IGP, el mapa por comunidades con las novedades de 2025-26 y cómo verificar un sello al comprar.",
+		proveedoresTitle: "Proveedores de AOVE",
+		proveedoresText:
+			"Directorio B2B de 30 productores verificados por premios: filtra por territorio, variedad y certificación.",
 		fritoTitle: "Freír sin miedo",
 		fritoText:
 			"El humo no manda: datos abiertos, qué aceite para cada fritura y cómo reutilizar.",
@@ -307,6 +312,9 @@ export const historiasHub: Record<
 		dopsTitle: "Spain's olive oil PDOs & PGIs",
 		dopsText:
 			"33 designations and 3 PGIs, the map by region with the 2025-26 changes and how to verify a seal when buying.",
+		proveedoresTitle: "EVOO suppliers",
+		proveedoresText:
+			"B2B directory of 30 award-verified producers: filter by territory, variety and certification.",
 		fritoTitle: "Frying without fear",
 		fritoText:
 			"Smoke doesn't rule: open data, which oil for each fry and how to reuse.",

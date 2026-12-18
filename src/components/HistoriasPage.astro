@@ -26,6 +26,7 @@ const saludPath = pathFor('historiaSalud', lang)
 const pielPath = pathFor('historiaPiel', lang)
 const andalusiPath = pathFor('historiaAndalusi', lang)
 const dopsPath = pathFor('historiaDops', lang)
+const proveedoresPath = pathFor('proveedores', lang)
 const fritoPath = pathFor('historiaFrito', lang)
 const romaPath = pathFor('historiaRoma', lang)
 const maquinaPath = pathFor('historiaMaquina', lang)
@@ -64,6 +65,7 @@ const contentItems = [
 const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
 const tarjetasGuias = [
 	{ path: guidePath, cat: 'herramientas', track: 'cta_historias_guia', titulo: copy.premiosTitle, texto: copy.premiosText },
+	{ path: proveedoresPath, cat: 'herramientas', track: 'cta_historias_proveedores', titulo: copy.proveedoresTitle, texto: copy.proveedoresText },
 	{ path: valenciaPath, cat: 'herramientas', track: 'cta_historias_valencia', titulo: copy.valenciaTitle, texto: copy.valenciaText },
 	{ path: variedadesPath, cat: 'herramientas', track: 'cta_historias_variedades', titulo: copy.variedadesTitle, texto: copy.variedadesText },
 	{ path: etiquetasPath, cat: 'estandares', track: 'cta_historias_etiquetas', titulo: copy.etiquetasTitle, texto: copy.etiquetasText },
