@@ -188,7 +188,7 @@ export const historiasHub: Record<
 			"33 denominaciones y 3 IGP, el mapa por comunidades con las novedades de 2025-26 y cómo verificar un sello al comprar.",
 		proveedoresTitle: "Proveedores de AOVE",
 		proveedoresText:
-			"Directorio B2B de 37 productores verificados por premios: filtra por territorio, variedad y certificación.",
+			"Directorio B2B de 40 productores verificados por premios: filtra por territorio, variedad y certificación.",
 		fritoTitle: "Freír sin miedo",
 		fritoText:
 			"El humo no manda: datos abiertos, qué aceite para cada fritura y cómo reutilizar.",
@@ -314,7 +314,7 @@ export const historiasHub: Record<
 			"33 designations and 3 PGIs, the map by region with the 2025-26 changes and how to verify a seal when buying.",
 		proveedoresTitle: "EVOO suppliers",
 		proveedoresText:
-			"B2B directory of 37 award-verified producers: filter by territory, variety and certification.",
+			"B2B directory of 40 award-verified producers: filter by territory, variety and certification.",
 		fritoTitle: "Frying without fear",
 		fritoText:
 			"Smoke doesn't rule: open data, which oil for each fry and how to reuse.",
