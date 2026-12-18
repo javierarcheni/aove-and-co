@@ -54,19 +54,19 @@ export interface QuizCopy {
 
 export const quizCopy: Record<Lang, QuizCopy> = {
 	es: {
-		metaTitle: "¿Cuánto sabes de aceite de oliva? Test de 10 preguntas | AOVE & Co",
+		metaTitle: "¿Cuánto sabes de aceite de oliva? Test de 16 preguntas | AOVE & Co",
 		metaDescription:
-			"Test de aceite de oliva virgen extra: 10 preguntas sobre etiquetas, variedades, precios, salud y mitos. Con puntuación y explicación en cada respuesta.",
-		eyebrow: "Juego · 10 preguntas",
+			"Test de aceite de oliva virgen extra: 16 preguntas sobre etiquetas, variedades, precios, salud, freidora de aire, historia y mitos. Con puntuación y explicación en cada respuesta.",
+		eyebrow: "Juego · 16 preguntas",
 		h1Lead: "¿Cuánto sabes de",
 		h1Highlight: "aceite de oliva?",
 		lead:
-			"Diez preguntas para comprobar lo que sabes —y lo que te han contado mal— sobre el aceite de oliva virgen extra. Sin registro, con puntuación y explicación en cada respuesta.",
+			"Dieciséis preguntas para comprobar lo que sabes —y lo que te han contado mal— sobre el aceite de oliva virgen extra. Sin registro, con puntuación y explicación en cada respuesta.",
 		breadcrumbHome: "Inicio",
 		breadcrumbHistorias: "Publicaciones",
 		breadcrumbCurrent: "¿Cuánto sabes de aceite de oliva?",
 		startCta: "Empezar el test",
-		startNote: "10 preguntas · 2 minutos · sin registro",
+		startNote: "16 preguntas · 3 minutos · sin registro",
 		questionLabel: "Pregunta",
 		ofLabel: "de",
 		nextCta: "Siguiente",
@@ -96,6 +96,11 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				text: "Virgen extra, acidez, prensado y extracción en frío: qué significan de verdad."
 			},
 			{
+				pageId: "historiaPanel",
+				title: "Así trabaja un panel de cata",
+				text: "El método oficial del COI: copia azul, mediana y de 8 a 12 catadores entrenados."
+			},
+			{
 				pageId: "variedades",
 				title: "24 variedades de aceituna",
 				text: "Farga, Blanqueta, Picual, Arbequina y compañía, ordenadas por superficie."
@@ -106,9 +111,29 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				text: "Lo que dice la ciencia y la única declaración de polifenoles autorizada."
 			},
 			{
+				pageId: "historiaPiel",
+				title: "Aceite de oliva y piel",
+				text: "Lo que midió el ensayo de 2025 y el riesgo del uso diario a secas."
+			},
+			{
 				pageId: "historiaFrito",
 				title: "Freír con AOVE",
-				text: "Qué pasa con el punto de humo, la degradación y los fenoles cuando calientas."
+				text: "Punto de humo, freidora de aire y qué pasa con los fenoles cuando calientas."
+			},
+			{
+				pageId: "historiaMaridaje",
+				title: "Maridaje por variedad",
+				text: "Pesa el plato, elige banda y busca tu plato en el buscador de 36 platos."
+			},
+			{
+				pageId: "historiaAndalusi",
+				title: "El aceite andalusí",
+				text: "Aceite, aceituna, almazara y candil: palabras que llegaron del árabe."
+			},
+			{
+				pageId: "historiaRoma",
+				title: "Lo que consumían los romanos",
+				text: "Dressel 20, tituli picti y el Monte Testaccio, la montaña de ánforas de Roma."
 			}
 		],
 		questions: [
@@ -164,6 +189,15 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				link: { pageId: "historiaEtiquetas", label: "Por qué el color engaña" }
 			},
 			{
+				id: "panel",
+				question: "En la cata oficial del COI, ¿qué no se puntúa?",
+				options: ["El olor", "El gusto", "El color", "El picor en garganta"],
+				correct: 2,
+				explanation:
+					"El método oficial valora olor y gusto en una copia de tintación azul —el color ni se mira, para no condicionar—. Un panel cualificado lo forman entre 8 y 12 catadores entrenados unas 40 horas.",
+				link: { pageId: "historiaPanel", label: "Ver cómo trabaja un panel" }
+			},
+			{
 				id: "farga",
 				question: "¿Qué variedad valenciana está ligada a olivos milenarios del norte de Castellón?",
 				options: ["Picual", "Arbequina", "Farga", "Hojiblanca"],
@@ -196,6 +230,20 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				link: { pageId: "historiaSalud", label: "Leer la guía de salud" }
 			},
 			{
+				id: "piel",
+				question: "¿Es buena idea echarse aceite de oliva en la cara a diario?",
+				options: [
+					"Sí, es lo que llevan las cremas",
+					"No está demostrado: puede alterar la barrera cutánea",
+					"Solo si es virgen extra",
+					"Solo en verano"
+				],
+				correct: 1,
+				explanation:
+					"El ácido oleico puede desorganizar la barrera de la piel —lo midió Danby en 2013— y el ensayo clínico de 2025 es más contenido que el marketing. En cosmética el aceite va formulado, no a secas.",
+				link: { pageId: "historiaPiel", label: "Leer la guía de aceite y piel" }
+			},
+			{
 				id: "freir",
 				question: "¿Freír con AOVE es una mala idea?",
 				options: [
@@ -208,6 +256,20 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				explanation:
 					"El virgen extra aguanta bien la fritura por su equilibrio de ácido oleico y antioxidantes. El calor se lleva los fenoles con el tiempo: reserva el más intenso para crudo y usa uno medio para la sartén.",
 				link: { pageId: "historiaFrito", label: "Freír sin miedo" }
+			},
+			{
+				id: "airfryer",
+				question: "La freidora de aire usa menos aceite… ¿pero qué no evita?",
+				options: [
+					"La grasa que ya lleva el congelado prefrito",
+					"El tiempo de cocción",
+					"Que el producto sea ultraprocesado",
+					"Nada: lo evita todo"
+				],
+				correct: 0,
+				explanation:
+					"Las patatas prefritas y los nuggets ya vienen fritos en fábrica con aceite de semilla o palma: la freidora de aire termina esa fritura industrial. Su carril natural es justo el ultraprocesado, que en España ronda el 24 % de la energía de la dieta.",
+				link: { pageId: "historiaFrito", label: "La freidora de aire, con datos" }
 			},
 			{
 				id: "tiempo",
@@ -236,49 +298,86 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				explanation:
 					"Un premio depende de la categoría, el panel, la cosecha y las muestras presentadas. Sirve para descubrir referencias, no para decidir por ti: prueba y compara.",
 				link: { pageId: "historiaPalmares", label: "Lo que un palmarés no te cuenta" }
+			},
+			{
+				id: "andalusi",
+				question: "¿De dónde viene la palabra «aceite»?",
+				options: [
+					"Del latín oleum directamente",
+					"Del árabe andalusí azzáyt, y este del arameo",
+					"Del griego elaion",
+					"Del francés huile"
+				],
+				correct: 1,
+				explanation:
+					"Lo certifica el DLE: aceite viene del árabe hispánico azzáyt (clásico azzayt, del arameo zaytā). Antes de esa palabra, el castellano decía óleo. Y aceituna es su diminutivo: «la aceitita».",
+				link: { pageId: "historiaAndalusi", label: "Leer la guía andalusí" }
+			},
+			{
+				id: "romanos",
+				question: "¿Cómo llegaba el aceite de la Bética a Roma?",
+				options: [
+					"En botellas de vidrio selladas",
+					"En ánforas Dressel 20, a granel por mar",
+					"En toneles de madera",
+					"En latas de hojalata"
+				],
+				correct: 1,
+				explanation:
+					"Las ánforas Dressel 20 —unos 60–70 litros— cruzaban el Mediterráneo selladas con corcho y numeradas con tituli picti. Los cascos vacíos se apilaron por millones en el Monte Testaccio, la montaña artificial de Roma.",
+				link: { pageId: "historiaRoma", label: "Ver la guía de romanos" }
+			},
+			{
+				id: "maridaje",
+				question: "Al elegir el aceite para un plato, lo primero que hay que pesar es…",
+				options: ["El color del plato", "El peso del plato", "El precio del aceite", "La forma de la botella"],
+				correct: 1,
+				explanation:
+					"Plato ligero pide aceite delicado; plato contundente, aceite intenso; y en medio, la preparación decide. Tres preguntas y tres bandas, y aciertas casi siempre.",
+				link: { pageId: "historiaMaridaje", label: "Ver el maridaje por variedad" }
 			}
 		],
 		bands: [
 			{
 				min: 0,
-				max: 3,
+				max: 5,
 				title: "Aprendiz de almazara",
 				text: "Hay mucho aceite por descubrir. Empieza por la etiqueta y por una cata: en dos minutos cambia la forma de comprar."
 			},
 			{
-				min: 4,
-				max: 6,
+				min: 6,
+				max: 11,
 				title: "Catador en prácticas",
 				text: "Ya tienes lo básico. Te faltan un par de mitos por desmontar y algo de calle de almazara."
 			},
 			{
-				min: 7,
-				max: 9,
+				min: 12,
+				max: 15,
 				title: "Nariz fina",
 				text: "Se nota que has leído, catado y preguntado. Estás a un paso de discutir de fenoles sin mirar el móvil."
 			},
 			{
-				min: 10,
-				max: 10,
+				min: 16,
+				max: 16,
 				title: "Maestro/a del AOVE",
-				text: "Diez de diez. Puedes dar la cata, leer la etiqueta y desmontar el mito del punto de humo en la sobremesa."
+				text: "Dieciséis de dieciséis. Puedes dar la cata, leer la etiqueta y desmontar el mito del punto de humo en la sobremesa."
 			}
 		]
 	},
 	en: {
-		metaTitle: "How much do you know about olive oil? 10-question quiz | AOVE & Co",
+		metaTitle: "How much do you know about olive oil? 16-question quiz | AOVE & Co",
 		metaDescription:
-			"Extra virgin olive oil quiz: 10 questions on labels, varieties, yields, health and myths. With a score and an explanation for every answer.",
-		eyebrow: "Quiz · 10 questions",
+			"Extra virgin olive oil quiz: 16 questions on labels, varieties, yields, health, air fryers, history and myths. With a score and an explanation for every answer.",
+		eyebrow: "Quiz · 16 questions",
 		h1Lead: "How much do you know about",
 		h1Highlight: "olive oil?",
 		lead:
-			"Ten questions to check what you know —and what you have been told wrong— about extra virgin olive oil. No sign-up, with a score and an explanation for every answer.",
+			"Sixteen questions to check what you know —and what you have been told wrong— about extra virgin olive oil. No sign-up, with a score and an explanation for every answer.",
 		breadcrumbHome: "Home",
 		breadcrumbHistorias: "Publications",
 		breadcrumbCurrent: "How much do you know about olive oil?",
 		startCta: "Start the quiz",
-		startNote: "10 questions · 2 minutes · no sign-up",
+		startNote: "16 questions · 3 minutes · no sign-up",
 		questionLabel: "Question",
 		ofLabel: "of",
 		nextCta: "Next",
@@ -308,6 +407,11 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				text: "Extra virgin, acidity, pressing and cold extraction: what they really mean."
 			},
 			{
+				pageId: "historiaPanel",
+				title: "Inside a tasting panel",
+				text: "The official IOC method: blue glass, medians and 8 to 12 trained tasters."
+			},
+			{
 				pageId: "variedades",
 				title: "24 olive varieties",
 				text: "Farga, Blanqueta, Picual, Arbequina and the rest, ordered by area."
@@ -318,9 +422,29 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				text: "What science says and the only authorised polyphenol claim."
 			},
 			{
+				pageId: "historiaPiel",
+				title: "Olive oil and skin",
+				text: "What the 2025 trial measured and the risk of daily raw use."
+			},
+			{
 				pageId: "historiaFrito",
 				title: "Frying with EVOO",
-				text: "What happens to smoke point, degradation and phenols when you heat it."
+				text: "Smoke point, the air fryer and what happens to phenols under heat."
+			},
+			{
+				pageId: "historiaMaridaje",
+				title: "Pairing by variety",
+				text: "Weigh the dish, pick a band and search among 36 crossed dishes."
+			},
+			{
+				pageId: "historiaAndalusi",
+				title: "Andalusi olive oil",
+				text: "Aceite, aceituna, almazara and candil: words that came from Arabic."
+			},
+			{
+				pageId: "historiaRoma",
+				title: "What Romans consumed",
+				text: "Dressel 20, tituli picti and Monte Testaccio, Rome's mountain of amphorae."
 			}
 		],
 		questions: [
@@ -376,6 +500,15 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				link: { pageId: "historiaEtiquetas", label: "Why colour misleads" }
 			},
 			{
+				id: "panel",
+				question: "In the official IOC tasting, what is not scored?",
+				options: ["Smell", "Taste", "Colour", "Throat pungency"],
+				correct: 2,
+				explanation:
+					"The official method scores smell and taste in a blue-tinted glass — colour is not even looked at, to avoid bias. A qualified panel has 8 to 12 tasters trained for some 40 hours.",
+				link: { pageId: "historiaPanel", label: "See how a panel works" }
+			},
+			{
 				id: "farga",
 				question: "Which Valencian variety is linked to ancient trees in northern Castellón?",
 				options: ["Picual", "Arbequina", "Farga", "Hojiblanca"],
@@ -408,6 +541,20 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				link: { pageId: "historiaSalud", label: "Read the health guide" }
 			},
 			{
+				id: "skin",
+				question: "Is putting olive oil on your face daily a good idea?",
+				options: [
+					"Yes, it is what creams contain",
+					"Not proven: it can disrupt the skin barrier",
+					"Only if it is extra virgin",
+					"Only in summer"
+				],
+				correct: 1,
+				explanation:
+					"Free oleic acid can disrupt the skin barrier — measured by Danby in 2013 — and the 2025 clinical trial is far more modest than the marketing. In cosmetics the oil comes formulated, not raw.",
+				link: { pageId: "historiaPiel", label: "Read the skin guide" }
+			},
+			{
 				id: "frying",
 				question: "Is frying with EVOO a bad idea?",
 				options: [
@@ -420,6 +567,20 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				explanation:
 					"Extra virgin handles frying well thanks to its oleic acid and antioxidants. Heat does strip phenols over time: keep the most intense oil for raw use and use a medium one in the pan.",
 				link: { pageId: "historiaFrito", label: "Frying without fear" }
+			},
+			{
+				id: "airfryer",
+				question: "The air fryer uses less oil… but what does it not avoid?",
+				options: [
+					"The fat already carried by prefrozen food",
+					"Cooking time",
+					"The product being ultra-processed",
+					"Nothing: it avoids it all"
+				],
+				correct: 0,
+				explanation:
+					"Prefried chips and nuggets arrive already fried at the factory in seed or palm oil: the air fryer finishes that industrial frying. Its natural lane is precisely ultra-processed food, which supplies about 24% of dietary energy in Spain.",
+				link: { pageId: "historiaFrito", label: "The air fryer, with data" }
 			},
 			{
 				id: "time",
@@ -448,32 +609,69 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 				explanation:
 					"An award depends on the category, the panel, the harvest and the samples entered. It helps you discover references, not decide for you: taste and compare.",
 				link: { pageId: "historiaPalmares", label: "What an awards list doesn't tell you" }
+			},
+			{
+				id: "andalusi",
+				question: "Where does the word “aceite” (oil) come from?",
+				options: [
+					"Directly from Latin oleum",
+					"From Andalusi Arabic azzáyt, and before that Aramaic",
+					"From Greek elaion",
+					"From French huile"
+				],
+				correct: 1,
+				explanation:
+					"The Royal Academy's dictionary certifies it: aceite comes from Hispano-Arabic azzáyt (Classical azzayt, from Aramaic zaytā). Before that word, Spanish said óleo. And aceituna is its diminutive: “the little oil”.",
+				link: { pageId: "historiaAndalusi", label: "Read the Andalusi guide" }
+			},
+			{
+				id: "romans",
+				question: "How did oil travel from Baetica to Rome?",
+				options: [
+					"In sealed glass bottles",
+					"In Dressel 20 amphorae, in bulk by sea",
+					"In wooden barrels",
+					"In tin cans"
+				],
+				correct: 1,
+				explanation:
+					"Dressel 20 amphorae — some 60–70 litres — crossed the Mediterranean sealed with cork and numbered with tituli picti. The empty shards piled up by the millions at Monte Testaccio, Rome's artificial mountain.",
+				link: { pageId: "historiaRoma", label: "See the Romans guide" }
+			},
+			{
+				id: "pairing",
+				question: "When choosing oil for a dish, the first thing to weigh is…",
+				options: ["The dish's colour", "The dish's weight", "The oil's price", "The bottle's shape"],
+				correct: 1,
+				explanation:
+					"A light dish asks for a delicate oil; a hearty dish, an intense one; in between, preparation decides. Three questions, three bands, and you are right almost every time.",
+				link: { pageId: "historiaMaridaje", label: "See pairing by variety" }
 			}
 		],
 		bands: [
 			{
 				min: 0,
-				max: 3,
+				max: 5,
 				title: "Mill apprentice",
 				text: "Plenty of oil left to discover. Start with the label and a tasting: two minutes can change how you buy."
 			},
 			{
-				min: 4,
-				max: 6,
+				min: 6,
+				max: 11,
 				title: "Taster in training",
 				text: "You have the basics. A couple of myths still need dismantling and a bit of mill-floor experience."
 			},
 			{
-				min: 7,
-				max: 9,
+				min: 12,
+				max: 15,
 				title: "Fine nose",
 				text: "You have read, tasted and asked. One step away from discussing phenols without checking your phone."
 			},
 			{
-				min: 10,
-				max: 10,
+				min: 16,
+				max: 16,
 				title: "EVOO master",
-				text: "Ten out of ten. You can lead the tasting, read the label and dismantle the smoke-point myth at dinner."
+				text: "Sixteen out of sixteen. You can lead the tasting, read the label and dismantle the smoke-point myth at dinner."
 			}
 		]
 	}
