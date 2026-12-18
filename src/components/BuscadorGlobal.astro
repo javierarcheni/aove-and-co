@@ -1,0 +1,252 @@
+---
+import { t } from '../i18n/ui'
+import { getLangFromUrl } from '../i18n/config'
+
+const lang = getLangFromUrl(Astro.url)
+---
+
+<!--
+	Buscador global (Pagefind). Índice generado en el build (`pagefind --site dist`),
+	servido como estáticos por Netlify: sin cookies, sin terceros.
+	Se abre desde el navbar ($dispatch 'aov-busqueda') o con Cmd/Ctrl+K.
+-->
+<div
+	x-data="aovBusqueda()"
+	@aov-busqueda.window="abrir()"
+	@keydown.window="if (($event.metaKey || $event.ctrlKey) && $event.key.toLowerCase() === 'k') { $event.preventDefault(); abierto ? cerrar() : abrir() }"
+	@keydown.escape.window="abierto && cerrar()"
+>
+	<div
+		x-show="abierto"
+		x-cloak
+		x-transition.opacity.duration.200ms
+		class="fixed inset-0 z-[70] bg-ink-950/80 backdrop-blur-sm"
+		@click="cerrar()"
+		aria-hidden="true"
+	></div>
+
+	<div
+		x-show="abierto"
+		x-cloak
+		x-transition:enter="transition ease-out duration-200"
+		x-transition:enter-start="-translate-y-2 opacity-0"
+		x-transition:enter-end="translate-y-0 opacity-100"
+		x-transition:leave="transition ease-in duration-150"
+		x-transition:leave-start="translate-y-0 opacity-100"
+		x-transition:leave-end="-translate-y-2 opacity-0"
+		class="fixed inset-x-4 top-[8vh] z-[71] mx-auto max-w-2xl overflow-hidden rounded-3xl border border-white/10 bg-ink-800 shadow-2xl shadow-black/60"
+		role="dialog"
+		aria-modal="true"
+		aria-label={t(lang, 'buscador.titulo')}
+	>
+		<div class="flex items-center gap-3 border-b border-white/10 px-5 py-4">
+			<svg
+				xmlns="http://www.w3.org/2000/svg"
+				class="size-5 shrink-0 text-brand-300"
+				fill="none"
+				viewBox="0 0 24 24"
+				stroke="currentColor"
+				stroke-width="1.8"
+				stroke-linecap="round"
+				aria-hidden="true"
+			>
+				<circle cx="11" cy="11" r="7"></circle>
+				<path d="m20 20-3.5-3.5"></path>
+			</svg>
+			<input
+				type="search"
+				x-ref="campo"
+				x-model="q"
+				@input.debounce.250ms="buscar()"
+				@keydown.enter.prevent="resultados[0] && ir(resultados[0].url)"
+				:placeholder="placeholder"
+				:aria-label="titulo"
+				class="w-full bg-transparent text-base text-cream-50 placeholder:text-cream-500/70 outline-none"
+			/>
+			<button
+				type="button"
+				@click="cerrar()"
+				:aria-label="cerrarLabel"
+				class="grid size-8 shrink-0 place-items-center rounded-full border border-white/15 text-cream-300 transition outline-none hover:border-brand-400 hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400/70"
+			>
+				<svg
+					xmlns="http://www.w3.org/2000/svg"
+					class="size-4"
+					fill="none"
+					viewBox="0 0 24 24"
+					stroke="currentColor"
+					stroke-width="1.8"
+					stroke-linecap="round"
+					aria-hidden="true"
+				>
+					<path d="M6 6l12 12M18 6L6 18"></path>
+				</svg>
+			</button>
+		</div>
+
+		<div class="max-h-[60vh] overflow-y-auto px-2 py-2">
+			<p x-show="!q.trim()" class="px-4 py-6 text-sm leading-relaxed text-cream-500">
+				{t(lang, 'buscador.inicial')}
+			</p>
+			<p x-show="fallo && q.trim()" x-cloak class="px-4 py-6 text-sm leading-relaxed text-cream-500">
+				{t(lang, 'buscador.noDisponible')}
+			</p>
+			<p x-show="!fallo && q.trim().length >= 2 && !resultados.length && !cargando" x-cloak class="px-4 py-6 text-sm leading-relaxed text-cream-500">
+				{t(lang, 'buscador.sinResultados')}
+			</p>
+
+			<div class="divide-y divide-white/10">
+				<template x-for="r in resultados" :key="r.url">
+					<a
+						:href="r.url"
+						@click="ir(r.url)"
+						class="block rounded-2xl px-4 py-3 transition hover:bg-white/5"
+					>
+						<h3 class="font-display text-base font-bold text-cream-50" x-text="r.titulo"></h3>
+						<p class="mt-1 line-clamp-3 text-sm leading-relaxed text-cream-300 [&_mark]:bg-transparent [&_mark]:font-bold [&_mark]:text-brand-300" x-html="r.extracto"></p>
+					</a>
+				</template>
+			</div>
+		</div>
+
+		<div class="flex items-center justify-between gap-3 border-t border-white/10 px-5 py-3">
+			<p class="text-xs text-cream-500">
+				<span x-show="total" x-cloak><span x-text="total"></span> <span x-text="total === 1 ? singular : plural"></span></span>
+			</p>
+			<p class="flex items-center gap-2 text-[11px] text-cream-500" aria-hidden="true">
+				<kbd class="rounded-md border border-white/15 px-1.5 py-0.5 font-bold">Esc</kbd>
+				<span x-text="cerrarHint"></span>
+			</p>
+		</div>
+	</div>
+</div>
+
+<style>
+	/* La cruz nativa del input search (WebKit) es azul: fuera, no combina con la paleta. */
+	input[type='search']::-webkit-search-cancel-button,
+	input[type='search']::-webkit-search-decoration {
+		-webkit-appearance: none;
+		appearance: none;
+		display: none;
+	}
+</style>
+
+<script is:inline>
+	document.addEventListener('alpine:init', () => {
+		Alpine.data('aovBusqueda', () => ({
+			abierto: false,
+			q: '',
+			total: 0,
+			resultados: [],
+			cargando: false,
+			fallo: false,
+			pf: null,
+			serie: 0,
+			serieActual: null,
+			trigger: null,
+			textos: null,
+
+			get placeholder() {
+				return this.textos?.placeholder || ''
+			},
+			get titulo() {
+				return this.textos?.titulo || ''
+			},
+			get cerrarLabel() {
+				return this.textos?.cerrar || ''
+			},
+			get cerrarHint() {
+				return this.textos?.cerrar || ''
+			},
+			get singular() {
+				return this.textos?.uno || ''
+			},
+			get plural() {
+				return this.textos?.muchos || ''
+			},
+
+			init() {
+				const el = document.documentElement
+				this.textos = {
+					titulo: el.getAttribute('data-bus-titulo') || '',
+					placeholder: el.getAttribute('data-bus-placeholder') || '',
+					cerrar: el.getAttribute('data-bus-cerrar') || '',
+					uno: el.getAttribute('data-bus-uno') || '',
+					muchos: el.getAttribute('data-bus-muchos') || ''
+				}
+			},
+
+			async cargar() {
+				if (this.pf) return this.pf
+				try {
+					const pf = await import('/pagefind/pagefind.js')
+					await pf.options({ baseUrl: '/' })
+					this.pf = pf
+					this.fallo = false
+					return pf
+				} catch (e) {
+					this.fallo = true
+					return null
+				}
+			},
+
+			abrir() {
+				this.trigger = document.activeElement
+				this.abierto = true
+				this.q = ''
+				this.resultados = []
+				this.total = 0
+				this.fallo = false
+				this.$nextTick(() => {
+					document.body.style.overflow = 'hidden'
+					this.$refs.campo?.focus()
+				})
+				this.cargar()
+			},
+
+			cerrar() {
+				this.abierto = false
+				document.body.style.overflow = ''
+				this.trigger?.focus?.()
+			},
+
+			async buscar() {
+				const q = this.q.trim()
+				if (q.length < 2) {
+					this.resultados = []
+					this.total = 0
+					return
+				}
+				const pf = await this.cargar()
+				if (!pf) return
+
+				this.serie += 1
+				const serie = this.serie
+				this.cargando = true
+				const res = await pf.debouncedSearch(q)
+				if (serie !== this.serie) return // llegó una búsqueda más reciente
+				this.cargando = false
+				if (res === null) return // debounced: hay una llamada posterior
+
+				this.total = res.results.length
+				const datos = await Promise.all(
+					res.results.slice(0, 8).map((r) => r.data())
+				)
+				if (serie !== this.serie) return
+				this.resultados = datos.map((d) => ({
+					url: d.url,
+					titulo: (d.meta && d.meta.title
+						? d.meta.title
+						: d.url
+					).replace(/\s*[|–—-]\s*AOVE & Co.*$/i, ''),
+					extracto: d.excerpt || d.plain_excerpt || ''
+				}))
+			},
+
+			ir(url) {
+				this.abierto = false
+				window.location.href = url
+			}
+		}))
+	})
+</script>

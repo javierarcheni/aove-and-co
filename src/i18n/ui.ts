@@ -32,6 +32,19 @@ const es = {
   "nav.actividadesDesc": "Encuentros, Oli va! y actividades por encargo",
   "nav.contenidosDesc": "Publicaciones, premios y variedades",
   "nav.contactoDesc": "Cuéntame tu proyecto",
+  "nav.buscar": "Buscar",
+  "nav.buscarDesc": "Busca en guías, historias y páginas",
+  "nav.buscarAbrir": "Abrir búsqueda",
+  "buscador.titulo": "Buscar en AOVE & Co",
+  "buscador.placeholder": "Escribe para buscar en toda la web…",
+  "buscador.inicial":
+    "Prueba con: picual, premios, freír, maridaje, encuentros, variedades…",
+  "buscador.sinResultados": "Sin resultados. Prueba con otra palabra.",
+  "buscador.noDisponible":
+    "El índice de búsqueda no está disponible ahora mismo.",
+  "buscador.resultado": "resultado",
+  "buscador.resultados": "resultados",
+  "buscador.cerrar": "Cerrar búsqueda",
   "nav.olivaDesc": "Market de AOVE · Valencia 2027",
 
   // Meta
@@ -460,6 +473,19 @@ const en: Record<keyof typeof es, string> = {
   "nav.actividadesDesc": "Gatherings, Oli va! and custom activities",
   "nav.contenidosDesc": "Publications, awards and varieties",
   "nav.contactoDesc": "Tell me about your project",
+  "nav.buscar": "Search",
+  "nav.buscarDesc": "Search guides, stories and pages",
+  "nav.buscarAbrir": "Open search",
+  "buscador.titulo": "Search AOVE & Co",
+  "buscador.placeholder": "Type to search the whole site…",
+  "buscador.inicial":
+    "Try: picual, awards, frying, pairing, gatherings, varieties…",
+  "buscador.sinResultados": "No results. Try another word.",
+  "buscador.noDisponible":
+    "The search index is unavailable right now.",
+  "buscador.resultado": "result",
+  "buscador.resultados": "results",
+  "buscador.cerrar": "Close search",
   "nav.olivaDesc": "EVOO market · Valencia 2027",
 
   // Meta
