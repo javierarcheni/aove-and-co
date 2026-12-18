@@ -73,8 +73,8 @@ export const maquinaCopy: Record<Lang, MaquinaCopy> = {
 		metaTitle: "Por qué tu almazara habla italiano | AOVE & Co",
 		metaDescription:
 			"Pieralisi, Alfa Laval y GEA: quién hizo las máquinas del AOVE, por qué pesa Italia y qué significan dos o tres fases para tu aceite.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Con referencias",
+		eyebrow: "Publicaciones · Historia",
+		badge: "Historia · Con referencias",
 		h1Lead: "Por qué tu almazara",
 		h1Highlight: "habla italiano.",
 		lead: "La mitad de los decánteres de España llevan una marca de Jesi. Esta es la historia de cómo un taller de 1888, un sueco de 1927 y un alemán afincado en Úbeda inventaron la almazara continua — y qué te dice eso del aceite que compras.",
@@ -231,8 +231,8 @@ export const maquinaCopy: Record<Lang, MaquinaCopy> = {
 		metaTitle: "Why your mill speaks Italian | AOVE & Co",
 		metaDescription:
 			"Pieralisi, Alfa Laval and GEA: who built EVOO machines, why Italy weighs so much, and what two or three phases mean for your oil.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · With references",
+		eyebrow: "Publications · History",
+		badge: "History · With references",
 		h1Lead: "Why your mill",
 		h1Highlight: "speaks Italian.",
 		lead: "Half of Spain's decanters wear a badge from Jesi. This is the story of how an 1888 workshop, a 1927 Swede and a German based in Úbeda invented the continuous mill — and what that tells you about the oil you buy.",

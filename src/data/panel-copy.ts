@@ -56,8 +56,8 @@ export const panelCopy: Record<Lang, PanelCopy> = {
 		metaTitle: "Así trabaja un panel de cata de AOVE (método COI) | AOVE & Co",
 		metaDescription:
 			"Cómo cata un panel oficial según el método del COI: 8–12 catadores, copa a 28 °C, medianas de defectos y frutado, y qué decide un virgen extra.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Método COI verificado",
+		eyebrow: "Publicaciones · Cata y cocina",
+		badge: "Cata y cocina · Método COI verificado",
 		h1Lead: "Así trabaja",
 		h1Highlight: "un panel de cata.",
 		lead: "Que un aceite sea “virgen extra” no lo decide una sola nariz famosa ni el laboratorio solo. Lo decide un panel: entre 8 y 12 catadores entrenados que puntúan a ciegas, en silencio, y dejan que hable la mediana. Así funciona, paso a paso.",
@@ -310,8 +310,8 @@ export const panelCopy: Record<Lang, PanelCopy> = {
 		metaTitle: "How an olive oil tasting panel works (IOC method) | AOVE & Co",
 		metaDescription:
 			"How an official panel tastes according to the IOC method: 8–12 trained tasters, a glass at 28 °C, defect and fruitiness medians, and what makes an oil extra virgin.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · Verified IOC method",
+		eyebrow: "Publications · Tasting & kitchen",
+		badge: "Tasting & kitchen · Verified IOC method",
 		h1Lead: "How a tasting panel",
 		h1Highlight: "works.",
 		lead: "Being “extra virgin” is not decided by a single famous palate or by the laboratory alone. It is decided by a panel: between 8 and 12 trained tasters scoring blind, in silence, and letting the median speak. Here is how it works, step by step.",

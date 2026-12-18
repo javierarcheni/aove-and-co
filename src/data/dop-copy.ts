@@ -73,8 +73,8 @@ export const dopCopy: Record<Lang, DopCopy> = {
 		metaTitle: "DOPs e IGPs del AOVE: mapa de España | AOVE & Co",
 		metaDescription:
 			"Guía de las 33 DOPs y 3 IGPs del aceite de oliva virgen español: qué significa cada sello, el mapa por comunidades y cómo verificarlo al comprar.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía · Calidad diferenciada",
+		eyebrow: "Publicaciones · Estándares",
+		badge: "Estándares · Calidad diferenciada",
 		h1Lead: "Las DOPs e IGPs del AOVE,",
 		h1Highlight: "el mapa completo.",
 		lead:
@@ -343,8 +343,8 @@ export const dopCopy: Record<Lang, DopCopy> = {
 		metaTitle: "Spain's olive oil PDOs & PGIs: full map | AOVE & Co",
 		metaDescription:
 			"A guide to Spain's 33 PDOs and 3 PGIs for virgin olive oil: what each seal means, the map by region with 2025-26 changes and how to verify a seal when buying.",
-		eyebrow: "Publications · Guide",
-		badge: "Guide · Protected quality",
+		eyebrow: "Publications · Standards",
+		badge: "Standards · Protected quality",
 		h1Lead: "Spain's olive oil PDOs and PGIs,",
 		h1Highlight: "the full map.",
 		lead:

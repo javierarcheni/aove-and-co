@@ -79,8 +79,8 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 		metaTitle: "Qué aceite consumían los romanos | AOVE & Co",
 		metaDescription:
 			"Jaén molía para Roma hace 2.000 años: viveros, prensas de viga, ánforas y un emperador legislando. Lo que la arqueología dice y lo que no.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Con arqueología",
+		eyebrow: "Publicaciones · Historia",
+		badge: "Historia · Con arqueología",
 		h1Lead: "Qué aceite consumían",
 		h1Highlight: "los antiguos romanos.",
 		lead: "Hace dos mil años Jaén ya exportaba aceite a Roma a escala industrial: viveros de 750 plantas, molinos de seis prensas y un emperador legislando sobre tu aceite. Esta guía cuenta lo que la arqueología permite afirmar… y lo que no.",
@@ -267,8 +267,8 @@ export const romaCopy: Record<Lang, RomaCopy> = {
 		metaTitle: "What oil did the ancient Romans consume | AOVE & Co",
 		metaDescription:
 			"Jaén milled for Rome 2,000 years ago: nurseries, beam presses, amphorae and an emperor legislating. What archaeology says — and doesn't.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · With archaeology",
+		eyebrow: "Publications · History",
+		badge: "History · With archaeology",
 		h1Lead: "What oil did",
 		h1Highlight: "the ancient Romans consume?",
 		lead: "Two thousand years ago Jaén already exported oil to Rome at industrial scale: 750-plant nurseries, six-press mills and an emperor legislating on your oil. This guide tells what archaeology can claim… and what it can't.",

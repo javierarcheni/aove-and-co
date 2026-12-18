@@ -60,7 +60,7 @@ export const andalusiCopy: Record<Lang, AndalusiCopy> = {
 		metaDescription:
 			"Aceite, aceituna, almazara y candil vienen del árabe andalusí. Un paseo por el léxico, las huertas de Valencia y los candiles de aceite que alumbraban al-Ándalus.",
 		eyebrow: "Publicaciones · Historia",
-		badge: "Historia local · Palabras, huerta y luz",
+		badge: "Historia · Palabras, huerta y luz",
 		h1Lead: "El aceite andalusí:",
 		h1Highlight: "palabras, regadío y luz.",
 		lead: "Cada vez que dices aceite o aceituna hablas árabe andalusí sin saberlo. Y cada vez que miras una acequia de la huerta de Valencia miras una máquina andalusí que sigue funcionando. Esta es la historia de esa herencia: la que quedó en las palabras, la que quedó en el paisaje y la que quedó en un candil de barro.",
@@ -233,8 +233,8 @@ export const andalusiCopy: Record<Lang, AndalusiCopy> = {
 		metaTitle: "Andalusi olive oil: words, irrigation and light | AOVE & Co",
 		metaDescription:
 			"Aceite, aceituna, almazara and candil come from Andalusi Arabic. A walk through the lexicon, Valencia's irrigation landscape and the oil lamps of al-Andalus.",
-		eyebrow: "Publications · Story",
-		badge: "Local story · Words, huerta and light",
+		eyebrow: "Publications · History",
+		badge: "History · Words, huerta and light",
 		h1Lead: "Andalusi olive oil:",
 		h1Highlight: "words, irrigation and light.",
 		lead: "Every time you say aceite or aceituna you are speaking Andalusi Arabic without knowing it. And every time you look at a huerta irrigation channel in Valencia you are looking at an Andalusi machine still working. This is the story of that heritage: what stayed in the words, what stayed in the landscape and what stayed in a clay oil lamp.",

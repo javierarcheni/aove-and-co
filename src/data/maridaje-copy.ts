@@ -101,8 +101,8 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		metaTitle: "Maridar AOVE por variedad: busca tu plato | AOVE & Co",
 		metaDescription:
 			"Guía práctica de maridaje de AOVE: busca tu plato y descubre si pide un aceite suave, medio o intenso, con el porqué y variedades típicas de cada perfil.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía práctica · Busca tu plato",
+		eyebrow: "Publicaciones · Cata y cocina",
+		badge: "Cata y cocina · Busca tu plato",
 		h1Lead: "Maridar con AOVE,",
 		h1Highlight: "sin mito.",
 		lead: "No hay un aceite perfecto para cada plato. Hay acuerdos mejores o peores según el peso del plato y lo que manda en boca. Esta guía se recorre en una sola dirección: tres preguntas para pesar el plato, tres bandas de intensidad para elegir el aceite y un buscador con más de treinta platos ya cruzados —con el porqué de cada cruce en palabras llanas—.",
@@ -425,8 +425,8 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		metaTitle: "Pairing EVOO by variety: find your dish | AOVE & Co",
 		metaDescription:
 			"A practical EVOO pairing guide: search your dish and see whether it asks for a soft, medium or intense oil, with the why and typical varieties for each profile.",
-		eyebrow: "Publications · Guide",
-		badge: "Practical guide · Find your dish",
+		eyebrow: "Publications · Tasting & kitchen",
+		badge: "Tasting & kitchen · Find your dish",
 		h1Lead: "Pairing EVOO,",
 		h1Highlight: "without myths.",
 		lead: "There is no perfect oil for every dish. There are better or worse matches depending on the weight of the dish and what leads on the palate. This guide runs in one direction: three questions to weigh the dish, three intensity bands to pick the oil, and a search tool with over thirty dishes already crossed — each crossing's why in plain words.",

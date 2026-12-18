@@ -55,8 +55,8 @@ export const pielCopy: Record<Lang, PielCopy> = {
 		metaTitle: "Aceite de oliva y piel: lo que dice la ciencia | AOVE & Co",
 		metaDescription:
 			"AOVE en la piel, sin humo: qué midió el ensayo clínico de 2025, por qué el uso continuado puede dañar la barrera y qué no promete ningún aceite.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Cosmética con evidencia",
+		eyebrow: "Publicaciones · Salud",
+		badge: "Salud · Cosmética con evidencia",
 		h1Lead: "Aceite de oliva y piel,",
 		h1Highlight: "sin humo.",
 		lead: "«Hidrata», «regenera», «natural, no puede hacer daño»: sobre el aceite en la piel se promete de todo. Esta guía separa lo que un ensayo clínico ha medido de lo que solo prometen las etiquetas, y pone el contrapeso que rara vez cuentan.",
@@ -272,8 +272,8 @@ export const pielCopy: Record<Lang, PielCopy> = {
 		metaTitle: "Olive oil and skin: what science says | AOVE & Co",
 		metaDescription:
 			"EVOO on skin, no hype: what the 2025 clinical trial measured, why daily use can damage the barrier, what a real olive cream contains and what no oil promises.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · Evidence-based cosmetics",
+		eyebrow: "Publications · Health",
+		badge: "Health · Evidence-based cosmetics",
 		h1Lead: "Olive oil and skin,",
 		h1Highlight: "no hype.",
 		lead: "“Moisturises”, “regenerates”, “natural, so it cannot hurt”: everything is promised about oil on skin. This guide separates what a clinical trial has actually measured from label promises, and puts the counterweight most marketing omits.",

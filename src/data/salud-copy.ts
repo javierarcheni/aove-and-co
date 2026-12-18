@@ -73,8 +73,8 @@ export const saludCopy: Record<Lang, SaludCopy> = {
 		metaTitle: "AOVE y salud: lo que dice la ciencia | AOVE & Co",
 		metaDescription:
 			"Qué puede decirse del aceite de oliva virgen extra y la salud con respaldo real: declaraciones autorizadas, PREDIMED sin maquillaje y el papel de los fenoles.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Con fuentes",
+		eyebrow: "Publicaciones · Salud",
+		badge: "Salud · Con fuentes",
 		h1Lead: "AOVE y salud:",
 		h1Highlight: "lo que dice la ciencia.",
 		lead: "Del aceite se promete de todo. Esta guía separa lo que tiene declaración autorizada, lo que muestran los grandes estudios y lo que nadie puede prometer de una botella, con las fuentes por delante.",
@@ -251,8 +251,8 @@ export const saludCopy: Record<Lang, SaludCopy> = {
 		metaTitle: "EVOO and health: what science says | AOVE & Co",
 		metaDescription:
 			"What can be said about extra virgin olive oil and health with real backing: authorised claims, PREDIMED without makeup and the role of phenols.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · With sources",
+		eyebrow: "Publications · Health",
+		badge: "Health · With sources",
 		h1Lead: "EVOO and health:",
 		h1Highlight: "what science says.",
 		lead: "Olive oil gets promised everything. This guide separates what carries an authorised claim, what the big studies show and what no bottle can promise — sources first.",

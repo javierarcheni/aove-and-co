@@ -64,8 +64,8 @@ export const esmorzarCopy: Record<Lang, EsmorzarCopy> = {
 		metaTitle: "Esmorzar valenciano con AOVE | AOVE & Co",
 		metaDescription:
 			"El esmorzar valenciano contado desde el aceite: ritual, 6 bocadillos clásicos con su AOVE y 3 propuestas nuevas con variedades valencianas.",
-		eyebrow: "Publicaciones · Valencia",
-		badge: "Historia local · De bar en bar",
+		eyebrow: "Publicaciones · Cata y cocina",
+		badge: "Cata y cocina · De bar en bar",
 		h1Lead: "Esmorzar valenciano,",
 		h1Highlight: "el bocadillo manda.",
 		lead: "A media mañana Valencia no almuerza: esmorza. Bocadillo grande, pan de verdad, cacaus y cremaet. Esta historia cuenta ese ritual desde el aceite: qué AOVE pide cada bocata clásico y tres propuestas nuevas para pedir en tu bar.",
@@ -233,8 +233,8 @@ export const esmorzarCopy: Record<Lang, EsmorzarCopy> = {
 		metaTitle: "Valencian esmorzar with EVOO | AOVE & Co",
 		metaDescription:
 			"The Valencian mid-morning feast through oil: the ritual, 6 classic bocadillos with their EVOO, and 3 new ideas with Valencian varieties.",
-		eyebrow: "Publications · Valencia",
-		badge: "Local story · From bar to bar",
+		eyebrow: "Publications · Tasting & kitchen",
+		badge: "Tasting & kitchen · From bar to bar",
 		h1Lead: "Valencian esmorzar:",
 		h1Highlight: "the bocadillo rules.",
 		lead: "Mid-morning, Valencia doesn't have lunch: it esmorza. A big bocadillo, real bread, peanuts and cremaet. This story tells that ritual through oil: which EVOO each classic asks for, and three new ideas to order at your bar.",

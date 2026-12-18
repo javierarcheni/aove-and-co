@@ -78,8 +78,8 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 		metaTitle: "Qué dice la etiqueta del aceite de oliva | AOVE & Co",
 		metaDescription:
 			"Virgen extra, virgen, prensado en frío, primera presión y extracción en frío: qué significan de verdad, qué es mito y qué mirar en 10 segundos para elegir bien.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Sin tecnicismos",
+		eyebrow: "Publicaciones · Estándares",
+		badge: "Estándares · Sin tecnicismos",
 		h1Lead: "La etiqueta del aceite,",
 		h1Highlight: "sin mitos.",
 		lead: "Virgen extra, primera presión, prensado en frío, suave, intenso… La etiqueta del aceite parece clara hasta que intentas comparar dos botellas. Esta guía traduce esas palabras a lo que pasa de verdad en la almazara.",
@@ -239,8 +239,8 @@ export const etiquetasCopy: Record<Lang, EtiquetasCopy> = {
 		metaTitle: "What olive oil labels really mean | AOVE & Co",
 		metaDescription:
 			"Extra virgin, virgin, cold pressed, first press and cold extraction: what they really mean, what is myth, and what to check in 10 seconds.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide",
+		eyebrow: "Publications · Standards",
+		badge: "Standards",
 		h1Lead: "Olive oil labels,",
 		h1Highlight: "without the myths.",
 		lead: "Extra virgin, first press, cold pressed, mild, intense… Olive oil labels look clear until you compare two bottles. This guide translates those words into what really happens inside the mill.",

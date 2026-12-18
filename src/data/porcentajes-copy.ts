@@ -96,8 +96,8 @@ export const porcentajesCopy: Record<Lang, PorcentajesCopy> = {
 			"Porcentajes de la aceituna: grasa y rendimiento | AOVE & Co",
 		metaDescription:
 			"Qué significan el 22% de grasa, el 50% de humedad y el 19,5% de rendimiento industrial. Guía para entender los números del agricultor y la almazara.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Los números del patio",
+		eyebrow: "Publicaciones · Estándares",
+		badge: "Estándares · Los números del patio",
 		h1Lead: "Del 22% del agricultor",
 		h1Highlight: "al 19,5% de la almazara.",
 		lead: "Humedad, grasa, aceite húmedo y rendimiento industrial: cuatro números que se parecen, pero no significan lo mismo. Esta guía traduce el lenguaje del patio y de la báscula.",
@@ -381,8 +381,8 @@ export const porcentajesCopy: Record<Lang, PorcentajesCopy> = {
 			"Olive oil percentages: fat, moisture, yield | AOVE & Co",
 		metaDescription:
 			"What 22% fat, 50% moisture and 19.5% industrial yield mean. A guide to the numbers farmers and mills use.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · Yard numbers",
+		eyebrow: "Publications · Standards",
+		badge: "Standards · Yard numbers",
 		h1Lead: "From the farmer's 22%",
 		h1Highlight: "to the mill's 19.5%.",
 		lead: "Moisture, fat, wet oil and industrial yield: four numbers that look alike but do not mean the same. This guide translates the language of the yard and the weighbridge.",

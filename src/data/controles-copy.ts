@@ -78,8 +78,8 @@ export const controlesCopy: Record<Lang, ControlesCopy> = {
 		metaTitle: "Cómo controla la almazara la calidad del aceite | AOVE & Co",
 		metaDescription:
 			"Muestreo, humedad, grasa, acidez, peróxidos, absorbancia UV y cata: los controles básicos de almazara explicados en llano y cómo usarlos para elegir mejor.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Del laboratorio a tu cocina",
+		eyebrow: "Publicaciones · Estándares",
+		badge: "Estándares · Del laboratorio a tu cocina",
 		h1Lead: "Cómo sabe la almazara",
 		h1Highlight: "que tu aceite es bueno.",
 		lead: "Antes de que una botella diga “virgen extra”, la almazara ya ha pesado, olido, medido y anotado mucho. Esta guía traduce sus controles físicos y químicos a lenguaje de consumidor.",
@@ -266,8 +266,8 @@ export const controlesCopy: Record<Lang, ControlesCopy> = {
 		metaTitle: "How the mill checks olive oil quality | AOVE & Co",
 		metaDescription:
 			"Sampling, moisture, fat, acidity, peroxides, UV absorbance and tasting: basic mill controls explained in plain language and how to use them.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · From lab to kitchen",
+		eyebrow: "Publications · Standards",
+		badge: "Standards · From lab to kitchen",
 		h1Lead: "How the mill knows",
 		h1Highlight: "your oil is good.",
 		lead: "Long before a bottle says “extra virgin”, the mill has weighed, smelled, measured and written down a lot. This guide translates its physical and chemical checks into consumer language.",

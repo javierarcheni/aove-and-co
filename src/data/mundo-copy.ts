@@ -88,8 +88,8 @@ export const mundoCopy: Record<Lang, MundoCopy> = {
 		metaTitle: "El aceite español en el mundo | AOVE & Co",
 		metaDescription:
 			"Quién compra el AOVE español, la amenaza de EEUU, Túnez y la competencia, emergentes y el reto de la marca España. Con datos COI y MAPA 2024-2026.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Con datos 2024-2026",
+		eyebrow: "Publicaciones · Historia",
+		badge: "Historia · Con datos 2024-2026",
 		h1Lead: "El aceite español",
 		h1Highlight: "en el mundo.",
 		lead: "España produce 4 de cada 10 litros del planeta y exporta a 157 países, pero cobra menos por kilo que Italia y tiene su segundo mercado bajo amenaza. Esta guía pone números, nombres y amenazas sobre la mesa, con fuentes abiertas.",
@@ -302,8 +302,8 @@ export const mundoCopy: Record<Lang, MundoCopy> = {
 		metaTitle: "Spanish oil in the world | AOVE & Co",
 		metaDescription:
 			"Who buys Spanish EVOO, the US threat, Tunisia and rivals, emerging markets and the Marca España challenge. With 2024–2026 COI and MAPA data.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · With 2024–2026 data",
+		eyebrow: "Publications · History",
+		badge: "History · With 2024–2026 data",
 		h1Lead: "Spanish oil",
 		h1Highlight: "in the world.",
 		lead: "Spain makes 4 of every 10 litres on the planet and exports to 157 countries, yet earns less per kilo than Italy while its second market hangs in the balance. This guide lays out numbers, names and threats, with open sources.",

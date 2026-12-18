@@ -61,6 +61,32 @@ const contentItems = [
 	{ pageId: 'historiaMaquina' as const, title: copy.maquinaTitle },
 	{ pageId: 'historiaMundo' as const, title: copy.mundoTitle }
 ]
+const tarjetasConsulta = [
+	{ path: guidePath, cat: null, track: 'cta_historias_guia', titulo: copy.premiosTitle, texto: copy.premiosText },
+	{ path: valenciaPath, cat: null, track: 'cta_historias_valencia', titulo: copy.valenciaTitle, texto: copy.valenciaText },
+	{ path: variedadesPath, cat: null, track: 'cta_historias_variedades', titulo: copy.variedadesTitle, texto: copy.variedadesText }
+]
+const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
+const tarjetasGuias = [
+	{ path: etiquetasPath, cat: 'estandares', track: 'cta_historias_etiquetas', titulo: copy.etiquetasTitle, texto: copy.etiquetasText },
+	{ path: controlesPath, cat: 'estandares', track: 'cta_historias_controles', titulo: copy.controlesTitle, texto: copy.controlesText },
+	{ path: panelPath, cat: 'cata', track: 'cta_historias_panel', titulo: copy.panelTitle, texto: copy.panelText, destacada: true },
+	{ path: porcentajesPath, cat: 'estandares', track: 'cta_historias_porcentajes', titulo: copy.porcentajesTitle, texto: copy.porcentajesText },
+	{ path: maridajePath, cat: 'cata', track: 'cta_historias_maridaje', titulo: copy.maridajeTitle, texto: copy.maridajeText },
+	{ path: esmorzarPath, cat: 'cata', track: 'cta_historias_esmorzar', titulo: copy.esmorzarTitle, texto: copy.esmorzarText, destacada: true },
+	{ path: saludPath, cat: 'salud', track: 'cta_historias_salud', titulo: copy.saludTitle, texto: copy.saludText },
+	{ path: pielPath, cat: 'salud', track: 'cta_historias_piel', titulo: copy.pielTitle, texto: copy.pielText },
+	{ path: andalusiPath, cat: 'historia', track: 'cta_historias_andalusi', titulo: copy.andalusiTitle, texto: copy.andalusiText },
+	{ path: dopsPath, cat: 'estandares', track: 'cta_historias_dops', titulo: copy.dopsTitle, texto: copy.dopsText },
+	{ path: fritoPath, cat: 'cata', track: 'cta_historias_frito', titulo: copy.fritoTitle, texto: copy.fritoText },
+	{ path: romaPath, cat: 'historia', track: 'cta_historias_roma', titulo: copy.romaTitle, texto: copy.romaText },
+	{ path: maquinaPath, cat: 'historia', track: 'cta_historias_maquina', titulo: copy.maquinaTitle, texto: copy.maquinaText },
+	{ path: mundoPath, cat: 'historia', track: 'cta_historias_mundo', titulo: copy.mundoTitle, texto: copy.mundoText }
+]
+const pillActiva =
+	'rounded-full border border-brand-400 bg-brand-400 px-4 py-1.5 text-xs font-bold text-ink-950 transition'
+const pillInactiva =
+	'rounded-full border border-white/15 px-4 py-1.5 text-xs font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300'
 const site = Astro.site?.origin ?? 'https://aoveyco.com'
 
 const imagenes = {
@@ -225,314 +251,79 @@ const imagenes = {
 				<p class="mt-3 max-w-2xl text-sm leading-relaxed text-cream-300">
 					{copy.guidesText}
 				</p>
-				<div class="mt-5 grid gap-4 md:grid-cols-2">
+	<div class="mt-5 grid gap-4 md:grid-cols-2">
+				{tarjetasConsulta.map((tarjeta) => (
 					<a
-						href={guidePath}
-						data-track="cta_historias_guia"
+						href={tarjeta.path}
+						data-track={tarjeta.track}
 						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
 					>
 						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
+							{copy.herramientaLabel}
 						</p>
 						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.premiosTitle}
+							{tarjeta.titulo}
 						</h3>
 						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.premiosText}
+							{tarjeta.texto}
 						</p>
 						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
 							→
 						</span>
 					</a>
-					<a
-						href={valenciaPath}
-						data-track="cta_historias_valencia"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
+				))}
+			</div>
+
+			<div class="mt-8" x-data="{ cat: 'todo' }">
+				<div class="flex flex-wrap gap-2" role="group" aria-label={copy.categoriasLabel}>
+					<button
+						type="button"
+						@click="cat = 'todo'"
+						:class={`cat === 'todo' ? '${pillActiva}' : '${pillInactiva}'`}
 					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.valenciaTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.valenciaText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={variedadesPath}
-						data-track="cta_historias_variedades"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.variedadesTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.variedadesText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={etiquetasPath}
-						data-track="cta_historias_etiquetas"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.etiquetasTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.etiquetasText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={controlesPath}
-						data-track="cta_historias_controles"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.controlesTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.controlesText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={panelPath}
-						data-track="cta_historias_panel"
-						class="group rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/60"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.panelTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.panelText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={porcentajesPath}
-						data-track="cta_historias_porcentajes"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.porcentajesTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.porcentajesText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={maridajePath}
-						data-track="cta_historias_maridaje"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.maridajeTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.maridajeText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={esmorzarPath}
-						data-track="cta_historias_esmorzar"
-						class="group rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/60"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Historia local' : 'Local story'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.esmorzarTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.esmorzarText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={saludPath}
-						data-track="cta_historias_salud"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.saludTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.saludText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={pielPath}
-						data-track="cta_historias_piel"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.pielTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.pielText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={dopsPath}
-						data-track="cta_historias_dops"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía · Calidad diferenciada' : 'Guide · Protected quality'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.dopsTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.dopsText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={andalusiPath}
-						data-track="cta_historias_andalusi"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Historia local' : 'Local story'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.andalusiTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.andalusiText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={fritoPath}
-						data-track="cta_historias_frito"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.fritoTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.fritoText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={romaPath}
-						data-track="cta_historias_roma"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.romaTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.romaText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={maquinaPath}
-						data-track="cta_historias_maquina"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.maquinaTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.maquinaText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-					<a
-						href={mundoPath}
-						data-track="cta_historias_mundo"
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{lang === 'es' ? 'Guía' : 'Guide'}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{copy.mundoTitle}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{copy.mundoText}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
+						{copy.todoLabel}
+					</button>
+					{copy.categorias.map((c) => (
+						<button
+							type="button"
+							@click={`cat = '${c.id}'`}
+							:class={`cat === '${c.id}' ? '${pillActiva}' : '${pillInactiva}'`}
+						>
+							{c.nombre}
+						</button>
+					))}
 				</div>
+
+				<div class="mt-6 grid gap-4 md:grid-cols-2">
+					{tarjetasGuias.map((tarjeta) => (
+						<a
+							href={tarjeta.path}
+							data-track={tarjeta.track}
+							data-cat={tarjeta.cat}
+							x-show={`cat === 'todo' || cat === '${tarjeta.cat}'`}
+							class:list={[
+								'group rounded-3xl border p-6 transition hover:-translate-y-0.5',
+								tarjeta.destacada
+									? 'border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 hover:border-brand-400/60'
+									: 'border-white/10 bg-ink-800 hover:border-brand-400/40'
+							]}
+						>
+							<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
+								{nombreCat(tarjeta.cat)}
+							</p>
+							<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
+								{tarjeta.titulo}
+							</h3>
+							<p class="mt-2 text-sm leading-relaxed text-cream-300">
+								{tarjeta.texto}
+							</p>
+							<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
+								→
+							</span>
+						</a>
+					))}
+				</div>
+			</div>
 			</div>
 
 			<div

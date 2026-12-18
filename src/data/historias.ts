@@ -35,6 +35,10 @@ export const historiasHub: Record<
 		guidesEyebrow: string;
 		guidesTitle: string;
 		guidesText: string;
+		herramientaLabel: string;
+		todoLabel: string;
+		categoriasLabel: string;
+		categorias: { id: string; nombre: string }[];
 		premiosTitle: string;
 		premiosText: string;
 		variedadesTitle: string;
@@ -128,6 +132,15 @@ export const historiasHub: Record<
 		guideCta: "Explorar la guía de premios",
 		encuentrosCta: "Ver encuentros",
 		guidesEyebrow: "Guías",
+		herramientaLabel: "Herramienta",
+		todoLabel: "Todo",
+		categoriasLabel: "Filtrar por especialización",
+		categorias: [
+			{ id: "estandares", nombre: "Estándares" },
+			{ id: "cata", nombre: "Cata y cocina" },
+			{ id: "salud", nombre: "Salud" },
+			{ id: "historia", nombre: "Historia" }
+		],
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
 			"Recursos para consultar cuando quieras: premios, variedades, guías de cocina y laboratorio e historias locales.",
@@ -241,6 +254,15 @@ export const historiasHub: Record<
 		guideCta: "Explore the awards guide",
 		encuentrosCta: "See gatherings",
 		guidesEyebrow: "Guides",
+		herramientaLabel: "Tool",
+		todoLabel: "All",
+		categoriasLabel: "Filter by specialisation",
+		categorias: [
+			{ id: "estandares", nombre: "Standards" },
+			{ id: "cata", nombre: "Tasting & kitchen" },
+			{ id: "salud", nombre: "Health" },
+			{ id: "historia", nombre: "History" }
+		],
 		guidesTitle: "Keep learning",
 		guidesText:
 			"Resources to come back to: awards, varieties, kitchen and lab guides, and local stories.",

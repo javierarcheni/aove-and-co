@@ -72,8 +72,8 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 		metaTitle: "Freír con AOVE sin miedo | AOVE & Co",
 		metaDescription:
 			"El punto de humo no manda: datos abiertos sobre virgen extra en fritura, qué aceite usar para cada fritura y cómo reutilizarlo bien.",
-		eyebrow: "Publicaciones · Guía",
-		badge: "Guía divulgativa · Con datos abiertos",
+		eyebrow: "Publicaciones · Cata y cocina",
+		badge: "Cata y cocina · Con datos abiertos",
 		h1Lead: "Freír con AOVE,",
 		h1Highlight: "sin miedo.",
 		lead: "Dicen que el virgen extra no vale para freír porque humea antes. Los datos abiertos dicen otra cosa: humea antes y aun así se degrada menos. Esta guía traduce el laboratorio a tu sartén, con enlaces a los estudios.",
@@ -256,8 +256,8 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 		metaTitle: "Frying with EVOO without fear | AOVE & Co",
 		metaDescription:
 			"Smoke point doesn't rule: open data on extra virgin in the fryer, which oil for each fry and how to reuse it well.",
-		eyebrow: "Publications · Guide",
-		badge: "Plain-language guide · With open data",
+		eyebrow: "Publications · Tasting & kitchen",
+		badge: "Tasting & kitchen · With open data",
 		h1Lead: "Frying with EVOO,",
 		h1Highlight: "without fear.",
 		lead: "They say extra virgin is no good for frying because it smokes first. Open data says otherwise: it smokes first and still degrades less. This guide translates the lab to your pan, with links to the studies.",
