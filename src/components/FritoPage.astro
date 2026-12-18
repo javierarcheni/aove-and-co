@@ -18,7 +18,7 @@ const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB',
 	month: 'long',
 	year: 'numeric'
 })
-const updated = dateFormatter.format(new Date('2026-12-08T00:00:00'))
+const updated = dateFormatter.format(new Date('2026-12-18T00:00:00'))
 
 const jsonLd = {
 	'@context': 'https://schema.org',
@@ -29,7 +29,7 @@ const jsonLd = {
 			description: copy.metaDescription,
 			inLanguage: lang,
 			datePublished: '2026-12-08',
-			dateModified: '2026-12-08',
+			dateModified: '2026-12-18',
 			image: 'https://aoveyco.com/og-aove-co.jpg',
 			author: { '@type': 'Person', name: 'Javier Archeni' },
 			publisher: {
@@ -149,6 +149,26 @@ const jsonLd = {
 			</div>
 			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
 				{copy.cual.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.aire.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.aire.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.aire.intro}</p>
+			<div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+				{copy.aire.items.map((item, index) => (
+					<div class:list={['rounded-3xl border p-6 sm:p-7', index === 4 ? 'border-brand-400/40 bg-gradient-to-br from-ink-800 to-ink-950' : 'border-white/10 bg-ink-800/80']}>
+						<p class="font-display text-3xl font-bold text-brand-400/60">{String(index + 1).padStart(2, '0')}</p>
+						<h3 class="font-display mt-3 text-lg font-bold text-cream-50">{item.title}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.aire.callout}
 			</p>
 		</div>
 	</section>

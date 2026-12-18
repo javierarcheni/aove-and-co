@@ -26,26 +26,12 @@ export interface MaridajeCopy {
 		items: { title: string; text: string }[];
 		callout: string;
 	};
-	caminos: {
-		eyebrow: string;
-		title: string;
-		p1: string;
-		p2: string;
-		items: { title: string; text: string }[];
-		callout: string;
-	};
 	miniCata: {
 		eyebrow: string;
 		title: string;
 		intro: string;
 		steps: { title: string; text: string }[];
 		callout: string;
-	};
-	seguros: {
-		eyebrow: string;
-		title: string;
-		intro: string;
-		tips: { title: string; text: string }[];
 	};
 	preparacion: {
 		eyebrow: string;
@@ -112,17 +98,17 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		badge: "Guía práctica · Busca tu plato",
 		h1Lead: "Maridar con AOVE,",
 		h1Highlight: "sin mito.",
-		lead: "No hay un aceite perfecto para cada plato. Hay acuerdos mejores o peores según el peso del plato y lo que manda en boca. Abajo tienes un buscador con más de treinta platos ya cruzados con seis perfiles de aceite —y el porqué de cada cruce, en palabras llanas.",
+		lead: "No hay un aceite perfecto para cada plato. Hay acuerdos mejores o peores según el peso del plato y lo que manda en boca. Esta guía se recorre en una sola dirección: tres preguntas para pesar el plato, tres bandas de intensidad para elegir el aceite y un buscador con más de treinta platos ya cruzados —con el porqué de cada cruce en palabras llanas—.",
 		heroNote:
-			"Contenido divulgativo original de AOVE & Co. Sintetiza una matriz interna de referencia y la bibliografía citada al final; no reproduce sus tablas ni sus textos.",
+			"Guía divulgativa original de AOVE & Co, contrastada con la bibliografía citada al final. No reproduce textos ajenos.",
 		intro: [
-			"El aceite no es vino: no limpia la boca con acidez ni tanino, porque él es la grasa. Envuelve, suma picor y amargor, y se pierde con el calor fuerte. Por eso maridar con AOVE no va de “limpiar”, va de equilibrar peso, sumar aroma y no tapar el plato.",
-			"La buena noticia: con tres preguntas y una escala sencilla de intensidad aciertas casi siempre. Y cuando fallas, no pasa nada grave: el pan hace de goma de borrar, como decían los sumilleres de elBulli. La matriz de maridaje tiene más de cien cruces plato × perfil, con sus notas de preparación al lado; aquí los hemos destilado en patrones —peso, gusto que manda, preparación y calor— y en una selección de platos que puedas buscar en cocina. Los cruces valen igual para cocinar que para terminar en crudo: el calor doma el picor, no lo borra del plato."
+			"El aceite no es vino: no limpia la boca con acidez ni tanino, porque él es la grasa. Envuelve, suma picor y amargor, y se pierde con el calor fuerte. Por eso maridar con AOVE no va de “limpiar”, va de pesar: encontrar el aceite que acompaña sin tapar el plato.",
+			"Toda la guía cuelga de una regla: plato ligero, aceite delicado; plato contundente, aceite intenso; y en el medio, la preparación decide. Tres preguntas para pesar el plato, tres bandas para elegir el aceite, un buscador para tu plato de hoy y doce platos de aquí con su aceite. Y cuando fallas, no pasa nada: el pan hace de goma de borrar, como recordaba el sumiller de elBulli."
 		],
 		preguntas: {
 			eyebrow: "01 · Método",
 			title: "Tres preguntas antes de abrir la botella",
-			p1: "Los sumilleres serios puntúan primero el plato y luego buscan la bebida que encaje. En casa basta con responder esto en voz alta, en este orden.",
+			p1: "Antes de tocar la estantería, responde esto en voz alta, en este orden. Los sumilleres puntúan primero el plato y después buscan la bebida que encaje.",
 			p2: "Si el plato falla en la primera pregunta, el aroma no lo salva. El orden importa.",
 			items: [
 				{
@@ -134,17 +120,17 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 					text: "¿Grasa (torrezno, queso, mayonesa)? ¿Ácido (tomate, vinagre, escabeche)? ¿Amargo (alcachofa, endibia, cacao)? ¿Dulce (cebolla asada, boniato, miel)? El gusto dominante manda sobre el ingrediente principal."
 				},
 				{
-					title: "¿Qué puente aromático buscas?",
-					text: "¿Afinidad (verde con verde: alcachofa con aceite de hierba fresca) o contraste (grasa con picor que despierta: panceta con picual temprano)? Elige uno, no los dos a la vez."
+					title: "¿Afinidad o contraste?",
+					text: "La afinidad suma lo parecido: verde con verde, alcachofa con aceite de hierba. El contraste opone: picor que corta la grasa de un torrezno. Afinidad es la vía segura; contraste, la memorable. Una sola por plato: si dudas, afinidad."
 				}
 			],
-			callout: "Peso, gusto que manda y un solo puente. En ese orden."
+			callout: "Peso, gusto que manda y un solo puente. Todo lo que sigue es este método aplicado."
 		},
 		intensidad: {
 			eyebrow: "02 · Intensidad",
-			title: "Delicado, medio o intenso: elige por peso",
+			title: "Delicado, medio o intenso: la respuesta al peso",
 			p1: "Piensa en frutado, amargor y picor juntos —y en la astringencia, esa sequedad leve que en los delicados casi no aparece—. Un delicado acaricia; un intenso deja huella en garganta. La cosecha y el verde del fruto mueven mucho la aguja dentro de la misma variedad.",
-			p2: "Ejemplos orientativos de tus fichas de variedades (cambian con cosecha y almazara, no son nota de cata). Huele la botella antes de decidir: el aroma ya dice el perfil.",
+			p2: "Los ejemplos son orientativos: la misma variedad cambia con la cosecha y la almazara. Huele la botella antes de decidir; el aroma ya dice el perfil.",
 			items: [
 				{
 					title: "Delicado",
@@ -161,27 +147,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			],
 			callout: "Plato ligero, aceite delicado. Plato potente, aceite intenso. Lo de en medio, casi todo lo perdona."
 		},
-		caminos: {
-			eyebrow: "03 · Caminos",
-			title: "Afinidad o contraste: dos formas de acertar",
-			p1: "La afinidad suma lo parecido con lo parecido y es la vía segura. El contraste opone y dinamiza: más riesgo, pero cuando sale bien es memorable. No intentes las dos cosas en el mismo plato.",
-			p2: "Con aceite, la afinidad suele ir por familia verde (hierba, hoja, tomate, almendra) y el contraste por picor que corta grasa o dulzor que calma amargor.",
-			items: [
-				{
-					title: "Afinidad (segura)",
-					text: "Alcachofa con hojiblanca verde; ensalada de tomate con manzanilla; pescado a la brasa con empeltre suave; pan de pueblo con arbequina fresca."
-				},
-				{
-					title: "Contraste (memorable)",
-					text: "Panceta o torrezno con picual temprano que pica y corta la sensación grasa; lenteja terrosa con cornicabra que levanta; una carne blanca muy suave con un intenso redondo muy fresco que la despierta."
-				}
-			],
-			callout: "Si dudas, afinidad. Si quieres sorprender, un solo contraste."
-		},
 		miniCata: {
-			eyebrow: "Cómo practicarlo",
-			title: "Tu mini-cata en casa: mismo plato, dos aceites",
-			intro: "Comparar enseña más que leer diez tablas. Prueba esto una vez y te queda el método para siempre:",
+			eyebrow: "Para acabarlo de aprender",
+			title: "Mismo plato, dos aceites: la prueba que lo enseña todo",
+			intro: "Comparar enseña más que leer. Hazlo una vez y el método se te queda para siempre:",
 			steps: [
 				{
 					title: "Un plato, dos aceites",
@@ -196,44 +165,13 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 					text: "Repite otro día en caliente (misma verdura salteada) o con queso. Verás cómo el calor rebaja el picor y el intenso se vuelve más amable."
 				}
 			],
-			callout: "Comparar es el truco: sin prueba A/B no hay maridaje, solo costumbre."
-		},
-		seguros: {
-			eyebrow: "Para empezar",
-			title: "Seis acuerdos que casi nunca fallan",
-			intro: "Punto de partida, no ley. Si te gusta otro, manda tu gusto:",
-			tips: [
-				{
-					title: "Pan y tomate",
-					text: "Manzanilla o hojiblanca media: suma frescura sin tapar."
-				},
-				{
-					title: "Ensalada verde",
-					text: "Arbequina delicada en crudo; el intenso la amarga."
-				},
-				{
-					title: "Pescado blanco o brasa suave",
-					text: "Empeltre o blanqueta: acompaña sin imponerse."
-				},
-				{
-					title: "Alcachofa o verdura amarga",
-					text: "Hojiblanca verde por afinidad; el mito del “enemigo” no se sostiene."
-				},
-				{
-					title: "Guiso, lenteja o brasa",
-					text: "Picual o cornicabra: aguantan peso y suman picor limpio."
-				},
-				{
-					title: "Queso curado duro",
-					text: "Picudo o cornicabra intensa: pulso de igual a igual. El azul, en cambio, se ablanda con un ligero dulce."
-				}
-			]
+			callout: "Sin prueba A/B no hay maridaje: solo costumbre."
 		},
 		preparacion: {
-			eyebrow: "Leer la matriz",
+			eyebrow: "03 · El matiz",
 			title: "La preparación manda tanto como el plato",
 			intro:
-				"El mismo ingrediente cambia de aceite según cómo lo cocines. Cuatro reglas cortas que ordenan casi todos los cruces de abajo:",
+				"El mismo ingrediente cambia de aceite según cómo lo cocines. Cuatro reglas cortas que ordenan casi todos los cruces del buscador:",
 			items: [
 				{
 					title: "Plancha sencilla, amargor bajo",
@@ -255,10 +193,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			callout: "Primero la preparación —plancha, cazuela, crudo—, luego el ingrediente. Ahí se decide el aceite."
 		},
 		buscador: {
-			eyebrow: "Buscador de platos",
+			eyebrow: "04 · Buscador de platos",
 			title: "¿Qué le echas a este plato?",
 			intro:
-				"Escribe un plato o elige un grupo. Cada ficha dice qué perfiles de aceite le van, el porqué en una frase y dónde mirar una variedad típica. Son orientaciones de cocina y de acabado en crudo, no leyes.",
+				"Escribe un plato o elige un grupo. Cada ficha dice qué perfiles de aceite le van, el porqué en una frase y variedades típicas donde mirar. Orientación de cocina y de acabado en crudo, no leyes.",
 			searchLabel: "Busca un plato",
 			searchPlaceholder: "Prueba: alcachofa, paella, risotto…",
 			allGroups: "Todos los grupos",
@@ -271,18 +209,18 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			reset: "Limpiar",
 			countOf: "de",
 			dishes: "platos",
-			note: "Si un plato admite dos o tres perfiles, no es indecisión: es que el aceite de cocina y el del acabado en crudo pueden ser distintos, o que la preparación cambia el cruce. Cocina con el más amable de la lista y termina, si quieres, con el intenso. Todos los cruces valen para cocinar y para el crudo.",
-			profilesTitle: "Los seis perfiles, en tu escala de siempre",
+			note: "Si un plato admite dos o tres perfiles, no es indecisión: el aceite de cocina y el del acabado pueden ser distintos, o la preparación cambia el cruce. Cocina con el más amable de la lista y termina, si quieres, con el intenso.",
+			profilesTitle: "Los seis perfiles, en tres bandas",
 			profilesIntro:
-				"La matriz trabaja con seis perfiles según frutado, amargo y picante —con la astringencia asomando en los medios—. Tú los lees mejor en tres bandas: suave + ligero = delicado; medio amable + medio con carácter = medio; intenso redondo + intenso picante = intenso. La cosecha mueve cada variedad dentro de su banda, y el aroma de la botella te adelanta el perfil antes de catarlo.",
+				"El buscador trabaja con seis perfiles según frutado, amargo y picante. Se leen en tres bandas: suave + ligero = delicado; medio amable + medio con carácter = medio; intenso redondo + intenso picante = intenso. La cosecha mueve cada variedad dentro de su banda, y el aroma de la botella te adelanta el perfil antes de catarlo.",
 			typicalVar: "Variedades típicas",
 			aromas: "Huele a",
 			callout: "Busca el plato que vas a cocinar hoy. Empieza por ahí, no por la estantería."
 		},
 		platos: {
-			eyebrow: "España en 12 bocados",
+			eyebrow: "05 · España en 12 bocados",
 			title: "Platos con nombre y su aceite",
-			intro: "El método aplicado a la cocina de aquí. Orientativo: manda tu cosecha, tu casa y tu gusto.",
+			intro: "El método aplicado a la cocina de aquí. Manda tu cosecha, tu casa y tu gusto.",
 			items: [
 				{
 					title: "Gazpacho y salmorejo",
@@ -306,7 +244,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 				},
 				{
 					title: "Fabada asturiana",
-					text: "Para cocinar, medio amable o con carácter (así lo cruza la matriz); un chorro de cornicabra intensa en crudo al servir, si te gusta el pulso."
+					text: "Para cocinar, medio amable o con carácter; un chorro de cornicabra intensa en crudo al servir, si te gusta el pulso."
 				},
 				{
 					title: "Bacalao al pil-pil",
@@ -322,7 +260,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 				},
 				{
 					title: "Queso manchego curado",
-					text: "Picudo o cornicabra intensa: pulso de igual a igual."
+					text: "Picudo o cornicabra intensa: pulso de igual a igual. El azul, en cambio, se ablanda con un ligero dulce."
 				},
 				{
 					title: "Escalivada con romesco",
@@ -338,6 +276,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		faqTitle: "Preguntas frecuentes",
 		faq: [
 			{
+				q: "¿Por dónde empiezo si no quiero leer mucho?",
+				a: "Con las tres bandas: delicado para platos ligeros, intenso para contundentes, medio para el resto. Y con el buscador: escribe tu plato de hoy y lee el porqué del cruce."
+			},
+			{
 				q: "¿El mejor aceite para maridar es el más caro o premiado?",
 				a: "No. Un aceite delicado bien fresco luce más en pescado que un intenso premiado que lo tapa. El premio habla de calidad en su categoría, no de que valga para todo."
 			},
@@ -351,19 +293,11 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			},
 			{
 				q: "¿Hay platos enemigos del AOVE?",
-				a: "Como con el vino: alcachofa, huevo o vinagre se daban por imposibles y combinan bien si ajustas intensidad. Prueba en pequeño antes de descartar."
+				a: "Alcachofa, huevo o vinagre se daban por imposibles y combinan bien si ajustas intensidad. Prueba en pequeño antes de descartar."
 			},
 			{
 				q: "¿Verde significa mejor para maridar?",
-				a: "Verde significa más intenso (más amargo y picante). Mejor para platos potentes; peor para platos delicados. Madurez del fruto y gusto del plato van de la mano."
-			},
-			{
-				q: "¿De dónde salen los cruces del buscador?",
-				a: "De una matriz interna de referencia con más de cien combinaciones de plato y perfil de aceite, cruzada con sus notas narrativas de preparación. No la volcamos tal cual: consolidamos platos equivalentes, los reordenamos por peso, gusto que manda y preparación, y explicamos cada acuerdo con nuestras palabras. Donde tabla y narrativa matizaban distinto, hemos dejado la cautela de la preparación (nada de amargos altos en una plancha sencilla). Los perfiles son descriptores sensoriales orientativos, no notas de cata de una marca concreta."
-			},
-			{
-				q: "¿Esta guía copia el libro de maridaje de vinos?",
-				a: "No. Toma prestadas sus ideas (comparar, peso e intensidad, afinidad y contraste, poner a la persona primero) y las reescribe para el aceite con ejemplos por variedad. Para el detalle del vino, te remitimos al libro."
+				a: "Verde significa más intenso (más amargo y picante). Mejor para platos potentes; peor para platos delicados. Madurez del fruto y peso del plato van de la mano."
 			}
 		],
 		ctaTitle: "Sigue probando",
@@ -375,18 +309,18 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		methodEyebrow: "Método y fuentes",
 		methodTitle: "Cómo se ha hecho esta guía",
 		methodItems: [
-			"Síntesis divulgativa original: no reproduce frases del libro ni vuelca las tablas de la matriz, solo adapta sus ideas y cruces al aceite con palabras llanas.",
-			"Marco del libro: comparar para decidir, relativizar según persona y momento, jerarquía de peso y gusto, afinidad y contraste, y la intensidad del plato como límite.",
-			"Buscador construido desde una matriz interna de más de cien cruces plato × perfil, cruzada con notas narrativas de preparación: se han consolidado platos repetidos —un solo canelón/lasaña vale por seis—, se explicita el porqué de cada acuerdo y se refina por preparación cuando la tabla era demasiado ancha (patata, cordero, quesos, yogur).",
-			"Seis perfiles (frutado, amargo y picante bajos/medios/altos) leídos en tres bandas —delicado, medio, intenso— para que encajen con la escala de la guía; cada cosecha y almazara mueve el perfil dentro de la misma variedad.",
-			"Ejemplos de variedades a partir de los perfiles orientativos de tus fichas (fuente secundaria) y la estabilidad como pista de carácter, no como nota de cata.",
-			"Esta página es independiente y no sustituye una cata profesional."
+			"Síntesis divulgativa original de AOVE & Co, escrita en palabras propias; no reproduce textos ajenos.",
+			"Marco conceptual del libro de Centelles (2016): comparar para decidir, jerarquía de peso y gusto, afinidad y contraste, y la intensidad del plato como límite.",
+			"Buscador de 36 platos consolidados por equivalencia y ordenados por peso, gusto que manda y preparación; cada acuerdo lleva su porqué en una frase.",
+			"Seis perfiles (frutado, amargo y picante bajos, medios o altos) leídos en tres bandas —delicado, medio, intenso—; cada cosecha y almazara mueve el perfil dentro de la misma variedad.",
+			"Variedades citadas como ejemplos orientativos, no como notas de cata de una marca concreta.",
+			"Página independiente, sin patrocinio; no sustituye una cata profesional."
 		],
 		sourcesTitle: "Bibliografía esencial",
 		sourceBook:
 			"Centelles, F. (2016). ¿Qué vino con este pato? Planeta Gastro.",
 		sourceNote:
-			"Guía original de AOVE & Co. Para el detalle de teorías, autores y maridajes de vino, consulta el libro en tu biblioteca. Los cruces del buscador provienen de una matriz interna de referencia y sus notas narrativas, resumidos y reescritos aquí.",
+			"Guía original de AOVE & Co. Para teorías, autores y maridajes de vino en detalle, consulta el libro en tu biblioteca.",
 		updated: "Última actualización",
 		breadcrumbHome: "Inicio",
 		breadcrumbHistorias: "Publicaciones",
@@ -400,17 +334,17 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		badge: "Practical guide · Find your dish",
 		h1Lead: "Pairing EVOO,",
 		h1Highlight: "without myths.",
-		lead: "There is no perfect oil for every dish. There are better or worse matches depending on the weight of the dish and what leads on the palate. Below is a search tool with more than thirty dishes already crossed with six oil profiles — and the why behind each crossing, in plain words.",
+		lead: "There is no perfect oil for every dish. There are better or worse matches depending on the weight of the dish and what leads on the palate. This guide runs in one direction: three questions to weigh the dish, three intensity bands to pick the oil, and a search tool with over thirty dishes already crossed — each crossing's why in plain words.",
 		heroNote:
-			"An original AOVE & Co explainer. It synthesises an internal reference matrix and the literature quoted below; it reproduces neither their tables nor their texts.",
+			"An original AOVE & Co explainer, checked against the bibliography quoted below. It reproduces no borrowed texts.",
 		intro: [
-			"Oil is not wine: it does not clean the palate with acidity or tannin, because it is the fat. It coats, adds bitterness and pungency, and fades with strong heat. So pairing EVOO is not about “cleaning”; it is about balancing weight, adding aroma and not covering the dish.",
-			"The good news: three questions and a simple intensity scale get you almost all the way there. And when you miss, nothing dramatic happens: bread works as an eraser, as the elBulli sommeliers used to say. The pairing matrix holds over a hundred dish × profile crossings, with preparation notes alongside; here we have distilled them into patterns — weight, leading taste, preparation and heat — and a selection of dishes you can search while cooking. The crossings hold for cooking and for finishing raw alike: heat tames pungency, it does not erase it from the dish."
+			"Oil is not wine: it does not clean the palate with acidity or tannin, because it is the fat. It coats, adds bitterness and pungency, and fades with strong heat. So pairing EVOO is not about “cleaning”; it is about weighing: finding the oil that accompanies without covering the dish.",
+			"Everything here hangs on one rule: light dish, delicate oil; hearty dish, intense oil; and in between, preparation decides. Three questions to weigh the dish, three bands to pick the oil, a finder for today's dish and twelve dishes from here with their oil. And when you miss, nothing happens: bread works as an eraser, as the elBulli sommelier used to say."
 		],
 		preguntas: {
 			eyebrow: "01 · Method",
 			title: "Three questions before opening the bottle",
-			p1: "Serious sommeliers score the dish first, then look for the drink that fits. At home, answering this out loud, in this order, is enough.",
+			p1: "Before touching the shelf, answer this out loud, in this order. Sommeliers score the dish first and only then look for the drink that fits.",
 			p2: "If the dish fails the first question, aroma will not save it. Order matters.",
 			items: [
 				{
@@ -422,17 +356,17 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 					text: "Fat (pork belly, cheese, mayonnaise)? Acid (tomato, vinegar, pickle)? Bitter (artichoke, endive, cocoa)? Sweet (roast onion, sweet potato, honey)? The dominant taste beats the main ingredient."
 				},
 				{
-					title: "Which aromatic bridge?",
-					text: "Affinity (green with green: artichoke with grassy oil) or contrast (fat cut by pungency: pork belly with early picual)? Pick one, not both."
+					title: "Affinity or contrast?",
+					text: "Affinity adds like to like: green with green, artichoke with grassy oil. Contrast opposes: pungency cutting the fat of pork belly. Affinity is the safe road; contrast, the memorable one. One per dish: when in doubt, affinity."
 				}
 			],
-			callout: "Weight, leading taste, one bridge. In that order."
+			callout: "Weight, leading taste, one bridge. Everything that follows is this method applied."
 		},
 		intensidad: {
 			eyebrow: "02 · Intensity",
-			title: "Delicate, medium or intense: choose by weight",
+			title: "Delicate, medium or intense: the answer to weight",
 			p1: "Think fruitiness, bitterness and pungency together — and astringency, that light dryness that barely appears in delicate oils. A delicate oil caresses; an intense one leaves a mark on the throat. Harvest and green ripeness shift a lot within the same variety.",
-			p2: "Indicative examples from your variety profiles (they change with harvest and mill; not tasting notes). Smell the bottle before deciding: the aroma already tells you the profile.",
+			p2: "The examples are indicative: the same variety changes with harvest and mill. Smell the bottle before deciding; the aroma already tells you the profile.",
 			items: [
 				{
 					title: "Delicate",
@@ -449,27 +383,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			],
 			callout: "Light dish, delicate oil. Hearty dish, intense oil. Everything in between forgives almost anything."
 		},
-		caminos: {
-			eyebrow: "03 · Paths",
-			title: "Affinity or contrast: two ways to get it right",
-			p1: "Affinity pairs like with like and is the safe road. Contrast opposes and lifts: riskier, but memorable when it lands. Do not try both in the same dish.",
-			p2: "With oil, affinity usually runs on green family (grass, leaf, tomato, almond) and contrast on pungency cutting fat or sweetness calming bitterness.",
-			items: [
-				{
-					title: "Affinity (safe)",
-					text: "Artichoke with green hojiblanca; tomato salad with manzanilla; grilled fish with mild empeltre; country bread with fresh arbequina."
-				},
-				{
-					title: "Contrast (memorable)",
-					text: "Pork belly with early picual that stings and cuts the fat; earthy lentils with cornicabra; a very mild white meat with a very fresh round intense that wakes it up."
-				}
-			],
-			callout: "When in doubt, affinity. To surprise, one contrast only."
-		},
 		miniCata: {
-			eyebrow: "How to practise",
-			title: "Your mini-tasting at home: same dish, two oils",
-			intro: "Comparing teaches more than ten tables. Try this once and the method stays with you:",
+			eyebrow: "To finish learning it",
+			title: "Same dish, two oils: the test that teaches everything",
+			intro: "Comparing teaches more than reading. Do it once and the method stays with you for good:",
 			steps: [
 				{
 					title: "One dish, two oils",
@@ -484,44 +401,13 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 					text: "Repeat another day with heat (same greens sautéed) or with cheese. You will see how heat tames pungency and the intense oil turns friendlier."
 				}
 			],
-			callout: "Comparing is the trick: with no A/B test there is no pairing, only habit."
-		},
-		seguros: {
-			eyebrow: "To start",
-			title: "Six matches that rarely miss",
-			intro: "A starting point, not a law. If you like another, your taste wins:",
-			tips: [
-				{
-					title: "Bread and tomato",
-					text: "Medium manzanilla or hojiblanca: adds freshness without covering."
-				},
-				{
-					title: "Green salad",
-					text: "Delicate arbequina raw; an intense oil turns it bitter."
-				},
-				{
-					title: "White fish or gentle grill",
-					text: "Empeltre or blanqueta: accompanies without imposing."
-				},
-				{
-					title: "Artichoke or bitter greens",
-					text: "Green hojiblanca for affinity; the “enemy” myth does not hold."
-				},
-				{
-					title: "Stew, lentils or grill",
-					text: "Picual or cornicabra: hold weight and add clean pungency."
-				},
-				{
-					title: "Hard aged cheese",
-					text: "Intense picudo or cornicabra: meets it as an equal. Blue cheese, instead, softens with a light sweet oil."
-				}
-			]
+			callout: "With no A/B test there is no pairing: only habit."
 		},
 		preparacion: {
-			eyebrow: "Reading the matrix",
+			eyebrow: "03 · The nuance",
 			title: "Preparation matters as much as the dish",
 			intro:
-				"The same ingredient changes oil depending on how you cook it. Four short rules that order almost every crossing below:",
+				"The same ingredient changes oil depending on how you cook it. Four short rules that order almost every crossing in the finder:",
 			items: [
 				{
 					title: "Simple grill, low bitterness",
@@ -543,10 +429,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			callout: "Preparation first — grill, casserole, raw — then the ingredient. That is where the oil is decided."
 		},
 		buscador: {
-			eyebrow: "Dish finder",
+			eyebrow: "04 · Dish finder",
 			title: "What goes on this dish?",
 			intro:
-				"Type a dish or pick a group. Each entry says which oil profiles suit it, the why in one sentence, and where to look for a typical variety. These are cooking and raw-finishing hints, not laws.",
+				"Type a dish or pick a group. Each entry says which oil profiles suit it, the why in one sentence, and typical varieties to look for. Cooking and raw-finishing hints, not laws.",
 			searchLabel: "Search a dish",
 			searchPlaceholder: "Try: artichoke, paella, risotto…",
 			allGroups: "All groups",
@@ -559,18 +445,18 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			reset: "Clear",
 			countOf: "of",
 			dishes: "dishes",
-			note: "If a dish allows two or three profiles, it is not indecision: the cooking oil and the raw finishing oil may differ, or preparation changes the crossing. Cook with the gentlest on the list and finish, if you like, with the intense one. Every crossing holds for cooking and for raw use.",
-			profilesTitle: "The six profiles, in your usual scale",
+			note: "If a dish allows two or three profiles, it is not indecision: the cooking oil and the raw finishing oil may differ, or preparation changes the crossing. Cook with the gentlest on the list and finish, if you like, with the intense one.",
+			profilesTitle: "The six profiles, in three bands",
 			profilesIntro:
-				"The matrix works with six profiles by fruitiness, bitterness and pungency — with astringency showing in the mediums. You read them better in three bands: soft + light = delicate; gentle medium + medium with character = medium; round intense + pungent intense = intense. The harvest moves each variety within its band, and the bottle's aroma tells you the profile before you taste it.",
+				"The finder works with six profiles by fruitiness, bitterness and pungency. You read them in three bands: soft + light = delicate; gentle medium + medium with character = medium; round intense + pungent intense = intense. The harvest moves each variety within its band, and the bottle's aroma tells you the profile before you taste it.",
 			typicalVar: "Typical varieties",
 			aromas: "Smells of",
 			callout: "Search for the dish you are cooking today. Start there, not at the shelf."
 		},
 		platos: {
-			eyebrow: "Spain in 12 bites",
+			eyebrow: "05 · Spain in 12 bites",
 			title: "Named dishes and their oil",
-			intro: "The method applied to cooking from here. Indicative: your harvest, your kitchen and your taste rule.",
+			intro: "The method applied to cooking from here. Your harvest, your kitchen and your taste rule.",
 			items: [
 				{
 					title: "Gazpacho and salmorejo",
@@ -594,7 +480,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 				},
 				{
 					title: "Asturian fabada",
-					text: "For cooking, gentle medium or with character (as the matrix crosses it); a drizzle of intense cornicabra raw at serving, if you like backbone."
+					text: "For cooking, gentle medium or with character; a drizzle of intense cornicabra raw at serving, if you like backbone."
 				},
 				{
 					title: "Pil-pil cod",
@@ -610,7 +496,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 				},
 				{
 					title: "Aged Manchego",
-					text: "Intense picudo or cornicabra: meets it as an equal."
+					text: "Intense picudo or cornicabra: meets it as an equal. Blue cheese, instead, softens with a light sweet oil."
 				},
 				{
 					title: "Escalivada with romesco",
@@ -626,6 +512,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		faqTitle: "Frequently asked questions",
 		faq: [
 			{
+				q: "Where do I start if I don't want to read much?",
+				a: "With the three bands: delicate for light dishes, intense for hearty ones, medium for the rest. And with the finder: type today's dish and read the why of the crossing."
+			},
+			{
 				q: "Is the best pairing oil the priciest or most awarded?",
 				a: "No. A fresh delicate oil shines more on fish than an awarded intense oil that covers it. Awards speak of quality in a category, not of fitting everything."
 			},
@@ -639,19 +529,11 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			},
 			{
 				q: "Are there enemy dishes for EVOO?",
-				a: "As with wine: artichoke, egg or vinegar were called impossible and pair well if you tune intensity. Try small before ruling out."
+				a: "Artichoke, egg or vinegar were called impossible and pair well if you tune intensity. Try small before ruling out."
 			},
 			{
 				q: "Does green mean better for pairing?",
-				a: "Green means more intense (more bitter and pungent). Better for hearty dishes; worse for delicate ones. Fruit ripeness and dish taste go hand in hand."
-			},
-			{
-				q: "Where do the finder's crossings come from?",
-				a: "From an internal reference matrix with over a hundred dish-and-profile combinations, crossed with its narrative preparation notes. We do not pour it out as-is: we merged equivalent dishes, reordered them by weight, leading taste and preparation, and explain each match in our own words. Where table and narrative nuanced differently, we kept the preparation caution (no high bitterness on a simple grill). Profiles are indicative sensory descriptors, not tasting notes for a specific brand."
-			},
-			{
-				q: "Does this guide copy the wine-pairing book?",
-				a: "No. It borrows its ideas (compare, weight and intensity, affinity and contrast, person first) and rewrites them for oil with variety examples. For wine detail, we point you to the book."
+				a: "Green means more intense (more bitter and pungent). Better for hearty dishes; worse for delicate ones. Fruit ripeness and dish weight go hand in hand."
 			}
 		],
 		ctaTitle: "Keep tasting",
@@ -663,18 +545,18 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		methodEyebrow: "Method and sources",
 		methodTitle: "How this guide was made",
 		methodItems: [
-			"Original plain-language synthesis: it does not reproduce sentences from the book or pour out the matrix tables, only adapts their ideas and crossings to oil.",
-			"Book framework: compare to decide, relativise by person and moment, hierarchy of weight and taste, affinity and contrast, and dish intensity as the limit.",
-			"Finder built from an internal matrix of over a hundred dish × profile crossings crossed with its narrative preparation notes: repeated dishes were merged — one lasagne/cannelloni entry stands for six —, the why behind each match is spelled out, and entries are refined by preparation where the table was too broad (potato, lamb, cheeses, yoghurt).",
-			"Six profiles (low/medium/high fruitiness, bitterness and pungency) read in three bands —delicate, medium, intense— to match the guide's scale; each harvest and mill shifts the profile within a variety.",
-			"Variety examples from your indicative profiles (secondary source) and stability as a character hint, not a tasting note.",
-			"This page is independent and does not replace a professional tasting."
+			"An original plain-language synthesis by AOVE & Co, written in our own words; it reproduces no borrowed texts.",
+			"Conceptual framework from Centelles (2016): compare to decide, hierarchy of weight and taste, affinity and contrast, and dish intensity as the limit.",
+			"A finder of 36 dishes consolidated by equivalence and ordered by weight, leading taste and preparation; every match carries its why in one sentence.",
+			"Six profiles (low, medium or high fruitiness, bitterness and pungency) read in three bands —delicate, medium, intense—; each harvest and mill shifts the profile within a variety.",
+			"Varieties cited as indicative examples, not as tasting notes for any specific brand.",
+			"An independent page, sponsored by no one; it does not replace a professional tasting."
 		],
 		sourcesTitle: "Essential bibliography",
 		sourceBook:
 			"Centelles, F. (2016). ¿Qué vino con este pato? Planeta Gastro.",
 		sourceNote:
-			"An original AOVE & Co guide. For theories, authors and wine pairings, check the book at your library. The finder's crossings come from an internal reference matrix and its narrative notes, summarised and rewritten here.",
+			"An original AOVE & Co guide. For theories, authors and wine pairings in detail, check the book at your library.",
 		updated: "Last updated",
 		breadcrumbHome: "Home",
 		breadcrumbHistorias: "Publications",

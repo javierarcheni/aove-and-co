@@ -34,6 +34,13 @@ export interface FritoCopy {
 		items: { title: string; text: string }[];
 		callout: string;
 	};
+	aire: {
+		eyebrow: string;
+		title: string;
+		intro: string;
+		items: { title: string; text: string }[];
+		callout: string;
+	};
 	practica: {
 		eyebrow: string;
 		title: string;
@@ -108,7 +115,7 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 		cual: {
 			eyebrow: "03 · Elige",
 			title: "Qué aceite para cada fritura",
-			p1: "Conecta esto con tu escala delicado / medio / intenso y con tus datos de estabilidad (un Picual de 115 h Rancimat no juega en la misma liga que una Arbequina de 38 h):",
+			p1: "Conecta esto con la escala delicado / medio / intenso y con los datos de estabilidad (un Picual de 115 h Rancimat no juega en la misma liga que una Arbequina de 38 h):",
 			p2: "Regla de bolsillo: cuanto más rato a fuego, más neutro y estable; el carácter, en crudo al final.",
 			items: [
 				{
@@ -129,6 +136,39 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 				}
 			],
 			callout: "El intenso para lucir; el medio para el día a día; el suave para la gran fritura."
+		},
+		aire: {
+			eyebrow: "04 · La freidora de aire",
+			title: "Air fryer y AOVE: lo que la máquina no pone",
+			intro:
+				"Digámoslo claro: la freidora de aire tiene ventajas reales y negarlas sería tramposo. Lo que rara vez se dice es qué aporta la máquina —muy poco— y qué aporta el AOVE —bastante—.",
+			items: [
+				{
+					title: "Ventajas reales, se admiten",
+					text: "En la comparativa más completa (Santos y equipo, Oporto 2017), las patatas en freidora de aire llevaron un 70 % menos de grasa —unos 45 kcal menos por cada 100 g— y menos grasa degradada. La acrilamida, ese posible cancerígeno de la fritura, también baja: hasta un 90 % en un ensayo de 2015 y en torno a la mitad en otros. Nada que discutir."
+				},
+				{
+					title: "Lo que no pone: nada",
+					text: "La máquina añade aire caliente, y poco más. No aporta sabor, ni grasa buena, ni fenoles: los compuestos valiosos que lleva la patata vienen del aceite que le echas (o del que le echó la industria). En el mismo estudio, lo que la patata gana en tocoferoles, fenoles y carotenos lo decide el aceite —y el de oliva fue el que menos se oxidó—. La herramienta importa menos que la despensa."
+				},
+				{
+					title: "Su aliado natural: el congelado",
+					text: "La freidora de aire rinde sobre todo con comida congelada: patatas prefritas, nuggets, empanadillas. Ojo al detalle: esos productos ya vienen prefritos en fábrica, con aceite de semilla o palma; la máquina no evita esa fritura industrial, la termina. Lo que se reduce es el aceite de casa, no el de fábrica."
+				},
+				{
+					title: "El halo de salud, en números",
+					text: "En España los ultraprocesados aportan en torno al 24 % de la energía de la dieta (cohorte ENRICA) y cada 10 % adicional se asoció a un 15 % más de mortalidad a 27 años (cohorte DRECE). Si el «crujiente sin aceite» hace más atractivo y más frecuente ese carril, la máquina no está dietando: está desplazando cocina fresca —la del AOVE— por producto de catálogo."
+				},
+				{
+					title: "El argumento que de verdad pesa",
+					text: "En el ensayo PREDIMED, el grupo de dieta mediterránea reforzada con al menos cuatro cucharadas diarias de virgen extra tuvo en torno a un 30 % menos de eventos cardiovasculares mayores. La cantidad de aceite nunca fue el problema del patrón mediterráneo: su calidad fue, de hecho, su mejor argumento. Restar gramos en una patata es aritmética; cambiar la despensa es lo que mueve la aguja."
+				},
+				{
+					title: "Los dos mundos, bien usados",
+					text: "Si usas freidora de aire, échale AOVE igual: en el estudio, las patatas air-fried con aceite de oliva ganaron fenoles y se oxidaron menos que con las de semilla. Y termina el plato con un chorrito en crudo, donde el intenso luce. Otra cosa no sabe hacerla la máquina: tempura, rebozado líquido, croquetas — la masa húmeda necesita inmersión; ahí manda la sartén."
+				}
+			],
+			callout: "La freidora de aire es un electrodoméstico; el AOVE es un ingrediente con décadas de ensayos detrás. Compara despensas, no vatios."
 		},
 		practica: {
 			eyebrow: "Cómo hacerlo",
@@ -174,7 +214,7 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 			},
 			{
 				q: "¿Y la freidora de aire?",
-				a: "Calienta con menos aceite, así que degradas menos por tanda. El consejo no cambia: medio para cocinar, intenso en crudo al terminar si quieres carácter."
+				a: "Tiene ventajas reales —menos grasa y menos acrilamida— y un sesgo: su carril natural es el congelado, que ya viene prefrito en fábrica. Si la usas, échale AOVE igual y termina el plato en crudo. El detalle está en la sección de la freidora de aire."
 			},
 			{
 				q: "¿Puedo mezclar aceites en la freidora?",
@@ -197,12 +237,14 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 			"Síntesis divulgativa original: resume estudios abiertos con palabras propias, sin reproducir sus textos ni sus tablas.",
 			"Dato central: De Alzaa, Guillaume y Ravetti (2018), laboratorio acreditado ISO17025, 10 aceites, 180 ºC/6 h y rampa hasta 240 ºC; financiado por Boundary Bend, declarado en el propio artículo.",
 			"Contexto: revisión de Santos et al. (Food Research International, 2013) y trabajo sobre punto de humo en Foods (2025); temperaturas y tiempos de fritura doméstica estándar.",
-			"Estabilidad varietal con tus datos orientativos Rancimat; límite de polares del 25 % como referencia de hostelería española.",
+			"Freidora de aire: comparativa de Santos et al. (European Journal of Lipid Science and Technology, 2017, aire vs. inmersión con cuatro aceites), Sansano et al. (Journal of Food Science, 2015) y revisión de 2022 sobre acrilamida en air-frying.",
+			"Ultraprocesados: NOVA; consumos y mortalidad en España de ENRICA (Mayo Clinic Proceedings, 2019) y DRECE (Public Health Nutrition, 2021); patrón mediterráneo de PREDIMED (Estruch et al., NEJM 2018).",
+			"Estabilidad varietal con datos orientativos Rancimat; límite de polares del 25 % como referencia de hostelería española.",
 			"Página independiente, sin patrocinio de ninguna marca."
 		],
 		sourcesTitle: "Bibliografía esencial",
 		sourceBook:
-			"De Alzaa, F., Guillaume, C. & Ravetti, L. (2018). Acta Sci. Nutr. Health (PDF abierto); Santos, C. et al. (2013). Food Res. Int. 54; Foods (2025), punto de humo; Moreno Vega & López Gálvez (2017), cap. de batido y temperatura.",
+			"De Alzaa, F., Guillaume, C. & Ravetti, L. (2018). Acta Sci. Nutr. Health (PDF abierto); Santos, C. et al. (2013). Food Res. Int. 54; Foods (2025), punto de humo; Moreno Vega & López Gálvez (2017), cap. de batido y temperatura; Santos, C. et al. (2017). Eur. J. Lipid Sci. Technol., aire vs. inmersión; Sansano, M. et al. (2015). J. Food Sci., acrilamida en air-frying; ENRICA (2019) y DRECE (2021), ultraprocesados y mortalidad en España; Estruch, R. et al. (2018). NEJM, PREDIMED.",
 		sourceNote:
 			"Guía original de AOVE & Co. Los enlaces a los PDF abiertos están en el texto de la guía y en las notas del método.",
 		updated: "Última actualización",
@@ -257,7 +299,7 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 		cual: {
 			eyebrow: "03 · Choose",
 			title: "Which oil for each fry",
-			p1: "Connect this to your delicate / medium / intense scale and your stability data (a 115 h Rancimat Picual is not in the same league as a 38 h Arbequina):",
+			p1: "Connect this to the delicate / medium / intense scale and to stability data (a 115 h Rancimat Picual is not in the same league as a 38 h Arbequina):",
 			p2: "Pocket rule: the longer over fire, the more neutral and stable; character goes raw at the end.",
 			items: [
 				{
@@ -278,6 +320,39 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 				}
 			],
 			callout: "Intense to show off; medium for every day; mild for the big fry."
+		},
+		aire: {
+			eyebrow: "04 · The air fryer",
+			title: "Air fryer and EVOO: what the machine doesn't bring",
+			intro:
+				"Let's be clear: the air fryer has real advantages, and denying them would be dishonest. What is rarely said is what the machine contributes — very little — and what EVOO contributes — quite a lot.",
+			items: [
+				{
+					title: "Real advantages, acknowledged",
+					text: "In the fullest comparison (Santos' team, Porto 2017), air-fried potatoes carried 70% less fat — about 45 fewer kcal per 100 g — and less degraded fat. Acrylamide, the frying world's worry, also drops: up to 90% in a 2015 trial and roughly half in others. Nothing to argue."
+				},
+				{
+					title: "What it doesn't bring: anything",
+					text: "The machine adds hot air, and little else. No flavour, no good fat, no phenols: the valuable compounds in that potato come from the oil you add (or the industry added). In the same study, what the potato gains in tocopherols, phenolics and carotenoids is decided by the oil — and olive oil oxidised the least. The tool matters less than the pantry."
+				},
+				{
+					title: "Its natural ally: frozen food",
+					text: "The air fryer shines mostly on frozen food: prefried chips, nuggets, turnovers. Mind the detail: those products arrive already prefried at the factory in seed or palm oil; the machine doesn't avoid that industrial frying, it finishes it. What shrinks is the home oil, not the factory one."
+				},
+				{
+					title: "The health halo, in numbers",
+					text: "In Spain ultra-processed foods supply about 24% of dietary energy (ENRICA cohort), and every extra 10% was linked to 15% higher mortality over 27 years (DRECE cohort). If “crisp with no oil” makes that lane more attractive and more frequent, the machine isn't dieting you: it is displacing fresh cooking — EVOO cooking — with catalogue food."
+				},
+				{
+					title: "The argument that really weighs",
+					text: "In the PREDIMED trial, the Mediterranean-diet group reinforced with at least four daily tablespoons of extra virgin had about 30% fewer major cardiovascular events. Oil quantity was never the Mediterranean pattern's problem; its quality was, in fact, its best argument. Shaving grams off a potato is arithmetic; changing the pantry is what moves the needle."
+				},
+				{
+					title: "Both worlds, well used",
+					text: "If you use an air fryer, still use EVOO: in the study, air-fried potatoes in olive oil gained phenolics and oxidised less than with seed oils. And finish the dish with a raw drizzle, where intense oils shine. One thing the machine cannot do: tempura, wet batters, croquettes — wet batter needs immersion; the pan rules there."
+				}
+			],
+			callout: "The air fryer is an appliance; EVOO is an ingredient with decades of trials behind it. Compare pantries, not wattage."
 		},
 		practica: {
 			eyebrow: "How to do it",
@@ -323,7 +398,7 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 			},
 			{
 				q: "What about the air fryer?",
-				a: "Less oil heated, so less degraded per batch. Advice stands: medium for cooking, intense raw at the end if you want character."
+				a: "Real advantages — less fat and less acrylamide — plus one bias: its natural lane is frozen food, which already arrives prefried at the factory. If you use it, still use EVOO and finish the dish raw. Details in the air-fryer section."
 			},
 			{
 				q: "Can I mix oils in the fryer?",
@@ -346,12 +421,14 @@ export const fritoCopy: Record<Lang, FritoCopy> = {
 			"Original plain-language synthesis: it summarises open studies in our own words, reproducing neither texts nor tables.",
 			"Core datum: De Alzaa, Guillaume & Ravetti (2018), ISO17025 lab, 10 oils, 180 ºC/6 h and ramp to 240 ºC; funded by Boundary Bend, as declared in the paper.",
 			"Context: Santos et al. review (Food Research International, 2013) and the Foods (2025) smoke-point paper; standard home-frying times and temperatures.",
-			"Varietal stability from your indicative Rancimat data; 25% polars as the Spanish hospitality reference.",
+			"Air fryer: Santos et al. comparison (European Journal of Lipid Science and Technology, 2017, air vs. immersion with four oils), Sansano et al. (Journal of Food Science, 2015) and the 2022 review on air-frying acrylamide.",
+			"Ultra-processed foods: NOVA; Spanish intakes and mortality from ENRICA (Mayo Clinic Proceedings, 2019) and DRECE (Public Health Nutrition, 2021); Mediterranean pattern from PREDIMED (Estruch et al., NEJM 2018).",
+			"Varietal stability from indicative Rancimat data; 25% polars as the Spanish hospitality reference.",
 			"An independent page, sponsored by no brand."
 		],
 		sourcesTitle: "Essential bibliography",
 		sourceBook:
-			"De Alzaa, F., Guillaume, C. & Ravetti, L. (2018). Acta Sci. Nutr. Health (open PDF); Santos, C. et al. (2013). Food Res. Int. 54; Foods (2025), smoke point; Moreno Vega & López Gálvez (2017), malaxing and temperature chapter.",
+			"De Alzaa, F., Guillaume, C. & Ravetti, L. (2018). Acta Sci. Nutr. Health (open PDF); Santos, C. et al. (2013). Food Res. Int. 54; Foods (2025), smoke point; Moreno Vega & López Gálvez (2017), malaxing and temperature chapter; Santos, C. et al. (2017). Eur. J. Lipid Sci. Technol., air vs. immersion; Sansano, M. et al. (2015). J. Food Sci., air-frying acrylamide; ENRICA (2019) and DRECE (2021), ultra-processed foods and mortality in Spain; Estruch, R. et al. (2018). NEJM, PREDIMED.",
 		sourceNote:
 			"An original AOVE & Co guide. Links to the open PDFs sit in the guide text and method notes.",
 		updated: "Last updated",
