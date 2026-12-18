@@ -135,9 +135,9 @@ const jsonLd = {
 				</div>
 			</div>
 			<div class="mt-3 grid grid-cols-3 gap-2 text-center text-[11px] font-bold tracking-widest text-cream-500 uppercase" aria-hidden="true">
-				<span>· —</span>
-				<span>· · —</span>
-				<span>· · · —</span>
+				{copy.intensidad.items.map((item) => (
+					<span>{item.title}</span>
+				))}
 			</div>
 			<div class="mt-8 grid gap-5 md:grid-cols-3 md:gap-6">
 				{copy.intensidad.items.map((item, index) => (
