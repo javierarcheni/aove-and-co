@@ -77,7 +77,7 @@ export interface SourcingCopy {
 
 export const sourcingCopy: SourcingCopy = {
 	metaTitle:
-		"Source Premium Spanish Extra Virgin Olive Oil | Vetted Producers & Export Liaison",
+		"Spanish EVOO Sourcing: Vetted Mills & Export Liaison",
 	metaDescription:
 		"Import premium Spanish EVOO with confidence: vetted boutique mills, private label and HORECA formats, samples first. On-the-ground sourcing liaison in Spain.",
 	eyebrow: "Spanish EVOO sourcing · For international buyers",

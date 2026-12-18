@@ -54,7 +54,7 @@ export const pielCopy: Record<Lang, PielCopy> = {
 	es: {
 		metaTitle: "Aceite de oliva y piel: lo que dice la ciencia | AOVE & Co",
 		metaDescription:
-			"AOVE en la piel, sin humo: qué midió el ensayo clínico de 2025, por qué el uso continuado puede dañar la barrera, qué lleva una crema de verdad y qué no promete ningún aceite.",
+			"AOVE en la piel, sin humo: qué midió el ensayo clínico de 2025, por qué el uso continuado puede dañar la barrera y qué no promete ningún aceite.",
 		eyebrow: "Publicaciones · Guía",
 		badge: "Guía divulgativa · Cosmética con evidencia",
 		h1Lead: "Aceite de oliva y piel,",

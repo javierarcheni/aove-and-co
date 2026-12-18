@@ -208,7 +208,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 			},
 			{
 				title: "La DOP no certifica la variedad",
-				text: "Certifica un origen y un pliego. Muchos aceites son coupages: una variedad dominante da la base y las secundarias ajustan el perfil. La variedad es una pista, no una garantía."
+				text: "Certifica un origen y un pliego. Muchos aceites son coupages: una variedad dominante da la base y las secundarias ajustan el perfil. La variedad es una pista, no una garantía — y ahora tienes el mapa de las 33 DOPs y 3 IGPs en la guía de denominaciones de origen."
 			}
 		],
 		patioEyebrow: "La variedad en el patio",
@@ -424,7 +424,7 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 			},
 			{
 				title: "A PDO does not certify the variety",
-				text: "It certifies an origin and a set of rules. Many oils are blends: a dominant variety gives the base and the others adjust the profile. Variety is a clue, not a guarantee."
+				text: "It certifies an origin and a set of rules. Many oils are blends: a dominant variety gives the base and the others adjust the profile. Variety is a clue, not a guarantee — and you now have the full map of Spain's 33 PDOs and 3 PGIs in the designations of origin guide."
 			}
 		],
 		patioEyebrow: "Variety in the mill yard",

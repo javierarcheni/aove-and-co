@@ -86,6 +86,10 @@ export const routes = {
     es: "/publicaciones/aceite-andalusi-palabras-regadio-y-luz/",
     en: "/en/publications/andalusi-olive-oil-words-irrigation-and-light/"
   },
+  historiaDops: {
+    es: "/publicaciones/denominaciones-origen-aceite-oliva-espana/",
+    en: "/en/publications/spanish-olive-oil-pdo-pgi-guide/"
+  },
   historiaEsmorzar: {
     es: "/publicaciones/esmorzar-valenciano-con-aove/",
     en: "/en/publications/valencian-mid-morning-feast-evoo/"

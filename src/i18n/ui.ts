@@ -70,7 +70,7 @@ const es = {
   "meta.encuentros.description":
     "Catas y encuentros de AOVE en Valencia para probar aceites, hacer preguntas y conocer a quienes los producen. Próximas fechas en preparación.",
   "meta.premios.title":
-    "Guía de premios 2025/26 — Buscador de AOVE premiado | AOVE & Co",
+    "Guía de premios 2025/26 — Buscador de AOVE | AOVE & Co",
   "meta.premios.description":
     "Explora y filtra los aceites premiados de las principales listas de la campaña 2025/26. Busca por país, variedad, premio o puntuación y cambia de lista.",
 

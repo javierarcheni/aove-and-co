@@ -59,6 +59,8 @@ export const historiasHub: Record<
 		pielText: string;
 		andalusiTitle: string;
 		andalusiText: string;
+		dopsTitle: string;
+		dopsText: string;
 		fritoTitle: string;
 		fritoText: string;
 		romaTitle: string;
@@ -165,6 +167,9 @@ export const historiasHub: Record<
 		andalusiTitle: "El aceite andalusí: palabras, regadío y luz",
 		andalusiText:
 			"Aceite, aceituna, almazara y candil vienen del árabe. Huertas, alquerías y candiles de barro en la Valencia andalusí.",
+		dopsTitle: "Las DOPs e IGPs del AOVE en España",
+		dopsText:
+			"33 denominaciones y 3 IGP, el mapa por comunidades con las novedades de 2025-26 y cómo verificar un sello al comprar.",
 		fritoTitle: "Freír sin miedo",
 		fritoText:
 			"El humo no manda: datos abiertos, qué aceite para cada fritura y cómo reutilizar.",
@@ -275,6 +280,9 @@ export const historiasHub: Record<
 		andalusiTitle: "Andalusi olive oil: words, irrigation and light",
 		andalusiText:
 			"Aceite, aceituna, almazara and candil come from Arabic. Huertas, alquerías and clay oil lamps in Andalusi Valencia.",
+		dopsTitle: "Spain's olive oil PDOs & PGIs",
+		dopsText:
+			"33 designations and 3 PGIs, the map by region with the 2025-26 changes and how to verify a seal when buying.",
 		fritoTitle: "Frying without fear",
 		fritoText:
 			"Smoke doesn't rule: open data, which oil for each fry and how to reuse.",
@@ -519,7 +527,7 @@ export const mejoresAovesCv: Record<Lang, HistoriaRegionContent> = {
 export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 	es: {
 		metaTitle:
-			"Mejores AOVEs de Andalucía 2025/26 (según premios) | AOVE & Co",
+			"Mejores AOVEs de Andalucía 2025/26 | AOVE & Co",
 		metaDescription:
 			"87 AOVEs andaluces en premios 2025/26: podios y finalistas de ESAO, AOVE World Cup y Mario Solinas. Cada ficha enlaza a su fuente.",
 		eyebrow: "Publicaciones · Andalucía",
@@ -604,7 +612,7 @@ export const mejoresAovesAndalucia: Record<Lang, HistoriaRegionContent> = {
 	},
 	en: {
 		metaTitle:
-			"Best Andalusian olive oils 2025/26 (award-based) | AOVE & Co",
+			"Best Andalusian olive oils 2025/26 | AOVE & Co",
 		metaDescription:
 			"87 Andalusian EVOOs from the 2025/26 awards: podiums, finalists and references from ESAO, AOVE World Cup and Mario Solinas, with links to the original sources.",
 		eyebrow: "Publications · Andalusia",

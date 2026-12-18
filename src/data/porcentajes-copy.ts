@@ -93,7 +93,7 @@ export interface PorcentajesCopy {
 export const porcentajesCopy: Record<Lang, PorcentajesCopy> = {
 	es: {
 		metaTitle:
-			"Los porcentajes de la aceituna: grasa, humedad y rendimiento | AOVE & Co",
+			"Porcentajes de la aceituna: grasa y rendimiento | AOVE & Co",
 		metaDescription:
 			"Qué significan el 22% de grasa, el 50% de humedad y el 19,5% de rendimiento industrial. Guía para entender los números del agricultor y la almazara.",
 		eyebrow: "Publicaciones · Guía",
@@ -378,7 +378,7 @@ export const porcentajesCopy: Record<Lang, PorcentajesCopy> = {
 	},
 	en: {
 		metaTitle:
-			"What the olive percentages mean: fat, moisture and yield | AOVE & Co",
+			"Olive oil percentages: fat, moisture, yield | AOVE & Co",
 		metaDescription:
 			"What 22% fat, 50% moisture and 19.5% industrial yield mean. A guide to the numbers farmers and mills use.",
 		eyebrow: "Publications · Guide",

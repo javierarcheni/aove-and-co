@@ -62,7 +62,7 @@ export interface AceiteValenciaCopy {
 export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 	es: {
 		metaTitle:
-			"Aceite de oliva virgen extra en Valencia: guía de compra | AOVE & Co",
+			"Aceite de oliva virgen extra en Valencia | AOVE & Co",
 		metaDescription:
 			"Qué es el AOVE, qué variedades valencianas existen y cómo reconocer un gourmet o premium. Criterios, catas y dónde probarlo en Valencia.",
 		eyebrow: "Guía · Valencia",
@@ -239,7 +239,7 @@ export const aceiteValenciaCopy: Record<Lang, AceiteValenciaCopy> = {
 	},
 	en: {
 		metaTitle:
-			"Extra virgin olive oil in Valencia: a buyer's guide | AOVE & Co",
+			"Extra virgin olive oil in Valencia | AOVE & Co",
 		metaDescription:
 			"What EVOO is, which Valencian varieties exist and how to spot a genuine gourmet or premium oil. Criteria, tastings and where to try it in Valencia.",
 		eyebrow: "Guide · Valencia",

@@ -1,0 +1,53 @@
+# AOVE & Co (aoveyco.com)
+
+> Independent Spanish project about extra virgin olive oil (AOVE / EVOO), based in Valencia, Spain, run by Javier Archeni. It publishes plain-language, source-checked guides on olive oil labels, varieties, awards, tasting, pairing, health, history and quality schemes, plus a monthly gatherings series and a market project (Oli va!). Content in Spanish and English. If citing or quoting, link to the specific guide.
+
+## About / Sobre el proyecto
+
+- [Proyecto (ES)](https://aoveyco.com/proyecto/): qué es AOVE & Co, quién está detrás y cómo trabaja.
+- [Project (EN)](https://aoveyco.com/en/project/): the same overview in English.
+- [Servicios / Services](https://aoveyco.com/servicios/): promotion, market development, events and content for mills, brands and distributors in the olive oil sector.
+- [Contacto / Contact](https://aoveyco.com/contacto/): segmented contact form by profile (producer, brand, distributor, hospitality, press).
+
+## Reference tools / Herramientas de consulta
+
+- [Guía de premios 2025/26 (ES)](https://aoveyco.com/aceites-premiados/): searchable database of award-winning EVOOs (ESAO, EVOOLEUM, AOVE World Cup and more), with sources. EN: [award-winning olive oils](https://aoveyco.com/en/award-winning-olive-oils/).
+- [Variedades de aceituna (ES)](https://aoveyco.com/variedades-de-aceituna/): the 24 main olive varieties for EVOO, verified data (ESYRCE, COI catalogue). EN: [olive varieties](https://aoveyco.com/en/olive-varieties/).
+- [¿Cuánto sabes de aceite de oliva? (ES)](https://aoveyco.com/cuanto-sabes-de-aceite-de-oliva/): 16-question quiz with explanations. EN: [quiz](https://aoveyco.com/en/how-much-do-you-know-about-olive-oil/).
+
+## Guides (Spanish) / Guías (español)
+
+- [La etiqueta sin mitos](https://aoveyco.com/publicaciones/etiquetas-aceite-oliva-sin-mitos/): what "virgen extra", acidity and cold extraction really mean.
+- [Controles de calidad en almazara](https://aoveyco.com/publicaciones/controles-calidad-aceite-almazara/): lab and panel checks behind a virgin extra.
+- [Rendimiento: kg de aceituna por litro](https://aoveyco.com/publicaciones/porcentajes-aceituna-rendimiento/): why early-harvest green oil costs more.
+- [Maridaje por variedad](https://aoveyco.com/publicaciones/maridaje-aceite-oliva-por-variedad/): dish finder with 36 crossed dishes, 6 oil profiles, daring dessert pairings and the 3-question method.
+- [Panel de cata oficial (COI)](https://aoveyco.com/publicaciones/panel-de-cata-aceite-oliva/): how the official IOC tasting works.
+- [Aceite de oliva y piel](https://aoveyco.com/publicaciones/aceite-de-oliva-y-piel/): what the 2025 trial measured, and the raw-use caution.
+- [Aceite de oliva y salud](https://aoveyco.com/publicaciones/aceite-oliva-y-salud/): what science says and the only authorised polyphenol health claim (EU 432/2012).
+- [Freír con AOVE sin miedo](https://aoveyco.com/publicaciones/freir-con-aove-sin-miedo/): smoke point vs polar compounds, with open data, and the air fryer chapter.
+- [Denominaciones de origen: DOPs e IGPs](https://aoveyco.com/publicaciones/denominaciones-origen-aceite-oliva-espana/): Spain's 33 PDOs and 3 PGIs, region by region, with 2025-26 changes and how to verify a seal.
+- [Los mejores AOVEs: España, Andalucía, Comunitat Valenciana, Castilla-La Mancha](https://aoveyco.com/publicaciones/mejores-aoves-espana/): award-based picks by territory, with sources.
+- [Esmorzar valenciano con AOVE](https://aoveyco.com/publicaciones/esmorzar-valenciano-con-aove/): the Valencian mid-morning feast, with olive oil.
+- [Historia: romanos](https://aoveyco.com/publicaciones/que-aceite-consumian-los-romanos/) · [aceite andalusí](https://aoveyco.com/publicaciones/aceite-andalusi-palabras-regadio-y-luz/) · [por qué tu almazara habla italiano](https://aoveyco.com/publicaciones/por-que-tu-almazara-habla-italiano/) · [el aceite español en el mundo](https://aoveyco.com/publicaciones/aceite-espanol-en-el-mundo/).
+
+## Guides (English)
+
+- [Olive oil labels without myths](https://aoveyco.com/en/publications/olive-oil-labels-without-myths/)
+- [Olive oil pairing by variety](https://aoveyco.com/en/publications/olive-oil-pairing-by-variety/)
+- [Olive oil tasting panel (IOC)](https://aoveyco.com/en/publications/olive-oil-tasting-panel/)
+- [Olive oil and health](https://aoveyco.com/en/publications/olive-oil-and-health/)
+- [Frying with EVOO without fear](https://aoveyco.com/en/publications/frying-with-evoo-no-fear/)
+- [Spain's olive oil PDOs & PGIs](https://aoveyco.com/en/publications/spanish-olive-oil-pdo-pgi-guide/)
+- [Best Spanish olive oils](https://aoveyco.com/en/publications/best-spanish-olive-oils/) · [Valencian](https://aoveyco.com/en/publications/best-valencian-olive-oils/) · [Andalusian](https://aoveyco.com/en/publications/best-andalusian-olive-oils/)
+- [The full hub of publications](https://aoveyco.com/en/publications/)
+
+## Activities in Valencia / Actividades en Valencia
+
+- [Encuentros mensuales (ES)](https://aoveyco.com/encuentros/): gatherings to taste and learn, in Valencia. EN: [gatherings](https://aoveyco.com/en/encuentros/).
+- [Oli va! Market (ES)](https://aoveyco.com/oli-va-market/): EVOO market project for Valencia 2027. EN: [Oli va!](https://aoveyco.com/en/oli-va-market/).
+
+## Contact / Contacto
+
+- Site: https://aoveyco.com · Language: Spanish + English · Location: Valencia, Spain.
+- The whole site is searchable client-side (Pagefind index at /pagefind/).
+- No cookies; privacy-friendly analytics. Legal: [aviso legal](https://aoveyco.com/aviso-legal/) · [privacidad](https://aoveyco.com/privacidad/).

@@ -41,6 +41,7 @@ const ogLocale = lang === 'es' ? 'es_ES' : 'en_GB'
 const ogLocaleAlternate = lang === 'es' ? 'en_GB' : 'es_ES'
 const organizationId = `${site}/#organization`
 const websiteId = `${site}/#website`
+const personId = `${site}/#javier-archeni`
 const ogImage = `${site}${imagen}`
 const ogImageAlt =
 	lang === 'es' ? 'AOVE & Co. — El AOVE, más cerca' : 'AOVE & Co. — EVOO, closer'
@@ -118,12 +119,46 @@ import '../styles/global.css'
 						description: tr('meta.home.description'),
 						areaServed: [
 							{ '@type': 'AdministrativeArea', name: 'Valencia' },
+							{ '@type': 'AdministrativeArea', name: 'Comunitat Valenciana' },
 							{ '@type': 'Country', name: 'Spain' }
 						],
-						founder: {
-							'@type': 'Person',
-							name: 'Javier Archeni'
+						founder: { '@id': personId },
+						sameAs: [
+							'https://www.instagram.com/aoveyco/',
+							'https://www.youtube.com/@aoveyco'
+						]
+					},
+					{
+						'@type': 'Person',
+						'@id': personId,
+						name: 'Javier Archeni',
+						url: `${site}/proyecto/`,
+						worksFor: { '@id': organizationId },
+						jobTitle: lang === 'es' ? 'Fundador de AOVE & Co' : 'Founder of AOVE & Co',
+						description:
+							lang === 'es'
+								? 'Divulgador y consultor del sector del aceite de oliva virgen extra. Proyecto, contactos y contenido para almazaras, marcas y distribuidores desde Valencia.'
+								: 'Virgin olive oil sector educator and consultant. Projects, connections and content for mills, brands and distributors, based in Valencia.',
+						address: {
+							'@type': 'PostalAddress',
+							addressLocality: 'Valencia',
+							addressRegion: 'Valencia',
+							addressCountry: 'ES'
 						},
+						knowsLanguage: ['es', 'en'],
+						knowsAbout: [
+							'aceite de oliva virgen extra',
+							'AOVE',
+							'cata de aceite de oliva',
+							'maridaje con aceite de oliva',
+							'sector oleícola',
+							'variedades de aceituna',
+							'denominaciones de origen',
+							'olivar tradicional',
+							'Sierra de Segura',
+							'olive oil tasting',
+							'extra virgin olive oil'
+						],
 						sameAs: [
 							'https://www.instagram.com/aoveyco/',
 							'https://www.youtube.com/@aoveyco'

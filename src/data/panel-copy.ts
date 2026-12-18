@@ -55,7 +55,7 @@ export const panelCopy: Record<Lang, PanelCopy> = {
 	es: {
 		metaTitle: "Así trabaja un panel de cata de AOVE (método COI) | AOVE & Co",
 		metaDescription:
-			"Cómo cata un panel oficial según el método del COI: 8–12 catadores entrenados, copa a 28 °C, medianas de defectos y frutado, y qué decide que un aceite sea virgen extra.",
+			"Cómo cata un panel oficial según el método del COI: 8–12 catadores, copa a 28 °C, medianas de defectos y frutado, y qué decide un virgen extra.",
 		eyebrow: "Publicaciones · Guía",
 		badge: "Guía divulgativa · Método COI verificado",
 		h1Lead: "Así trabaja",

@@ -54,9 +54,9 @@ export interface QuizCopy {
 
 export const quizCopy: Record<Lang, QuizCopy> = {
 	es: {
-		metaTitle: "¿Cuánto sabes de aceite de oliva? Test de 16 preguntas | AOVE & Co",
+		metaTitle: "¿Cuánto sabes de AOVE? Test de 16 preguntas | AOVE & Co",
 		metaDescription:
-			"Test de aceite de oliva virgen extra: 16 preguntas sobre etiquetas, variedades, precios, salud, freidora de aire, historia y mitos. Con puntuación y explicación en cada respuesta.",
+			"Test de aceite de oliva virgen extra: 16 preguntas sobre etiquetas, variedades, salud, freidora de aire e historia. Con puntuación y explicación en cada respuesta.",
 		eyebrow: "Juego · 16 preguntas",
 		h1Lead: "¿Cuánto sabes de",
 		h1Highlight: "aceite de oliva?",
@@ -365,9 +365,9 @@ export const quizCopy: Record<Lang, QuizCopy> = {
 		]
 	},
 	en: {
-		metaTitle: "How much do you know about olive oil? 16-question quiz | AOVE & Co",
+		metaTitle: "Olive oil quiz: 16 questions with answers | AOVE & Co",
 		metaDescription:
-			"Extra virgin olive oil quiz: 16 questions on labels, varieties, yields, health, air fryers, history and myths. With a score and an explanation for every answer.",
+			"Extra virgin olive oil quiz: 16 questions on labels, varieties, yields, health, air fryers and history. With a score and an explanation for every answer.",
 		eyebrow: "Quiz · 16 questions",
 		h1Lead: "How much do you know about",
 		h1Highlight: "olive oil?",
