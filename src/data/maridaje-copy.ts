@@ -70,6 +70,13 @@ export interface MaridajeCopy {
 		items: { title: string; text: string }[];
 		callout: string;
 	};
+	atrevidos: {
+		eyebrow: string;
+		title: string;
+		intro: string;
+		grupos: { titulo: string; items: { title: string; text: string }[] }[];
+		callout: string;
+	};
 	faqTitle: string;
 	faq: { q: string; a: string }[];
 	ctaTitle: string;
@@ -273,6 +280,90 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			],
 			callout: "Mismo plato, dos aceites, pan de por medio: compruébalo tú."
 		},
+		atrevidos: {
+			eyebrow: "06 · Postres y fronteras",
+			title: "Los atrevidos: postres, copas y desayunos",
+			intro:
+				"El aceite deja de ser un tema de sartén cuando cruza a lo dulce. El método no cambia —peso, gusto que manda, un solo puente—: cambia la frontera. Tres bandas de aceite, tres caminos y quince cruces para sorprender sin montar un plato raro.",
+			grupos: [
+				{
+					titulo: "Verde, amargo y picante: picual temprano o coratina",
+					items: [
+						{
+							title: "Fresas con aceite picante",
+							text: "La grasa verde rodea la fruta, la pimienta rosa suma aroma y unas gotas de vinagre afinan la acidez. Un postre de carta que se monta en dos minutos."
+						},
+						{
+							title: "Sandía y queso fresco",
+							text: "Plato de verano con contraste muy visual: el picor despierta el agua de la sandía y el feta aporta la sal que el fruto pide."
+						},
+						{
+							title: "Pomelo o naranja sanguina, con sal en escamas",
+							text: "Ligero, ácido y de aire muy actual: la fruta cítrica aguanta el amargo del aceite mejor que ninguna dulce."
+						},
+						{
+							title: "Ostras y ceviche con aceite verde",
+							text: "El picor del aceite sustituye al limón —y a la guindilla— en buena parte del trabajo. Es un gesto de alta cocina que cualquiera puede probar en casa."
+						},
+						{
+							title: "Alcachofa, espárrago y tomate de temporada",
+							text: "El maridaje eco: verde con verde, afinidad pura. Las notas herbáceas del aceite y las del vegetal se refuerzan sin pelearse."
+						},
+						{
+							title: "Gin-tonic o martini «lavado» con aceite",
+							text: "Fat washing de verdad: el aceite aporta textura sedosa y un eco herbáceo al cóctel. Técnica real de coctelería, y cada vez más barras la practican y la cuentan."
+						}
+					]
+				},
+				{
+					titulo: "Maduro, dulce y afrutado: arbequina u hojiblanca madura",
+					items: [
+						{
+							title: "Helado de vainilla con aceite y sal",
+							text: "El más fácil y el más fotogénico: se hace en diez segundos y se entiende a la primera. El dulzor del aceite abraza y la sal afina."
+						},
+						{
+							title: "Chocolate negro con aceite y sal",
+							text: "Trufas, mousse o ganache con un hilo de aceite. Y la versión retro más potente: la merienda española de pan con aceite y chocolate, puro registro de nostalgia."
+						},
+						{
+							title: "Palomitas con aceite y sal",
+							text: "Barato, popular y compartible: el aceite entra en el cine. El maduro dulce sustituye a la mantequilla sin saturar."
+						},
+						{
+							title: "Yogur griego con aceite, miel y frutos secos",
+							text: "El desayuno es el momento casi virgen de la categoría: yogur, miel y un chorro de aceite afrutado encima."
+						},
+						{
+							title: "Pancakes o tortitas con aceite en lugar de mantequilla",
+							text: "Un guiño a la cultura del brunch: mismo gesto, mejor grasa."
+						},
+						{
+							title: "Manzana o pera asada con aceite, canela y queso",
+							text: "Otoño e invierno, a un paso de la repostería tradicional: la fruta asada pide grasa dulce y un punto de sal."
+						}
+					]
+				},
+				{
+					titulo: "Suave y delicado: presente, sin tapar",
+					items: [
+						{
+							title: "Huevo frito y patatas",
+							text: "El clásico casero: un aceite que acompañe sin tapar el huevo ni la patata. Aquí el intenso estorba."
+						},
+						{
+							title: "Pescado crudo, carpaccio y tartar",
+							text: "Con el pescado crudo, delicadeza: textura y un frutado que no manda sobre la pieza."
+						},
+						{
+							title: "Burrata, mozzarella y quesos cremosos",
+							text: "Quesos de paleta blanca: el aceite suave rodea la nata sin competir con ella."
+						}
+					]
+				}
+			],
+			callout: "Con lo dulce, el atajo es el contraste: grasa verde que corta el azúcar, o dulzor que abraza. Una cucharada, prueba, ajusta."
+		},
 		faqTitle: "Preguntas frecuentes",
 		faq: [
 			{
@@ -298,6 +389,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			{
 				q: "¿Verde significa mejor para maridar?",
 				a: "Verde significa más intenso (más amargo y picante). Mejor para platos potentes; peor para platos delicados. Madurez del fruto y peso del plato van de la mano."
+			},
+			{
+				q: "¿De verdad el AOVE va con postres?",
+				a: "Va, y con historia: pan con aceite y chocolate fue la merienda de media España. La clave es la misma que en lo salado: peso y contraste. Empieza con un maduro dulce sobre helado de vainilla con sal y sube desde ahí; con lo dulce y el picante, la sorpresa es el plato."
 			}
 		],
 		ctaTitle: "Sigue probando",
@@ -509,6 +604,90 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			],
 			callout: "Same dish, two oils, bread in between: check it yourself."
 		},
+		atrevidos: {
+			eyebrow: "06 · Desserts and frontiers",
+			title: "The daring ones: desserts, glasses and breakfasts",
+			intro:
+				"Oil stops being a pan thing the moment it crosses into sweet. The method does not change — weight, leading taste, one bridge: what changes is the frontier. Three oil bands, three roads and fifteen crossings to surprise without plating something weird.",
+			grupos: [
+				{
+					titulo: "Green, bitter and pungent: early picual or coratina",
+					items: [
+						{
+							title: "Strawberries with pungent oil",
+							text: "Green fat wraps the fruit, pink pepper adds aroma and a few drops of vinegar fine-tune the acidity. A dessert-cart dish built in two minutes."
+						},
+						{
+							title: "Watermelon and fresh cheese",
+							text: "A summer plate with striking visual contrast: pungency wakes up the watermelon and feta brings the salt the fruit asks for."
+						},
+						{
+							title: "Grapefruit or blood orange, with flaky salt",
+							text: "Light, acidic and very current: citrus stands up to the oil's bitterness better than any sweet fruit."
+						},
+						{
+							title: "Oysters and ceviche with green oil",
+							text: "The oil's pungency takes over from lemon — and from chilli — for much of the job. A fine-dining gesture anyone can try at home."
+						},
+						{
+							title: "Artichoke, asparagus and in-season tomato",
+							text: "The eco pairing: green with green, pure affinity. The herbaceous notes of oil and vegetable reinforce each other without fighting."
+						},
+						{
+							title: "Gin-and-tonic or oil-washed martini",
+							text: "Real fat washing: the oil lends silky texture and a herbaceous echo to the cocktail. A real bar technique, practised and talked about by more and more bars."
+						}
+					]
+				},
+				{
+					titulo: "Ripe, sweet and fruity: arbequina or ripe hojiblanca",
+					items: [
+						{
+							title: "Vanilla ice cream with oil and salt",
+							text: "The easiest and the most photogenic: done in ten seconds and understood at first bite. The oil's sweetness hugs and the salt sharpens."
+						},
+						{
+							title: "Dark chocolate with oil and salt",
+							text: "Truffles, mousse or ganache with a thread of oil. And the strongest retro version: the Spanish after-school snack of bread with oil and chocolate, pure nostalgia."
+						},
+						{
+							title: "Popcorn with oil and salt",
+							text: "Cheap, popular and shareable: oil enters the cinema. The sweet ripe oil replaces butter without saturating."
+						},
+						{
+							title: "Greek yoghurt with oil, honey and nuts",
+							text: "Breakfast is the category's almost-raw moment: yoghurt, honey and a fruity drizzle on top."
+						},
+						{
+							title: "Pancakes with oil instead of butter",
+							text: "A nod to brunch culture: same gesture, better fat."
+						},
+						{
+							title: "Roasted apple or pear with oil, cinnamon and cheese",
+							text: "Autumn and winter, one step from traditional baking: roasted fruit asks for sweet fat and a pinch of salt."
+						}
+					]
+				},
+				{
+					titulo: "Soft and delicate: present, never covering",
+					items: [
+						{
+							title: "Fried egg and potatoes",
+							text: "The homemade classic: an oil that accompanies without covering egg or potato. Intense oils get in the way here."
+						},
+						{
+							title: "Raw fish, carpaccio and tartare",
+							text: "With raw fish, delicacy: texture and a fruitiness that never leads over the fish."
+						},
+						{
+							title: "Burrata, mozzarella and creamy cheeses",
+							text: "White-rind cheeses: the soft oil wraps the cream without competing with it."
+						}
+					]
+				}
+			],
+			callout: "With sweet food, contrast is the shortcut: green fat cutting the sugar, or sweetness hugging it. One spoonful, taste, adjust."
+		},
 		faqTitle: "Frequently asked questions",
 		faq: [
 			{
@@ -534,6 +713,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			{
 				q: "Does green mean better for pairing?",
 				a: "Green means more intense (more bitter and pungent). Better for hearty dishes; worse for delicate ones. Fruit ripeness and dish weight go hand in hand."
+			},
+			{
+				q: "Does EVOO really go with desserts?",
+				a: "It does, and with history: bread with oil and chocolate was the after-school snack of half of Spain. The key is the same as with savoury: weight and contrast. Start with a sweet ripe oil over salted vanilla ice cream and climb from there; with sweet and pungent, the surprise is the dish."
 			}
 		],
 		ctaTitle: "Keep tasting",
