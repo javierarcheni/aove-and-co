@@ -136,6 +136,7 @@ export const historiasHub: Record<
 		todoLabel: "Todo",
 		categoriasLabel: "Filtrar por especialización",
 		categorias: [
+			{ id: "herramientas", nombre: "Herramientas" },
 			{ id: "estandares", nombre: "Estándares" },
 			{ id: "cata", nombre: "Cata y cocina" },
 			{ id: "salud", nombre: "Salud" },
@@ -258,6 +259,7 @@ export const historiasHub: Record<
 		todoLabel: "All",
 		categoriasLabel: "Filter by specialisation",
 		categorias: [
+			{ id: "herramientas", nombre: "Tools" },
 			{ id: "estandares", nombre: "Standards" },
 			{ id: "cata", nombre: "Tasting & kitchen" },
 			{ id: "salud", nombre: "Health" },

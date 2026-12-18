@@ -61,13 +61,11 @@ const contentItems = [
 	{ pageId: 'historiaMaquina' as const, title: copy.maquinaTitle },
 	{ pageId: 'historiaMundo' as const, title: copy.mundoTitle }
 ]
-const tarjetasConsulta = [
-	{ path: guidePath, cat: null, track: 'cta_historias_guia', titulo: copy.premiosTitle, texto: copy.premiosText },
-	{ path: valenciaPath, cat: null, track: 'cta_historias_valencia', titulo: copy.valenciaTitle, texto: copy.valenciaText },
-	{ path: variedadesPath, cat: null, track: 'cta_historias_variedades', titulo: copy.variedadesTitle, texto: copy.variedadesText }
-]
 const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
 const tarjetasGuias = [
+	{ path: guidePath, cat: 'herramientas', track: 'cta_historias_guia', titulo: copy.premiosTitle, texto: copy.premiosText },
+	{ path: valenciaPath, cat: 'herramientas', track: 'cta_historias_valencia', titulo: copy.valenciaTitle, texto: copy.valenciaText },
+	{ path: variedadesPath, cat: 'herramientas', track: 'cta_historias_variedades', titulo: copy.variedadesTitle, texto: copy.variedadesText },
 	{ path: etiquetasPath, cat: 'estandares', track: 'cta_historias_etiquetas', titulo: copy.etiquetasTitle, texto: copy.etiquetasText },
 	{ path: controlesPath, cat: 'estandares', track: 'cta_historias_controles', titulo: copy.controlesTitle, texto: copy.controlesText },
 	{ path: panelPath, cat: 'cata', track: 'cta_historias_panel', titulo: copy.panelTitle, texto: copy.panelText, destacada: true },
@@ -251,30 +249,7 @@ const imagenes = {
 				<p class="mt-3 max-w-2xl text-sm leading-relaxed text-cream-300">
 					{copy.guidesText}
 				</p>
-	<div class="mt-5 grid gap-4 md:grid-cols-2">
-				{tarjetasConsulta.map((tarjeta) => (
-					<a
-						href={tarjeta.path}
-						data-track={tarjeta.track}
-						class="group rounded-3xl border border-white/10 bg-ink-800 p-6 transition hover:-translate-y-0.5 hover:border-brand-400/40"
-					>
-						<p class="text-xs font-bold tracking-widest text-brand-300 uppercase">
-							{copy.herramientaLabel}
-						</p>
-						<h3 class="font-display mt-2 text-xl font-bold text-cream-50">
-							{tarjeta.titulo}
-						</h3>
-						<p class="mt-2 text-sm leading-relaxed text-cream-300">
-							{tarjeta.texto}
-						</p>
-						<span class="mt-4 inline-block text-brand-300 transition group-hover:translate-x-0.5">
-							→
-						</span>
-					</a>
-				))}
-			</div>
-
-			<div class="mt-8" x-data="{ cat: 'todo' }">
+	<div class="mt-8" x-data="{ cat: 'todo' }">
 				<div class="flex flex-wrap gap-2" role="group" aria-label={copy.categoriasLabel}>
 					<button
 						type="button"
