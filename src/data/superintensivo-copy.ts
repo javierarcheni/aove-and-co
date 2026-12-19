@@ -260,7 +260,7 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			eyebrow: "05 · El mapa mundial",
 			title: "El seto no es una moda andaluza: es un fenómeno global",
 			p1:
-				"El sistema nació en España casi por accidente: en los años noventa, en Huesca, cuando productores de viña en espaldera probaron a cultivar olivos con sus vendimiadoras cabalgantes. Desde ahí saltó a media España, a Francia, a California y a los cinco continentes. Hoy las ~400.000 ha de superintensivo del planeta — el 3,3 % de la superficie olivícola — generan cerca del 36 % de todo el AOVE mundial.",
+				"El sistema nació en España a mediados de los noventa, y su historia es catalana con arranque aragonés: un viticultor emprendedor del Penedès soñó con cultivar el olivo como se cultiva la vid en espaldera, y en 1994 esa idea se materializó en la primera plantación comercial del mundo, en la finca Valonga, cerca de Binéfar (Huesca). Del mismo corazón catalán salieron las dos variedades fundadoras —Arbequina de Les Garrigues, Arbosana del Penedès—, el vivero que impulsó el sistema (Agromillora) y la primera plantación comercial de Arbosana (La Boella, Tarragona, 1997). Desde ahí saltó a media España, a Francia, a California y a los cinco continentes. Hoy las ~400.000 ha de superintensivo del planeta — el 3,3 % de la superficie olivícola — generan cerca del 36 % de todo el AOVE mundial.",
 			items: [
 				{
 					title: "España",
@@ -319,10 +319,14 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 				{
 					title: "05 · El calendario internacional",
 					text: "El hemisferio sur cosecha en abril–julio y compite contra la frescura española justo en su punto débil. La variedad decide: ¿Koroneiki chilena de contra-temporada o picual español de diez meses? La frescura se defiende con cosecha y trazabilidad, no con adjetivos."
+				},
+				{
+					title: "06 · El capital",
+					text: "10.000–14.000 € por hectárea al implantar, riego garantizado, máquinas que pocas empresas ofrecen y variedades con licencia: el seto es un negocio de capital paciente, y el capital paciente tiene dueño. El resultado es visible: sociedades cotizadas comprando fincas y marcas (Cobram Estate adquirió California Olive Ranch en 2026 tras una ampliación de 178 millones de dólares), grupos con 7.000 hectáreas en el Alentejo y la mitad de las almazaras nuevas portuguesas con capital foráneo. El tradicional también era un negocio desigual — pero el seto alza el listón de entrada: donde antes se heredaba un olivar, ahora hay que financiar una fábrica de aceite."
 				}
 			],
 			sintesis:
-				"La competencia no es «seto contra tradicional» como bloques: es por dos recursos — el comprador de calidad y el agua con la tierra. Y en ambos, la variedad es el campo de batalla, porque es lo único que la etiqueta dice y la cata demuestra."
+				"La competencia no es «seto contra tradicional» como bloques: es por tres recursos — el comprador de calidad, el agua con la tierra y el capital que mueve a los dos. En el primero, la variedad es el campo de batalla, porque es lo único que la etiqueta dice y la cata demuestra."
 		},
 		botella: {
 			eyebrow: "07 · En tu botella",
@@ -400,6 +404,10 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			{
 				q: "¿Por qué el sistema de cultivo no aparece en la etiqueta?",
 				a: "Porque la normativa no lo exige. El consumidor puede deducirlo con cosecha, variedad y origen: son la información que sí es obligatoria y que un aceite con fundamento muestra. Si una botella solo presume de adjetivos, es señal de que no quiere que preguntes."
+			},
+			{
+				q: "¿El superintensivo concentra el sector en pocas manos?",
+				a: "Tiende a ello, y conviene decirlo sin rodeos: necesita 10.000–14.000 €/ha de inversión, riego garantizado, maquinaria y variedades con licencia, y eso deja fuera a quien no tiene capital o crédito. Los datos lo muestran: sociedades cotizadas comprando marcas y fincas, grupos con miles de hectáreas y capital foráneo en las nuevas almazaras portuguesas. El olivar tradicional también era desigual, pero el seto sube el listón de entrada. El contrapeso está en las cooperativas —que dan escala al pequeño— y en el comprador que paga por variedad, finca y cosecha: es el único mecanismo de mercado que sostiene a quien no puede competir en volumen."
 			}
 		],
 		ctaTitle: "Del seto al vaso",
@@ -598,7 +606,7 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			eyebrow: "05 · The world map",
 			title: "The hedgerow isn't an Andalusian fad: it's a global phenomenon",
 			p1:
-				"The system was born in Spain almost by accident: in the 1990s in Huesca, when vineyard-row producers tried growing olives with their straddle grape harvesters. From there it jumped across half of Spain, to France, California and five continents. Today the planet's ~400,000 ha of super high-density — 3.3% of olive area — generate close to 36% of all the world's EVOO.",
+				"The system was born in Spain in the mid-1990s, and its history is Catalan with an Aragonese start: a winegrower from the Penedès dreamed of growing olives the way vines are grown on trellises, and in 1994 that idea became the world's first commercial plantation, at Finca Valonga near Binéfar (Huesca). From the same Catalan heartland came the two founding varieties — Arbequina from Les Garrigues, Arbosana from the Penedès — the nursery that drove the system (Agromillora), and the first commercial Arbosana planting (La Boella, Tarragona, 1997). From there it jumped across half of Spain, to France, California and five continents. Today the planet's ~400,000 ha of super high-density — 3.3% of olive area — generate close to 36% of all the world's EVOO.",
 			items: [
 				{
 					title: "Spain",
@@ -657,10 +665,14 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 				{
 					title: "05 · The international calendar",
 					text: "The southern hemisphere harvests in April–July and competes against Spanish freshness exactly at its weakest point. The variety decides: a Chilean Koroneiki from the counter-season, or a ten-month-old Spanish picual? Freshness is defended with harvest and traceability, not adjectives."
+				},
+				{
+					title: "06 · Capital",
+					text: "€10,000–14,000 per hectare to establish, guaranteed irrigation, machines only a few companies offer, licensed varieties: the hedgerow is a patient-capital business, and patient capital has owners. The result is visible: listed companies buying estates and brands (Cobram Estate acquired California Olive Ranch in 2026 after a $178 million raise), groups with 7,000 hectares in the Alentejo, and half of Portugal's new mills with foreign capital. Traditional farming was already an unequal business — but the hedgerow raises the entry bar: where an olive grove used to be inherited, an oil factory now has to be financed."
 				}
 			],
 			sintesis:
-				"The competition isn't «hedgerow versus traditional» as blocks: it's over two resources — the quality buyer, and water with land. In both, the variety is the battleground, because it's the only thing the label states and tasting can prove."
+				"The competition isn't «hedgerow versus traditional» as blocks: it's over three resources — the quality buyer, water with land, and the capital that moves both. In the first, the variety is the battleground, because it's the only thing the label states and tasting can prove."
 		},
 		botella: {
 			eyebrow: "07 · In your bottle",
@@ -738,6 +750,10 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			{
 				q: "Why doesn't the farming system appear on the label?",
 				a: "Because regulations don't require it. The buyer can infer it from harvest, variety and origin: that's the information that is mandatory, and that a well-grounded oil shows. If a bottle only trades in adjectives, it's a sign it doesn't want to be asked."
+			},
+			{
+				q: "Does super high-density farming concentrate the sector in few hands?",
+				a: "It tends to, and it should be said plainly: it requires €10,000–14,000/ha, guaranteed irrigation, machinery and licensed varieties, which leaves out those without capital or credit. The data shows it: listed companies buying brands and estates, groups with thousands of hectares, foreign capital in Portugal's new mills. Traditional farming was already unequal, but the hedgerow raises the entry bar. The counterweight: cooperatives — which give small producers scale — and the buyer who pays for variety, estate and harvest: the only market mechanism that sustains those who cannot compete on volume."
 			}
 		],
 		ctaTitle: "From the hedgerow to the glass",
