@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Todo lo que necesitas saber sobre el aceite de oliva virgen extra — AOVE &amp; Co</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink-950: #101608;
+    --ink-900: #182311;
+    --ink-800: #223019;
+    --brand: #ADDD10;
+    --brand-soft: #c9e95c;
+    --cream: #F3F0E9;
+    --cream-100: #f7f5ef;
+    --cream-300: #d9d4c5;
+    --cream-500: #a39f8f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Martel Sans", "Helvetica Neue", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+    color: #26301c;
+    background: var(--cream);
+  }
+  @page { size: A4; margin: 17mm 16mm 20mm 16mm; }
+
+  .portada {
+    background: linear-gradient(160deg, var(--ink-950), var(--ink-900));
+    color: var(--cream);
+    height: 258mm;
+    overflow: hidden;
+    break-after: page;
+    padding: 38mm 14mm 16mm;
+    display: flex;
+    flex-direction: column;
+  }
+  .portada .kicker { color: var(--brand); font-size: 8.5pt; letter-spacing: .22em; font-weight: 700; }
+  .portada h1 {
+    font-size: 27pt;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-top: 10mm;
+    max-width: 150mm;
+  }
+  .portada h1 em { font-style: normal; color: var(--brand); }
+  .portada .sub { margin-top: 8mm; color: var(--cream-300); max-width: 130mm; font-size: 11pt; }
+  .portada .pie { margin-top: auto; border-top: 1px solid rgba(255,255,255,.15); padding-top: 5mm;
+    display: flex; justify-content: space-between; font-size: 8.5pt; color: var(--cream-500); }
+  .portada .pie b { color: var(--cream); }
+
+  .parte {
+    background: var(--ink-900);
+    color: var(--cream);
+    break-before: page;
+    break-after: page;
+    height: 258mm;
+    overflow: hidden;
+    padding: 50mm 14mm 14mm;
+  }
+  .parte .num { color: var(--brand); font-weight: 800; font-size: 11pt; letter-spacing: .2em; }
+  .parte h2 { font-size: 22pt; font-weight: 800; margin-top: 4mm; max-width: 140mm; line-height: 1.2; }
+  .parte p { margin-top: 6mm; color: var(--cream-300); max-width: 125mm; }
+
+  .cap {
+    break-before: page;
+    max-width: 165mm;
+  }
+  .cap .kicker { color: #6f7a10; font-size: 8pt; letter-spacing: .2em; font-weight: 700; text-transform: uppercase; }
+  .cap h2 { font-size: 17pt; font-weight: 800; color: var(--ink-950); margin-top: 2.5mm; line-height: 1.25; }
+  .cap h3 { font-size: 11.5pt; font-weight: 700; color: var(--ink-900); margin-top: 6mm; }
+  .cap p { margin-top: 3.2mm; }
+  .cap ul { margin: 3.2mm 0 0 5mm; }
+  .cap li { margin-top: 2mm; }
+  .cap ol { margin: 3.2mm 0 0 5mm; }
+  .callout {
+    margin-top: 5mm; padding: 4mm 5mm;
+    border-left: 3px solid var(--brand);
+    background: #e9e6da;
+    font-weight: 600; color: var(--ink-900);
+  }
+  .caja {
+    margin-top: 5mm; padding: 4mm 5mm;
+    border: 1px solid #cfc9b6;
+    border-radius: 3mm;
+    background: #fffdf7;
+  }
+  .caja .t { font-weight: 700; color: #6f7a10; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; }
+  .caja p { margin-top: 2mm; }
+  table { width: 100%; border-collapse: collapse; margin-top: 4mm; font-size: 9.5pt; }
+  th { text-align: left; background: var(--ink-900); color: var(--cream); padding: 2.5mm 3mm; font-size: 9pt; }
+  td { padding: 2.5mm 3mm; border-bottom: 1px solid #d8d3c2; vertical-align: top; }
+  tr:nth-child(even) td { background: #eceade; }
+
+  .indice { break-after: page; }
+  .indice h2 { font-size: 16pt; font-weight: 800; margin-top: 4mm; }
+  .indice ol { list-style: none; margin: 6mm 0 0; }
+  .indice li { margin-top: 1.6mm; font-size: 10.5pt; }
+  .indice .parte-n { font-weight: 800; color: #6f7a10; margin-top: 5mm; font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; }
+
+  .pie-fuente { margin-top: 8mm; font-size: 8.5pt; color: var(--cream-500); }
+  .creditos { font-size: 9pt; color: #55603a; }
+
+  .final { break-before: page; }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="portada">
+  <p class="kicker">AOVE &amp; Co · Valencia</p>
+  <h1>Todo lo que necesitas saber sobre el <em>aceite de oliva virgen extra</em></h1>
+  <p class="sub">De la aceituna a tu mesa: qué es, cómo se hace, cómo se juzga la calidad, qué dice la etiqueta, cómo catarlo, maridarlo, comprarlo y qué dice la ciencia. Un libro breve para comprar mejor, usar mejor y entender cada gota.</p>
+  <div class="pie">
+    <span><b>Javier Archeni</b> · AOVE &amp; Co</span>
+    <span>Diciembre 2026 · Edición 1</span>
+  </div>
+</section>
+
+<!-- INDICE -->
+<section class="cap indice">
+  <p class="kicker">Guía de lectura</p>
+  <h2>Índice</h2>
+  <ol>
+    <li class="parte-n">Parte I · Entender el aceite</li>
+    <li>1. Qué es un AOVE (y qué no)</li>
+    <li>2. La etiqueta, sin mitos</li>
+    <li>3. Del olivo a la botella</li>
+    <li>4. Cómo se juzga la calidad: el laboratorio</li>
+    <li>5. Cómo se juzga la calidad: el panel de cata</li>
+    <li class="parte-n">Parte II · El territorio</li>
+    <li>6. Las variedades: la huella de cada aceituna</li>
+    <li>7. Valencia: el AOVE de tu tierra</li>
+    <li>8. DOP e IGP: el sello que responde «de dónde»</li>
+    <li class="parte-n">Parte III · El mercado</li>
+    <li>9. Medallas y palmarés: qué dicen y qué no</li>
+    <li>10. ¿Por qué un AOVE cuesta 8 € y otro 30 €?</li>
+    <li class="parte-n">Parte IV · En tu cocina</li>
+    <li>11. Maridaje: tres preguntas y cuatro perfiles</li>
+    <li>12. Freír con AOVE, sin miedo</li>
+    <li>13. El esmorzar valenciano: el aceite invisible</li>
+    <li class="parte-n">Parte V · Salud</li>
+    <li>14. Lo que la ciencia permite decir</li>
+    <li>15. AOVE y piel: un ensayo que mide</li>
+    <li class="parte-n">Parte VI · Historia</li>
+    <li>16. El aceite de los romanos</li>
+    <li>17. La huella andalusí</li>
+    <li class="parte-n">Parte VII · Usarlo</li>
+    <li>18. El cuaderno del comprador</li>
+  </ol>
+  <p style="margin-top:10mm" class="creditos">Este libro condensa, reescrito en una sola voz, el trabajo de las publicaciones de <b>aoveyco.com</b>. Cada capítulo tiene su pie de fuentes. Contenido divulgativo: no sustituye consejo médico ni asesoría técnica.</p>
+</section>
+
+<!-- PARTE I -->
+<section class="parte">
+  <p class="num">Parte I</p>
+  <h2>Entender el aceite</h2>
+  <p>Antes de comprar, maridar o catar, hace falta una base: qué es legalmente un virgen extra, qué dice (y qué no dice) la etiqueta, cómo nace el aceite y cómo se juzga su calidad con laboratorio y panel. Con esto, el resto del libro son aplicaciones.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 1</p>
+  <h2>Qué es un AOVE (y qué no)</h2>
+  <p>AOVE son las siglas de <b>aceite de oliva virgen extra</b>. Legalmente es el aceite que se obtiene del fruto del olivo solo con procedimientos mecánicos u otros medios físicos, en condiciones que no alteren el aceite, y sin tratamiento alguno aparte del lavado, la decantación, la centrifugación y el filtrado. Sin calor industrial, sin disolventes, sin refino.</p>
+  <p>De esa frontera legal nacen las categorías, y no se deciden por marketing: se deciden por dos vías combinadas, el laboratorio y la cata. La cata —lo veremos en el capítulo 5— manda justo en la frontera que más te importa como comprador.</p>
+  <table>
+    <tr><th>Categoría</th><th>Cata (mediana del defecto principal)</th><th>Acidez</th></tr>
+    <tr><td>Virgen extra</td><td>Sin defectos (0,0) y con frutado</td><td>≤ 0,8 %</td></tr>
+    <tr><td>Virgen</td><td>Defecto leve (> 0 y ≤ 3,5)</td><td>≤ 2,0 %</td></tr>
+    <tr><td>Virgen corriente</td><td>Defecto claro (> 3,5) o sin frutado</td><td>≤ 3,3 %</td></tr>
+    <tr><td>Virgen lampante</td><td>Defecto dominante (> 6)</td><td>—</td></tr>
+  </table>
+  <p>Todo lo que lleva «refinado» (el «aceite de oliva» clásico del súper, que es refinado + virgen, o el de orujo) sale de este mapa por arriba: es un producto de proceso, no de calidad. No es peligroso ni está malo: es otro producto, con otro precio y otra función en la cocina.</p>
+  <div class="callout">La única diferencia que separa el extra del virgen la detecta una nariz, no un laboratorio. Por eso existe el catador profesional.</div>
+  <p class="pie-fuente">Fuentes: Reglamento Delegado (UE) 2022/2104; método COI/T.20/Doc. 15 (rev. 11, 2024).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 2</p>
+  <h2>La etiqueta, sin mitos</h2>
+  <p>La etiqueta del aceite parece clara hasta que comparas dos botellas. Tres mitos concentran casi toda la confusión:</p>
+  <h3>«Prensado en frío»</h3>
+  <p>La expresión legal es «extracción en frío»: aceite obtenido por debajo de 27 °C. Pero como el AOVE se elabora casi siempre en frío por diseño (calentar la pasta mata el aroma), el dato solo diferencia cuando el productor lo acredita con registro. Lo que no puedes hacer es descontarlo: si un temprano es caro, parte de su precio es mantener esa temperatura y aún así extraer menos aceite.</p>
+  <h3>«Primera presión»</h3>
+  <p>Es vocabulario de la prensa de vigas, del siglo pasado. La almazara moderna no prensa: muele y centrifuga. La aceituna se muele una vez y de esa pasta sale todo el aceite que va a salir. «Primera presión» no significa que haya una segunda que quede oculta: significa que la almazara usa otra era.</p>
+  <h3>«Suave» e «intenso»</h3>
+  <p>Es la escala sensorial certificable del Consejo Oleícola Internacional, traducida al comercio: frutado, amargo y picante se etiquetan ligero (≤ 3,0), medio (> 3,0 y ≤ 6,0) o intenso (> 6,0) cuando un panel los certifica. «Intenso» no es sinónimo de peor: en un temprano, la intensidad es la señal.</p>
+  <div class="caja"><p class="t">Los 10 segundos que valen más que todo lo anterior</p>
+  <p>Busca en la etiqueta: <b>cosecha</b> (el año; un aceite de más de 18 meses de anaquel perdió lo que lo hacía especial), <b>variedad</b>, <b>origen</b> y <b>lote</b>. Un aceite que sabe lo que es lo dice; el que espera que no preguntes no lo hace.</p></div>
+  <p class="pie-fuente">Fuente: guía «La etiqueta sin mitos» de AOVE &amp; Co; Reglamento Delegado (UE) 2022/2104.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 3</p>
+  <h2>Del olivo a la botella</h2>
+  <p>Entre el olivar y tu cocina hay una cadena corta en días y larga en decisiones. Recórrela una vez y entenderás el 80 % de las diferencias de precio y de sabor.</p>
+  <h3>El patio: recepción y selección</h3>
+  <p>La almazara pesa, muestrea y separa calidades: fruto sano de árbol por un lado; suelo, picado o fermentado por otro. Se limpia, se lava y se muele lo antes posible. Cada día de espera en troje cuesta frescura: la aceituna atrojada fermenta y esa fermentación acaba en tu vaso como defecto.</p>
+  <h3>La molienda y el batido: donde nace el aroma</h3>
+  <p>Al moler la aceituna se rompe la célula y se activan las enzimas del propio fruto que generan el aroma (la ruta de la lipoxigenasa, con sus compuestos C6: la nota verde de «hierba y hoja»). La batidora luego agrupa las gotas de aceite: tiempo y temperatura son los dos mandos. Batidos de 30–45 minutos a temperatura controlada conservan fenoles y notas verdes; batir largo y caliente «aplana» el aceite y llega a cocinarlo por dentro (el defecto «cocido» de la ficha de cata).</p>
+  <h3>Extracción y conservación</h3>
+  <p>La pasta centrifugada (dos o tres fases) separa aceite, agua vegetal y alperujo. El aceite se guarda en depósitos inertados, frescos y sin luz, y se envasa con un análisis por lote. La máquina manda en este resultado —y las máquinas hablan italiano, sueco y alemán: Pieralisi, desde los años 1930, Alfa Laval y GEA—. Quien fabrica el decánter decide temperatura, agua y polifenoles, y eso acaba en tu botella.</p>
+  <h3>El idioma de los números del patio</h3>
+  <p>De cada 100 kilos de aceituna, según humedad y madurez, salen 14–23 litros. El agricultor calcula rendimiento sobre su fruta; la almazara, sobre el aceite húmedo que sale del decánter: por eso «el 22 % del agricultor» no es «el 19,5 % de la almazara». Un temprano cuidado baja al 14–17 %: 5–7 kilos de fruta por litro. La fruta del aceite caro no solo es más cara: hace falta más.</p>
+  <div class="callout">El gran aceite casi siempre fue una gran recepción: lo que la almazara respeta al recibir es lo que tu copa respeta al servir.</div>
+  <p class="pie-fuente">Fuentes: guías «Del 22 % del agricultor…», «Controles de almazara» y «Por qué tu almazara habla italiano» de AOVE &amp; Co; Angerosa et al. (2001, 2004).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 4</p>
+  <h2>Cómo se juzga la calidad: el laboratorio</h2>
+  <p>Cada lote de aceite pasa por un cuadro de análisis que la normativa fija por categoría. Cuatro números dominan:</p>
+  <table>
+    <tr><th>Parámetro</th><th>Qué mide</th><th>Límite del extra</th></tr>
+    <tr><td>Acidez libre</td><td>Ácidos grasos libres: degradación del fruto (no «acidez de sabor»)</td><td>≤ 0,8 %</td></tr>
+    <tr><td>Peróxidos</td><td>Oxidación primaria</td><td>≤ 20 meq O₂/kg</td></tr>
+    <tr><td>Absorbancia UV (K232 / K270 / ΔK)</td><td>Oxidación secundaria; el ΔK delata refinación encubierta</td><td>≤ 2,50 / ≤ 0,22 / ≤ 0,010</td></tr>
+    <tr><td>Humedad e impurezas</td><td>Restos de agua vegetal y sólidos</td><td>≤ 0,2 % / ≤ 0,1 %</td></tr>
+  </table>
+  <p>La moraleja técnica que sirve para comprar: la analítica es necesaria, pero no alcanza. Un aceite puede aprobar todo el cuadro y suspender la cata (un atranjado suave de fruta esperada días apenas mueve la acidez). El catador profesional vale justo en esa zona que el laboratorio no ve.</p>
+  <div class="caja"><p class="t">Tu mini-control en casa</p>
+  <p>Sin laboratorio, la casa tampoco está desarmada: catar el aceite con pan o en vaso al abrir la botella y volver a hacerlo una semana después. Si la segunda cata es más plana o amanece a nuez vieja, la botella está oxidando más rápido de lo que debería. Y si la acidez se percibiera como agria en boca, el aceite ya no es extra: el sabor no mide acidez libre, pero la degradación que la produce también se huele.</p></div>
+  <p class="pie-fuente">Fuente: guía «Controles de almazara en llano» de AOVE &amp; Co; Reglamento de Ejecución (UE) 2022/2105.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 5</p>
+  <h2>Cómo se juzga la calidad: el panel de cata</h2>
+  <p>Que un aceite sea «virgen extra» no lo decide una nariz famosa ni el laboratorio solo. Lo decide un <b>panel</b>: entre 8 y 12 catadores seleccionados, entrenados y examinados que puntúan a ciegas y dejan que hable la mediana. El método es del Consejo Oleícola Internacional y está en el corazón de todas las certificaciones serias.</p>
+  <h3>El protocolo, en números</h3>
+  <ul>
+    <li>Copa normalizada con 14–16 ml de aceite, tapada con vidrio de reloj, codificada.</li>
+    <li>Temperatura de cata: 28 °C ± 2 °C (bajo se volatiliza poco; alto genera olores de aceite calentado).</li>
+    <li>Máximo 4 muestras por sesión, 3 sesiones al día; el paladar se limpia con un trozo de manzana de unos 15 g.</li>
+    <li>Olfacción de hasta 30 segundos; luego un sorbo de ~3 ml distribuido por toda la boca, con inspiraciones retronasales, y se traga: el picante se valora hasta la garganta.</li>
+    <li>Cada catador anota intensidades en una ficha con escalas; el jefe de panel calcula <b>medianas</b> y exige que el resultado sea estable (coeficiente de variación ≤ 20 %).</li>
+  </ul>
+  <h3>La decisión</h3>
+  <p>Con la mediana del defecto más intenso y la del frutado, el aceite se clasifica: extra (sin defectos y con frutado), virgen (defecto leve), corriente (defecto claro o sin frutado) y lampante (defecto dominante). La mediana, no la media, hace el sistema robusto: un catador desviado no puede torcer la categoría.</p>
+  <div class="callout">Sin protocolo, catar es opinar. Con protocolo, catar es medir.</div>
+  <p class="pie-fuente">Fuentes: COI/T.20/Doc. 15 (rev. 11, 2024) y COI/T.20/Doc. 14; guía «Así trabaja un panel de cata» de AOVE &amp; Co.</p>
+</section>
+
+<!-- PARTE II -->
+<section class="parte">
+  <p class="num">Parte II</p>
+  <h2>El territorio</h2>
+  <p>El aceite no es abstracción: tiene variedad, finca y nombre de lugar. Esta parte da nombre a la aceituna, presenta el AOVE valenciano y explica el único sello que responde con expediente a la pregunta «¿de dónde viene esto?».</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 6</p>
+  <h2>Las variedades: la huella de cada aceituna</h2>
+  <p>El olivo tiene cientos de variedades cultivadas; para AOVE, veinticuatro concentran lo esencial y son las que manda conocer. Las grandes del volumen español son la <b>picual</b> (intensa, amarga, picante, gran estabilidad), la <b>arbequina</b> (suave, almendrada), la <b>hojiblanca</b> (equilibrada con final picante), la <b>cornicabra</b> (frutado verde, amable y estable), y en el arco mediterráneo la <b>picudo</b>, la <b>lechín</b>, la <b>empeltre</b> o la <b>cornezuelo</b>.</p>
+  <p>En la Comunitat Valenciana el paisaje cambia: <b>farga</b>, <b>villalonga</b> y otras variedades locales con siglos de historia y perfiles más ligeros y delicados, muchas veces en aceites de sierra. La variedad no es una etiqueta decorativa: es el primer predictor del perfil sensorial que vas a recibir.</p>
+  <div class="caja"><p class="t">Cómo practicar</p>
+  <p>Cata dos aceites de variedades distintas con el mismo pan, a ser posible de cosecha del año, y anota tres cosas por cada uno: qué recuerda (hierba, alcachofa, almendra, manzana…), cómo de amargo es y dónde sientes el picor. Eso ya es una ficha de cata en miniatura.</p></div>
+  <p class="pie-fuente">Fuente: guía «Variedades de aceituna» de AOVE &amp; Co (las 24 principales, ordenadas por superficie destinada a aceite).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 7</p>
+  <h2>Valencia: el AOVE de tu tierra</h2>
+  <p>Si buscas aceite de oliva virgen extra en Valencia —llámese gourmet o premium, es el mismo producto con otras palabras—, esta es la forma de mirar antes de pagar: el territorio tiene variedades propias (farga, villalonga y las de las sierras del interior), productores pequeños que envasan micro-lotes de temprano, y un mercado donde la etiqueta honesta vale más que el adjetivo.</p>
+  <p>Los criterios son los de siempre, con acento local: pide <b>cosecha</b>, <b>variedad</b>, <b>origen</b> y <b>formato</b>; desconfía del «temprano» o del «gourmet» sin datos; y compara siempre el <b>precio por litro</b>. El precio alto no garantiza calidad: la información que lo acompaña sí ayuda a decidir.</p>
+  <p>Y un principio que define este libro y al proyecto que lo escribe: aquí no se vende aceite. Se acerca a productores, tiendas y personas que quieren entender lo que compran. La guía es una forma de mirar la etiqueta, el territorio y la copa antes de decidir — no un catálogo.</p>
+  <div class="callout">Si solo buscas un aceite neutro para cocinar, no necesitas pagar el precio de un gourmet. Si buscas cosecha reciente, variedad identificada y proceso cuidado, el precio suele reflejar el trabajo.</div>
+  <p class="pie-fuente">Fuente: guía «Aceite de oliva virgen extra en Valencia» de AOVE &amp; Co.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 8</p>
+  <h2>DOP e IGP: el sello que responde «de dónde»</h2>
+  <p>Cuando una botella dice «Denominación de Origen Protegida», no promete el mejor aceite del mundo. Promete algo más raro y más verificable: que todo el aceite salió de una zona delimitada, según un <b>pliego de condiciones público</b>, controlado lote a lote por un organismo certificador. Es el único sello que responde con nombre y expediente a la pregunta «¿de dónde viene esto?».</p>
+  <p>El mapa español suma 33 DOPs y 3 IGPs, y se mueve: en octubre de 2025 se anuló la DOP Aceite de la Comunitat Valenciana, en verano de 2026 se registró la nueva <b>Sierras Espadán y Calderona</b> y en septiembre de 2026 la <b>Valle del Tiétar</b>. El sello es la prueba, no la promesa: si la botella dice DOP, el lote debe poder demostrar su expediente.</p>
+  <table>
+    <tr><th>Sello</th><th>Qué garantiza</th><th>Cómo verificarlo</th></tr>
+    <tr><td>DOP</td><td>Todo el ciclo (producción, transformación y envasado) en la zona del pliego</td><td>Contra-sello, número de lote y registro en el organismo de control</td></tr>
+    <tr><td>IGP</td><td>Vínculo reconocido con la zona (más flexible)</td><td>Mismo mecanismo, pliego propio</td></tr>
+    <tr><td>Marca sin sello</td><td>Lo que diga la etiqueta… y lo que puedas comprobar</td><td>Cosecha, variedad, origen, premios con fuente</td></tr>
+  </table>
+  <p class="pie-fuente">Fuente: guía «Las DOPs e IGPs del AOVE en España» de AOVE &amp; Co (mapa actualizado a diciembre de 2026).</p>
+</section>
+
+<!-- PARTE III -->
+<section class="parte">
+  <p class="num">Parte III</p>
+  <h2>El mercado</h2>
+  <p>Dos capítulos para comprar con cabeza: cómo leer un palmaré de premios con datos en la mano, y qué hay exactamente detrás de los 8 € y los 30 € de la estantería.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 9</p>
+  <h2>Medallas y palmarés: qué dicen y qué no</h2>
+  <p>Las listas de «mejores aceites del mundo» llenan estanterías y anuncios. Que sirven, sirve; que lo cuenten entero también importa. En la campaña 2025/26, cruzando <b>591 registros de 8 listas</b> de premios (podios, menciones y guías) aparece una foto que ninguna lista sola enseña: geografía (dónde se concentran los premiados), tipos de premio (no todas las fichas son una medalla de cata: una de cada diez son rankings de almazaras, packaging o categorías de finca, extracción, cantidad o precio) y consenso (los aceites que repiten en varias listas).</p>
+  <p>La lectura útil para ti:</p>
+  <ul>
+    <li>Una medalla es <b>prescripción</b>: un panel independiente prefirió esa botella entre cientos. Es un buen punto de partida para probar.</li>
+    <li>No es la calidad absoluta: es la preferencia de un panel concreto, en una fecha concreta.</li>
+    <li>La verificación está en poder comprobar qué premio, de qué año y con qué fuente. Una etiqueta con tres laureles sin fuente no te dice nada.</li>
+  </ul>
+  <div class="callout">El premio que más vale es el que puedes reprobar: si catarlo en casa te sorprende, la marca ganó algo más que un concurso.</div>
+  <p class="pie-fuente">Fuente: análisis «Lo que un palmaré no te cuenta» y guía de premios 2025/26 de AOVE &amp; Co (591 registros, 8 fuentes).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 10</p>
+  <h2>¿Por qué un AOVE cuesta 8 € y otro 30 €?</h2>
+  <p>En la misma estantería conviven aceites a 8 y a 30 euros el litro. No es magia ni trampa: hay <b>seis eslabones</b> entre la aceituna y tu cocina, y cada uno suma su parte.</p>
+  <ol>
+    <li><b>Aceituna.</b> Un temprano cuidado da 14–17 % de rendimiento: 6–7 kg de fruta por litro, recogidos en verde, en vuelo, con más horas de mano de obra.</li>
+    <li><b>Elaboración.</b> Molturar en 24 horas, batido corto y frío, laboratorio por partida: protege aromas y cuesta energía y tiempo. El aceite barato bien hecho existe — lo que casi nunca es barato es el temprano en botella pequeña.</li>
+    <li><b>Escala.</b> Quien envasa 1.000 litros reparte sus costes fijos entre muy pocas botellas; quien mueve cientos de miles los diluye. El precio por botella no dice lo que vale el aceite: dice cuántas botellas comparten el papeleo.</li>
+    <li><b>Botella.</b> Vidrio oscuro, cierre, etiqueta, lote, análisis. Desde 2025 el aceite de oliva paga un IVA superreducido del 4 %: el precio ya lo lleva dentro.</li>
+    <li><b>Camino.</b> En diciembre de 2026 el virgen extra cotiza en origen a unos 3 €/kg (≈ 2,70 €/litro). Si pagas 8 €, unos 5 € son camino: envasado, transporte, distribución y margen de tienda. En tienda especializada, el productor suele percibir cerca de la mitad del precio de etiqueta.</li>
+    <li><b>Nombre.</b> Marca, catas, concursos y guías. La marca buena justifica su precio con datos en la etiqueta; la otra, con adjetivos.</li>
+  </ol>
+  <div class="caja"><p class="t">Tres escenarios de compra</p>
+  <p><b>El 8 € bien gastado:</b> extra de súper con cosecha del año para cocinar a diario, o granel de cooperativa de confianza. Es exactamente para eso.<br>
+  <b>El 30 € que vale:</b> cosecha temprana del año, variedad singular, producción pequeña, envase reciente y algo verificable. Para consumir en crudo.<br>
+  <b>El 30 € de humo:</b> botella bonita sin cosecha, sin variedad y sin fuente. Tu dinero va a la caja, no al olivar.</p></div>
+  <p class="pie-fuente">Fuentes: guía «¿Por qué un AOVE cuesta 8 € y otro 30 €?» de AOVE &amp; Co; Poolred/MAPA/Junta de Andalucía (dic. 2026); Agencia Tributaria (IVA 4 %).</p>
+</section>
+
+<!-- PARTE IV -->
+<section class="parte">
+  <p class="num">Parte IV</p>
+  <h2>En tu cocina</h2>
+  <p>El aceite se entiende comprando, pero se demuestra cocinando. Tres capítulos prácticos: cómo elegir por perfil, qué pasa con el humo, y un ritual valenciano que siempre dependió del aceite sin nombrarlo.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 11</p>
+  <h2>Maridaje: tres preguntas y cuatro perfiles</h2>
+  <p>No hay un aceite perfecto para cada plato: hay acuerdos mejores o peores. El método que no falla:</p>
+  <ol>
+    <li><b>¿De qué peso es el plato?</b> Un gazpacho de tomate no pesa como un guiso.</li>
+    <li><b>¿Qué manda en boca?</b> Amargor vegetal, acidez, dulzor, ahumado.</li>
+    <li><b>¿Se sirve crudo o se cocina?</b> Cocinar y terminar en crudo pueden pedir aceites distintos.</li>
+  </ol>
+  <p>Con eso, elige entre cuatro perfiles: <b>delicado</b> (frutado ligero, para pescados blancos, postres lácticos, lechugas), <b>medio</b> (el todoterreno de sopas, legumbres y verduras), <b>intenso redondo</b> (herbáceo y con cuerpo, para verdes intensas, asados y patata asada) y <b>intenso picante</b> (el que corta la fritura, sostiene el tomate con cebolla y termina cualquier plato en crudo con autoridad).</p>
+  <p>Reglas que salen de la práctica: <b>amargo con amargo se entiende</b> (un verde con pulso acompaña alcachofa y endivia sin pelea), la <b>patata manda según preparación</b> (hervida pide ligero; asada con pimienta, intenso picante) y el <b>tomate pide un aceite de verdad</b>, no un chorrito tímido.</p>
+  <div class="callout">Dos lógicas, dos formas de acertar: afinidad (el aceite comparte notas con el plato) o contraste (el aceite corta la grasa o el dulzor).</div>
+  <p class="pie-fuente">Fuente: guía «Maridaje por variedad» de AOVE &amp; Co (más de 30 cruces con su porqué).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 12</p>
+  <h2>Freír con AOVE, sin miedo</h2>
+  <p>Dicen que el virgen extra no vale para freír porque humea antes. Los datos abiertos dicen otra cosa, y el matiz importa: <b>humear antes y aun así degradarse menos no son ideas contrarias</b>. El punto de humeo depende de la limpieza del aceite y de sus ácidos libres, y el AOVE se degrada más despacio que otros aceites al calor, gracias a su carga de fenoles y vitamina E.</p>
+  <p>La aplicación práctica:</p>
+  <ul>
+    <li>Para frituras a fuego medio y rehogados, el AOVE va perfectamente; vigila el humo como termómetro visual y baja el fuego si aparece.</li>
+    <li>El aceite de freír lo que quiere es que no lo sangres: temperatura estable, no mezclar aceites nuevos con quemados y filtrar al terminar si piensas reutilizar.</li>
+    <li>Reserva el gran garrafa para la sartén y la botella pequeña para el crudo: cada formato en su trabajo.</li>
+  </ul>
+  <div class="caja"><p class="t">El error más común</p>
+  <p>Comprar el aceite más caro para freír. El calor limpia matices: para la sartén basta cosecha reciente y honestidad. Lo mejor que tienes, en crudo.</p></div>
+  <p class="pie-fuente">Fuente: guía «Freír sin miedo» de AOVE &amp; Co (datos abiertos, estudios enlazados).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 13</p>
+  <h2>El esmorzar valenciano: el aceite invisible</h2>
+  <p>A media mañana Valencia no almuerza: <b>esmorza</b>. Bocadillo grande, pan de verdad, cacaus y <b>cremaet</b>. El ritual nació en la huerta, cuando el campo pedía reponer fuerzas, y sobrevivió al asfalto intacto: albañiles, notarios y turnos de noche en la misma mesa de fórmica. El brunch se fotografía; el esmorzar se recuerda.</p>
+  <p>El aceite siempre estuvo ahí, pero invisible: en el pan, en el tomate restregado, en el <b>alioli de mortero</b> (aceite y ajo batidos a pulso) y en el chorro final en crudo. Nombrarlo no complica el almuerzo: enseña a pedir mejor en el bar de siempre.</p>
+  <div class="caja"><p class="t">Pedir mejor, sin complicarlo</p>
+  <p>Un alioli de mortero pide un aceite que no esconda el ajo: un medio con carácter. Un bocata de «tapas» con aceite en crudo por encima gana con un intenso. Y si el bar no pregunta por el aceite, pregúntale tú: es la forma más barata de subir el nivel del esmorzar de toda la mesa.</p></div>
+  <p class="pie-fuente">Fuente: guía «Esmorzar valenciano con AOVE» de AOVE &amp; Co.</p>
+</section>
+
+<!-- PARTE V -->
+<section class="parte">
+  <p class="num">Parte V</p>
+  <h2>Salud</h2>
+  <p>Sobre aceite de oliva y salud hay más de 15.000 referencias científicas. Lo responsable no es repetir titulares: es separar lo que la ley deja decir, lo que el gran estudio demostró y lo que el ensayo más reciente midió.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 14</p>
+  <h2>Lo que la ciencia permite decir</h2>
+  <p>En la UE las declaraciones de salud están tasadas por el Reglamento 432/2012. Solo valen estas, y solo con su condición:</p>
+  <ul>
+    <li><b>Polifenoles y lípidos:</b> «los polifenoles del aceite de oliva contribuyen a la protección de los lípidos de la sangre frente al daño oxidativo». Condición: <b>20 g al día</b> de un aceite con al menos <b>5 mg de hidroxitirosol</b> y derivados.</li>
+    <li><b>Oleico y colesterol:</b> sustituir grasas saturadas por insaturadas ayuda a mantener el colesterol normal: cambia mantequilla o palma por AOVE, no lo sumes encima.</li>
+    <li><b>Vitamina E:</b> contribuye a la protección de las células frente al daño oxidativo; los vírgenes la aportan de forma natural.</li>
+  </ul>
+  <p>Ninguna habla de curar ni de prevenir enfermedades: todas de proteger y mantener. Y el gran estudio detrás del titular es el <b>PREDIMED</b>: 7.447 personas de alto riesgo cardiovascular, dieta mediterránea con un litro semanal de virgen extra frente a dieta baja en grasa. Resultado: un <b>30 % menos de ictus</b>; la mortalidad cardiovascular no resultó significativa salvo en diabéticos. Se retractó en 2018 por fallos de aleatorización y se republicó corregido, con las mismas conclusiones: contarlo no lo debilita, lo hace creíble.</p>
+  <div class="callout">La frase completa y honesta: 20 g al día (dos cucharadas) de un virgen extra con fenoles, dentro de un patrón de dieta de verdad. Lo demás es contexto, no promesa.</div>
+  <p class="pie-fuente">Fuente: guía «AOVE y salud» de AOVE &amp; Co; Reglamento (UE) 432/2012; PREDIMED (N Engl J Med, 2013 y republicación 2018).</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 15</p>
+  <h2>AOVE y piel: un ensayo que mide</h2>
+  <p>El aceite de oliva lleva milenios en la piel —jabones, ungüentos, rituales—, pero la tradición no es evidencia. En 2025 apareció un ensayo clínico aleatorizado que midió en piel humana sana qué hace una aplicación tópica, y su resultado es interesante porque es modesto y tiene límites: hidratación real y pasajera, sin efectos milagrosos.</p>
+  <p>Y hay una segunda parte que el marketing omite: el mismo aceite que hidrata a los cinco minutos puede, <b>usado a diario durante semanas, debilitar la barrera cutánea</b>. Entender ambas cosas a la vez —sin vender la primera y sin esconder la segunda— es el criterio.</p>
+  <div class="caja"><p class="t">Tres carriles que no se mezclan</p>
+  <p><b>Comer:</b> ahí es donde el aceite tiene su evidencia sólida. <b>Cosmético:</b> uso puntual, no rutina diaria. <b>Medicina:</b> eso lo decide un dermatólogo, no una etiqueta. Si un producto te promete lo tres a la vez, empieza a descontar.</p></div>
+  <p class="pie-fuente">Fuente: guía «Aceite de oliva y piel» de AOVE &amp; Co (ensayo de 2025 y lectura de cremas «de oliva»).</p>
+</section>
+
+<!-- PARTE VI -->
+<section class="parte">
+  <p class="num">Parte VI</p>
+  <h2>Historia</h2>
+  <p>Dos capítulos de perspectiva larga: qué sabemos (y qué no) del aceite que consumía Roma, y la herencia andalusí que todavía usas a diario sin saberlo.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 16</p>
+  <h2>El aceite de los romanos</h2>
+  <p>El escenario es la campiña de Jaén a finales del siglo I a.C.: se arrancan acequias ibéricas de riego y se plantan hileras de olivos; un siglo después, molinos de seis prensas muelen más de un millón de kilos por cosecha. Todo sale hacia Roma en ánforas <b>Dressel 20</b>: barcaza fluvial por el Guadalquivir, nave de altura hasta Ostia, y río arriba hasta los almacenes junto al Aventino. Las ánforas vacías acabaron formando el Monte Testaccio: una colina de restos de envases que hoy es el gran archivo del comercio del aceite romano.</p>
+  <p>Pero cuidado con la trampa nostálgica: saber que se hacía aceite no es saber cómo se cataba. De qué variedad era, si se recogía verde o si era «extra» al gusto actual, no hay prueba. Lo que hay son volúmenes, logística y una lección: el aceite siempre fue negocio a escala, no nostalgia.</p>
+  <div class="callout">Del aceite romano sabemos cuánto se movía, por dónde y en qué vasijas. Su sabor no lo sabemos: y no lo sabemos con datos, que es la forma honrada de no saberlo.</div>
+  <p class="pie-fuente">Fuente: guía «¿Qué aceite consumían los romanos?» de AOVE &amp; Co.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 17</p>
+  <h2>La huella andalusí</h2>
+  <p>El olivo no llegó a la península con el islam: los romanos ya lo cultivaban a escala industrial. Lo que cambió en al-Ándalus fue el mundo alrededor del árbol, y deja tres herencias comprobables:</p>
+  <ul>
+    <li><b>El léxico.</b> Del árabe andalusí salen palabras que usas cada día: <b>aceite</b> (del árabe <i>az-zayt</i>), <b>aceituna</b>, <b>almazara</b> («el lugar de la molienda»), <b>candil</b>. Hablas andalusí cada vez que compras aceite.</li>
+    <li><b>El paisaje hidráulico.</b> Acequias, aljibes y la organización de huertas y alquerías en pequeñas comunidades de labradores: un modelo de regadío que todavía riega parte de la Comunitat Valenciana.</li>
+    <li><b>La tecnología doméstica.</b> El candil de aceite alumbró las casas durante siglos: el mismo producto, otra función.</li>
+  </ul>
+  <p>No son «inventos árabes» en abstracto: son nombres, agua y luz con nombre y fecha. Y explican por qué el mapa del aceite valenciano se entiende mejor mirando sus acequias que su publicidad.</p>
+  <p class="pie-fuente">Fuente: guía «El aceite andalusí: palabras, regadío y luz» de AOVE &amp; Co.</p>
+</section>
+
+<!-- PARTE VII -->
+<section class="parte">
+  <p class="num">Parte VII</p>
+  <h2>Usarlo</h2>
+  <p>Todo lo anterior cabe en una página. Esta es: el cuaderno del comprador, con lo que hay que mirar antes de pagar, cómo conservar una botella abierta y qué memorizar de todo el libro.</p>
+</section>
+
+<section class="cap">
+  <p class="kicker">Capítulo 18</p>
+  <h2>El cuaderno del comprador</h2>
+  <h3>Antes de pagar: cuatro preguntas</h3>
+  <ol>
+    <li><b>¿Cuánto cuesta el litro?</b> Compara por litro, nunca por botella.</li>
+    <li><b>¿De qué cosecha es?</b> Más de 18 meses de anaquel ya perdió lo especial.</li>
+    <li><b>¿Qué variedad y de dónde?</b> Si lo dice, es aceite que sabe lo que es.</li>
+    <li><b>¿Qué hay verificable?</b> Un premio con fuente, una DOP/IGP con contra-sello, un panel técnico.</li>
+  </ol>
+  <h3>Después de pagar: conservar</h3>
+  <ul>
+    <li>Aléjalo del enemigo triple: <b>luz, calor y aire</b>. Oscuro, fresco y bien cerrado.</li>
+    <li>Para crudo, botella pequeña (menos tiempo abierto, mejor última gota); para la sartén, garrafa si lo consumes rápido.</li>
+    <li>El granel de confianza es una gran compra para cocinar; no protege del aire para el consumo en crudo.</li>
+    <li>Una botella abierta se catará distinta al mes siguiente: no lo consideres un defecto del productor, consiéntelo planeando consumo.</li>
+  </ul>
+  <h3>Lo que te llevas del libro</h3>
+  <ul>
+    <li>La categoría la decide el panel; el precio lo compone la cadena: aceite, escala, envase, camino y marca.</li>
+    <li>«Prensado en frío» es historia; «extracción en frío» es dato. La cosecha manda sobre todo lo demás.</li>
+    <li>En crudo, lo mejor que puedas justificar; en la sartén, cosecha reciente y honestidad.</li>
+    <li>20 g al día de un virgen con fenoles es la única frase de salud completa que la ley deja decir.</li>
+    <li>Y una a la que no pongamos número: pregunta por el aceite donde comas y compres. La pregunta es la herramienta más barata del mercado.</li>
+  </ul>
+  <div class="callout">Entender el precio es entender el aceite. Entender el aceite es comprar mejor. Y comprar mejor, con el tiempo, es cultivar un territorio: el tuyo.</div>
+</section>
+
+<!-- FUENTES -->
+<section class="cap final">
+  <p class="kicker">Cierre</p>
+  <h2>Fuentes y créditos</h2>
+  <h3>Marco normativo y método</h3>
+  <ul>
+    <li>Reglamento Delegado (UE) 2022/2104 y Reglamento de Ejecución (UE) 2022/2105 (EUR-Lex).</li>
+    <li>COI/T.20/Doc. 15/Rev. 11 (2024) y COI/T.20/Doc. 14 — Consejo Oleícola Internacional (internationaloliveoil.org).</li>
+    <li>Reglamento (UE) 432/2012 (declaraciones autorizadas de salud); PREDIMED, N Engl J Med 2013 y republicación 2018.</li>
+    <li>MAPA — Laboratorio Arbitral, nota interpretativa del cambio normativo (2022).</li>
+    <li>Datos de mercado (diciembre de 2026): Poolred, MAPA, Junta de Andalucía; IVA del 4 %: Agencia Tributaria.</li>
+  </ul>
+  <h3>De dónde sale este libro</h3>
+  <p>Todos los capítulos desarrollan y condensan, en una sola voz, las publicaciones del hub <b>publicaciones</b> de <b>aoveyco.com</b>: la etiqueta sin mitos, controles de almazara, porcentajes de la aceituna, panel de cata, variedades, Valencia, DOPs e IGPs, premios, precio del AOVE, maridaje, freír sin miedo, esmorzar valenciano, salud, piel, romanos y al-Ándalus. En cada capítulo está su pie de fuente con enlaces a las guías originales.</p>
+  <div class="caja">
+    <p class="t">Sobre este libro</p>
+    <p>Edición 1 · diciembre de 2026 · <b>Javier Archeni — AOVE &amp; Co, Valencia</b>. Descarga gratuita desde aoveyco.com. Puedes compartirlo tal cual; no modificarlo ni venderlo. Este material es divulgativo: no sustituye consejo médico ni asesoría técnica. Si haces AOVE, lo vendes o quieres colaborar: aoveyco.com/contacto</p>
+  </div>
+</section>
+
+</body>
+</html>
