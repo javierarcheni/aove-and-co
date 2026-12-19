@@ -35,6 +35,7 @@ const precioPath = pathFor('historiaPrecio', lang)
 const superintensivoPath = pathFor('historiaSuperintensivo', lang)
 const fisicaPath = pathFor('historiaFisica', lang)
 const fraudePath = pathFor('historiaFraude', lang)
+const marcasBlancasPath = pathFor('marcasBlancas', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -68,7 +69,8 @@ const contentItems = [
 	{ pageId: 'historiaPrecio' as const, title: copy.precioTitle },
 	{ pageId: 'historiaSuperintensivo' as const, title: copy.superintensivoTitle },
 	{ pageId: 'historiaFisica' as const, title: copy.fisicaTitle },
-	{ pageId: 'historiaFraude' as const, title: copy.fraudeTitle }
+	{ pageId: 'historiaFraude' as const, title: copy.fraudeTitle },
+	{ pageId: 'marcasBlancas' as const, title: copy.marcasTitle }
 ]
 const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
 const tarjetasGuias = [
@@ -93,7 +95,8 @@ const tarjetasGuias = [
 	{ path: precioPath, cat: 'herramientas', track: 'cta_historias_precio', titulo: copy.precioTitle, texto: copy.precioText },
 	{ path: superintensivoPath, cat: 'estandares', track: 'cta_historias_superintensivo', titulo: copy.superintensivoTitle, texto: copy.superintensivoText },
 	{ path: fisicaPath, cat: 'estandares', track: 'cta_historias_fisica', titulo: copy.fisicaTitle, texto: copy.fisicaText },
-	{ path: fraudePath, cat: 'herramientas', track: 'cta_historias_fraude', titulo: copy.fraudeTitle, texto: copy.fraudeText }
+	{ path: fraudePath, cat: 'herramientas', track: 'cta_historias_fraude', titulo: copy.fraudeTitle, texto: copy.fraudeText },
+	{ path: marcasBlancasPath, cat: 'herramientas', track: 'cta_historias_marcas', titulo: copy.marcasTitle, texto: copy.marcasText }
 ]
 const pillActiva =
 	'rounded-full border border-brand-400 bg-brand-400 px-4 py-1.5 text-xs font-bold text-ink-950 transition'

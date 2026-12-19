@@ -83,6 +83,8 @@ export const historiasHub: Record<
 		fisicaText: string;
 		fraudeTitle: string;
 		fraudeText: string;
+		marcasTitle: string;
+		marcasText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -221,6 +223,9 @@ export const historiasHub: Record<
 		fraudeTitle: "El fraude del AOVE: dónde se esconde",
 		fraudeText:
 			"Los controles de la UE, las operaciones policiales y los cinco escondites del aceite vendido como extra.",
+		marcasTitle: "Mapa de marcas blancas del AOVE",
+		marcasText:
+			"Quién envasa el AOVE de Mercadona, Lidl, Día, Alcampo, Carrefour, Eroski y Consum, con fuentes fechadas.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -359,6 +364,9 @@ export const historiasHub: Record<
 		fraudeTitle: "EVOO fraud: where it hides",
 		fraudeText:
 			"EU controls, police operations and the five hiding places of oil sold as extra virgin — with official data.",
+		marcasTitle: "Private-label EVOO map",
+		marcasText:
+			"Who bottles the EVOO of Mercadona, Lidl, Día, Alcampo, Carrefour, Eroski and Consum, with dated sources.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

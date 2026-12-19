@@ -1,0 +1,255 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import { marcasCopy } from '../data/marcas-copy'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = marcasCopy[lang]
+
+const homePath = pathFor('home', lang)
+const historiasPath = pathFor('historias', lang)
+const fraudePath = pathFor('historiaFraude', lang)
+const proveedoresPath = pathFor('proveedores', lang)
+const contactoPath = pathFor('contacto', lang)
+const currentPath = pathFor('marcasBlancas', lang)
+
+const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB', {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(new Date('2026-12-19T00:00:00'))
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Article',
+			headline: `${copy.h1Lead} ${copy.h1Highlight}`,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			datePublished: '2026-12-19',
+			dateModified: '2026-12-19',
+			image: 'https://aoveyco.com/og-aove-co.jpg',
+			author: { '@type': 'Person', name: 'Javier Archeni' },
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com',
+				logo: 'https://aoveyco.com/apple-touch-icon.png'
+			},
+			mainEntityOfPage: `https://aoveyco.com${currentPath}`
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: copy.breadcrumbHome, item: `https://aoveyco.com${homePath}` },
+				{ '@type': 'ListItem', position: 2, name: copy.breadcrumbHistorias, item: `https://aoveyco.com${historiasPath}` },
+				{ '@type': 'ListItem', position: 3, name: copy.breadcrumbCurrent, item: `https://aoveyco.com${currentPath}` }
+			]
+		}
+	]
+}
+---
+
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<a href={historiasPath} class="hover:text-brand-300">{copy.breadcrumbHistorias}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+			<p class="kicker mt-8">
+				{copy.badge}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<p class="mt-4 max-w-3xl text-[11px] leading-relaxed text-cream-500">
+				{copy.heroNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl space-y-4 px-4 py-12 leading-relaxed text-cream-100 sm:px-6">
+			{copy.intro.map((paragraph) => <p>{paragraph}</p>)}
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<div class="grid gap-4 md:grid-cols-3">
+				{copy.hallazgos.map((item) => (
+					<div class="rounded-3xl border border-brand-400/30 bg-gradient-to-br from-ink-800 to-ink-950 p-6">
+						<h2 class="font-display text-xl font-bold text-brand-300">{item.title}</h2>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.cadenasTitle}</h2>
+			{copy.cadenas.map((cadena) => (
+				<div class="mt-10 rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-8">
+					<div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+						<h3 class="font-display text-2xl font-bold text-cream-50">{cadena.cadena}</h3>
+						<p class="font-display text-lg text-brand-300">{cadena.marca}</p>
+					</div>
+					<p class="mt-2 text-xs font-bold tracking-widest text-cream-500 uppercase">{cadena.fuente}</p>
+					<div class="mt-6 overflow-x-auto">
+						<table class="w-full min-w-[560px] text-left text-sm">
+							<thead>
+								<tr class="bg-ink-900 text-cream-100">
+									{lang === 'es' ? <th class="px-4 py-2.5 font-display">Referencia</th> : <th class="px-4 py-2.5 font-display">Reference</th>}
+									{lang === 'es' ? <th class="px-4 py-2.5 font-display">Quién la envasa</th> : <th class="px-4 py-2.5 font-display">Who bottles it</th>}
+								</tr>
+							</thead>
+							<tbody>
+								{cadena.filas.map((fila) => (
+									<tr class="border-t border-white/10">
+										<td class="px-4 py-2.5 text-cream-100">{fila.ref}</td>
+										<td class="px-4 py-2.5 text-cream-300">{fila.envasador}</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+					<ul class="mt-4 space-y-2">
+						{cadena.notas.map((nota) => (
+							<li class="flex gap-2 text-sm leading-relaxed text-cream-300">
+								<span aria-hidden="true" class="font-display shrink-0 text-brand-400">→</span>
+								<span>{nota}</span>
+							</li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<h2 class="font-display text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.cruzadaTitle}</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">{copy.cruzadaIntro}</p>
+			<div class="mt-8 grid gap-4 md:grid-cols-2">
+				{copy.cruzada.map((fila) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<h3 class="font-display text-xl font-bold text-brand-300">{fila.grupo}</h3>
+						<p class="mt-2 text-sm font-bold text-cream-100">{fila.cadenas}</p>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{fila.perfil}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100">
+				{copy.cruzadaCallout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="kicker">{copy.origen.eyebrow}</p>
+			<h2 class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.origen.title}</h2>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">{copy.origen.p1}</p>
+			<div class="mt-8 grid gap-4 md:grid-cols-3">
+				{copy.origen.items.map((item) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<h3 class="font-display text-xl font-bold text-brand-300">{item.title}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100">
+				{copy.origen.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="kicker">{copy.comprador.eyebrow}</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">{copy.comprador.title}</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.comprador.intro}</p>
+			<div class="mt-6 grid gap-4 md:grid-cols-3">
+				{copy.comprador.items.map((item) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<h3 class="font-display text-xl font-bold text-brand-300">{item.title}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.text}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100">
+				{copy.comprador.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 text-center sm:px-6">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.ctaTitle}</h2>
+			<p class="mx-auto mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.ctaText}</p>
+			<div class="mt-6 flex flex-wrap justify-center gap-3">
+				<a
+					href={fraudePath}
+					data-track="cta_marcas_fraude"
+					class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.ctaFraude} →
+				</a>
+				<a
+					href={proveedoresPath}
+					data-track="cta_marcas_proveedores"
+					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.ctaProveedores}
+				</a>
+				<a
+					href={contactoPath}
+					data-track="cta_marcas_contacto"
+					class="rounded-full border border-brand-400/40 px-5 py-2.5 text-sm font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
+				>
+					{copy.ctaContacto}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+			<p class="kicker">{copy.methodEyebrow}</p>
+			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">{copy.methodTitle}</h2>
+			<ol class="mt-5 space-y-3">
+				{copy.methodItems.map((paragraph, index) => (
+					<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+						<span class="font-display shrink-0 text-brand-400">{String(index + 1).padStart(2, '0')}</span>
+						<span>{paragraph}</span>
+					</li>
+				))}
+			</ol>
+			<div class="mt-8 rounded-3xl border border-white/10 bg-ink-800 p-6">
+				<p class="text-xs font-bold tracking-widest text-cream-300 uppercase">{copy.sourcesTitle}</p>
+				<p class="mt-3 text-sm leading-relaxed text-cream-300">{copy.sourceBook}</p>
+				<p class="mt-3 text-xs leading-relaxed text-cream-500">{copy.sourceNote}</p>
+				<p class="mt-2 text-xs text-cream-500">{copy.updated}: {updated}</p>
+			</div>
+		</div>
+	</section>
+</main>
