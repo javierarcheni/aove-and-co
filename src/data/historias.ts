@@ -77,6 +77,8 @@ export const historiasHub: Record<
 		mundoText: string;
 		precioTitle: string;
 		precioText: string;
+		superintensivoTitle: string;
+		superintensivoText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -206,6 +208,9 @@ export const historiasHub: Record<
 		precioTitle: "¿Por qué un AOVE cuesta 8 € y otro 30 €?",
 		precioText:
 			"Del árbol a la estantería: los seis eslabones del precio y cómo decidir cuándo pagar más merece la pena.",
+		superintensivoTitle: "El olivar superintensivo y sus variedades",
+		superintensivoText:
+			"Tradicional, intensivo y seto: Sikitita, Lecciana, Arbosana y el mapa mundial, explicados para el comprador.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -335,6 +340,9 @@ export const historiasHub: Record<
 		precioTitle: "Why does one EVOO cost €8 and another €30?",
 		precioText:
 			"From the tree to the shelf: the six links of the price and how to decide when paying more is worth it.",
+		superintensivoTitle: "Super high-density olive farming and its varieties",
+		superintensivoText:
+			"Traditional, intensive and hedgerow: Sikitita, Lecciana, Arbosana and the world map, explained for the buyer.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

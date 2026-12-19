@@ -122,6 +122,10 @@ export const routes = {
     es: "/publicaciones/precio-aove-8-euros-30-euros/",
     en: "/en/publications/why-evoo-prices-differ/"
   },
+  historiaSuperintensivo: {
+    es: "/publicaciones/olivar-superintensivo-y-variedades/",
+    en: "/en/publications/super-high-density-olive-farming-varieties/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },
