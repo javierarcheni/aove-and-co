@@ -57,6 +57,14 @@ export interface SuperintensivoCopy {
 		items: { title: string; text: string }[];
 		sintesis: string;
 	};
+	datos: {
+		eyebrow: string;
+		title: string;
+		p1: string;
+		p2: string;
+		items: { title: string; text: string }[];
+		callout: string;
+	};
 	botella: {
 		eyebrow: string;
 		title: string;
@@ -328,8 +336,32 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			sintesis:
 				"La competencia no es «seto contra tradicional» como bloques: es por tres recursos — el comprador de calidad, el agua con la tierra y el capital que mueve a los dos. En el primero, la variedad es el campo de batalla, porque es lo único que la etiqueta dice y la cata demuestra."
 		},
+		datos: {
+			eyebrow: "07 · Los datos",
+			title: "Qué variedades ganan los premios: lo dice nuestra base de datos",
+			p1:
+				"La pregunta se puede responder con datos propios. Hemos cruzado los registros premiados de seis fuentes de premios de la campaña 2025/26 (ESAO, EVOOLEUM, AOVE World Cup, Mario Solinas, WBOO y Flos Olei) — 591 registros en total — extrayendo la variedad que declara cada aceite premiado. Las fuentes que la publican aportan 402 menciones de 70 variedades distintas.",
+			p2:
+				"El resultado desmonta la idea de que el seto ya gana los concursos: las seis variedades del seto mundial (Arbequina, Koroneiki, Arbosana, Sikitita, Lecciana y Oliana) suman 69 menciones — el 17 % del total — mientras el Picual, por sí solo, acumula 83. Y las variedades nuevas del seto, las diseñadas para el segmento premium, apenas tienen medallas: Sikitita y Lecciana aparecen una vez cada una en los 591 registros.",
+			items: [
+				{
+					title: "Picual: 83 menciones",
+					text: "La variedad más premiada con diferencia. Las tradicionales españolas dominan el podio: Hojiblanca 31, Cornicabra 16, Empeltre 8, Picudo y Picuda 14 entre las dos."
+				},
+				{
+					title: "El seto: 69 menciones",
+					text: "Arbequina 46 (segunda del ranking), Koroneiki 14 y Arbosana 6 sostienen el bloque del seto; Sikitita y Lecciana, las «premium», una mención cada una."
+				},
+				{
+					title: "El sur y el este",
+					text: "Portugal ya pesa: Cobrançosa 15, Cordovil 10, Verdeal 8, Madural 5. Italia: Coratina 9, Frantoio 6. Y las valencianas están: Alfafarenca 5, Blanqueta 5, Manzanilla 6, Villalonga 4, Farga 2."
+				}
+			],
+			callout:
+				"El seto mundial genera cerca del 36 % del AOVE del planeta, pero concentra el 17 % de las menciones de variedad en los premios. La medalla, por ahora, la firma sobre todo el olivar tradicional."
+		},
 		botella: {
-			eyebrow: "07 · En tu botella",
+			eyebrow: "08 · En tu botella",
 			title: "Qué significa para lo que compras",
 			items: [
 				{
@@ -423,7 +455,8 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			"Variedades: ensayo comparativo de Lecciana frente a Arbequina (Camposeo et al., Agronomy 2021, Universidad de Bari/Agromillora), fichas y publicaciones de la mejora UCO–IFAPA (Sikitita y Sikitita 2, HortScience 2008 y 2026) y datos de obtentores citados como fuentes comerciales, no científicas.",
 			"Mapa mundial: prensa sectorial y fuentes de mercado (El País, 2022; informes anuales de Cobram Estate Olives, 2026) para España, Alentejo, California, Australia y Chile; estudio Juan Vilar para Agromillora (2022) citado con la matiza de quién lo encargó.",
 			"Declara de salud EFSA: condición de ≥ 5 mg de hidroxitirosol y derivados en 20 g diarios (Reg. UE 432/2012), equivalente a ~250 mg/kg en el aceite, como en nuestra guía de salud.",
-			"La competencia por variedades y los cinco frentes de mercado: síntesis propia a partir de los datos anteriores y de las piezas del proyecto (porcentajes, controles, variedades, precio, mundo)."
+			"La competencia por variedades y los cinco frentes de mercado: síntesis propia a partir de los datos anteriores y de las piezas del proyecto (porcentajes, controles, variedades, precio, mundo).",
+			"Datos del cruce de variedades (sección 07): análisis propio de AOVE & Co sobre los 591 registros premiados de la campaña 2025/26; las fuentes que publican la variedad (ESAO, EVOOLEUM y AOVE World Cup) aportan 402 menciones de 70 variedades distintas. Una mención por aceite premiado no pondera la calidad ni el peso de cada lista: es un recuento de presencia."
 		],
 		sourcesTitle: "Fuentes",
 		sourceBook:
@@ -674,8 +707,32 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			sintesis:
 				"The competition isn't «hedgerow versus traditional» as blocks: it's over three resources — the quality buyer, water with land, and the capital that moves both. In the first, the variety is the battleground, because it's the only thing the label states and tasting can prove."
 		},
+		datos: {
+			eyebrow: "07 · The data",
+			title: "Which varieties win the awards: our own database says it",
+			p1:
+				"The question can be answered with our own data. We cross-referenced the awarded records of six award sources for the 2025/26 campaign (ESAO, EVOOLEUM, EVOO World Cup, Mario Solinas, WBOO and Flos Olei) — 591 records in total — extracting the variety each awarded oil declares. The sources that publish it contribute 402 mentions of 70 distinct varieties.",
+			p2:
+				"The result dismantles the idea that the hedgerow already wins the contests: the six world hedgerow varieties (Arbequina, Koroneiki, Arbosana, Sikitita, Lecciana and Oliana) total 69 mentions — 17% of the total — while Picual alone accumulates 83. And the hedgerow's new premium varieties barely have medals: Sikitita and Lecciana appear once each across the 591 records.",
+			items: [
+				{
+					title: "Picual: 83 mentions",
+					text: "The most awarded variety by far. Traditional Spanish varieties dominate the podium: Hojiblanca 31, Cornicabra 16, Empeltre 8, Picudo and Picuda 14 between the two."
+				},
+				{
+					title: "The hedgerow: 69 mentions",
+					text: "Arbequina 46 (second in the ranking), Koroneiki 14 and Arbosana 6 hold up the hedgerow block; Sikitita and Lecciana, the «premium» ones, one mention each."
+				},
+				{
+					title: "South and east",
+					text: "Portugal now weighs in: Cobrançosa 15, Cordovil 10, Verdeal 8, Madural 5. Italy: Coratina 9, Frantoio 6. And the Valencian ones are there: Alfafarenca 5, Blanqueta 5, Manzanilla 6, Villalonga 4, Farga 2."
+				}
+			],
+			callout:
+				"The world hedgerow generates close to 36% of the planet's EVOO, yet it concentrates 17% of the variety mentions in awards. The medal, for now, is signed mostly by traditional olive farming."
+		},
 		botella: {
-			eyebrow: "07 · In your bottle",
+			eyebrow: "08 · In your bottle",
 			title: "What it means for what you buy",
 			items: [
 				{
@@ -769,7 +826,8 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			"Varieties: the comparative trial of Lecciana against Arbequina (Camposeo et al., Agronomy 2021, University of Bari/Agromillora), publications of the UCO–IFAPA breeding program (Sikitita and Sikitita 2, HortScience 2008 and 2026) and breeder data cited as commercial, not scientific, sources.",
 			"World map: sector press and market sources (El País, 2022; Cobram Estate Olives annual reports, 2026) for Spain, Alentejo, California, Australia and Chile; the Juan Vilar study for Agromillora (2022) cited with a note on who commissioned it.",
 			"EFSA health claim: the condition of ≥ 5 mg hydroxytyrosol and derivatives per 20 g daily serving (Reg. EU 432/2012), equivalent to ~250 mg/kg in the oil, as in our health guide.",
-			"The competition over varieties and the five market fronts: our own synthesis from the data above and the project's pieces (percentages, mill controls, varieties, price, world)."
+			"The competition over varieties and the five market fronts: our own synthesis from the data above and the project's pieces (percentages, mill controls, varieties, price, world).",
+			"Variety cross data (section 07): AOVE & Co's own analysis of the 591 awarded records of the 2025/26 campaign; the sources that publish the variety (ESAO, EVOOLEUM and EVOO World Cup) contribute 402 mentions of 70 distinct varieties. One mention per awarded oil doesn't weight quality or each list's weight: it's a presence count."
 		],
 		sourcesTitle: "Sources",
 		sourceBook:

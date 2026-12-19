@@ -127,7 +127,25 @@ La competencia entre ambos mundos no es abstracta: se juega en cinco frentes con
 **Gancho editorial propio del proyecto (para el método):** con la base de datos de premios (591 registros, campaña 2025/26) se puede cruzar **qué variedad gana las medallas: ¿cuántas son del seto mundial (Arbequina, Arbosana, Koroneiki, Sikitita, Lecciana) y cuántas de variedades tradicionales locales?** Es un análisis que nadie publica — ni viveros ni escuelas ni guías — y es exactamente el tipo de dato verificable que distingue a este proyecto. Si el resultado muestra un mapa (p. ej. los podios repartidos entre ambos mundos, o concentrados en uno), es titular de guía y de nota de prensa a la vez.
 
 
+### Los datos del proyecto: qué variedades ganan los premios (diciembre de 2026)
+
+El gancho editorial de la sección 07 se ha ejecutado con la base de premios del propio proyecto: 591 registros premiados de la campaña 2025/26 (ESAO, EVOOLEUM, AOVE World Cup, Mario Solinas, WBOO y Flos Olei); las fuentes que publican la variedad (ESAO, EVOOLEUM y World Cup) aportan 402 menciones de 70 variedades distintas.
+
+| Bloque | Variedades y menciones |
+|---|---|
+| Tradicionales españolas | Picual 83 · Hojiblanca 31 · Cornicabra 16 · Empeltre 8 · Picudo/Picuda 14 · Manzanilla 6 · Manzanilla Cacereña 5 · Verdial 3 |
+| Seto mundial | Arbequina 46 · Koroneiki 14 · Arbosana 6 · Sikitita 1 · Lecciana 1 · Oliana 1 = 69 (17 %) |
+| Portugal (tradicionales) | Cobrançosa 15 · Cordovil 10 · Verdeal 8 · Madural 5 · Galega 4 |
+| Italia (tradicionales) | Coratina 9 · Frantoio 6 · Leccino 1 · Bosana 3 |
+| Levante | Baladi 5 · Adramitiani 4 · Kolovi 4 |
+| Comunitat Valenciana | Alfafarenca 5 · Blanqueta 5 · Manzanilla 6 · Villalonga 4 · Farga 2 |
+
+La historia: el seto mundial genera ~36 % del AOVE del planeta pero concentra el 17 % de las menciones de variedad en los premios; el Picual solo (83) supera a todo el seto mundial junto (69); y las «premium del seto» (Sikitita, Lecciana) tienen una mención cada una. La medalla, por ahora, la firma el olivar tradicional.
+
+Metodología y límites: una mención por aceite premiado (sin ponderar por puesto ni peso de lista); solo 3 de las 6 fuentes publican la variedad; análisis propio de AOVE & Co, replicable con los JSON del repositorio (`src/data/guia_*.json`, campo `varieties`).
+
 ### Qué significa para tu botella (el corazón de la guía para el consumidor)
+
 
 1. **La etiqueta no te dirá el sistema de cultivo.** Ni tradicional, ni intensivo ni superintensivo se declaran de forma obligatoria — y cuidado con el término "intensivo" en marketing: ahí describe el campo, no la calidad; ningún sistema de cultivo es un sello de calidad por sí mismo. Por eso la triada del comprador (cosecha, variedad, origen) es aún más valiosa: si la etiqueta dice variedad y finca, el aceite tiene identidad; si no la dice, probablemente salió de la cadena industrial del seto mundial.
 2. **El seto no es sinónimo de aceite malo.** Con cosecha temprana, molienda rápida y variedades como Sikitita 2 o Lecciana, salen AOVEs honestos — y algunos premium con los polifenoles más altos del mercado. Lo que sí es cierto: la homogeneidad. Un mundo de Arbequina sabe parecido a sí mismo.
