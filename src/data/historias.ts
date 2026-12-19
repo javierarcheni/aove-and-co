@@ -79,6 +79,8 @@ export const historiasHub: Record<
 		precioText: string;
 		superintensivoTitle: string;
 		superintensivoText: string;
+		fisicaTitle: string;
+		fisicaText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -211,6 +213,9 @@ export const historiasHub: Record<
 		superintensivoTitle: "El olivar superintensivo y sus variedades",
 		superintensivoText:
 			"Tradicional, intensivo y seto: Sikitita, Lecciana, Arbosana y el mapa mundial, explicados para el comprador.",
+		fisicaTitle: "La física del AOVE: por qué flota lento",
+		fisicaText:
+			"Una gota de agua cae en el aceite a 2 mm por minuto: densidad, viscosidad y centrifugación, explicadas para tu cocina.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -343,6 +348,9 @@ export const historiasHub: Record<
 		superintensivoTitle: "Super high-density olive farming and its varieties",
 		superintensivoText:
 			"Traditional, intensive and hedgerow: Sikitita, Lecciana, Arbosana and the world map, explained for the buyer.",
+		fisicaTitle: "The physics of EVOO: why oil floats slowly",
+		fisicaText:
+			"A water drop falls through oil at 2 mm per minute: density, viscosity and centrifugation, explained for your kitchen.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

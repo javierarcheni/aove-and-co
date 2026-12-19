@@ -33,6 +33,7 @@ const maquinaPath = pathFor('historiaMaquina', lang)
 const mundoPath = pathFor('historiaMundo', lang)
 const precioPath = pathFor('historiaPrecio', lang)
 const superintensivoPath = pathFor('historiaSuperintensivo', lang)
+const fisicaPath = pathFor('historiaFisica', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -64,7 +65,8 @@ const contentItems = [
 	{ pageId: 'historiaMaquina' as const, title: copy.maquinaTitle },
 	{ pageId: 'historiaMundo' as const, title: copy.mundoTitle },
 	{ pageId: 'historiaPrecio' as const, title: copy.precioTitle },
-	{ pageId: 'historiaSuperintensivo' as const, title: copy.superintensivoTitle }
+	{ pageId: 'historiaSuperintensivo' as const, title: copy.superintensivoTitle },
+	{ pageId: 'historiaFisica' as const, title: copy.fisicaTitle }
 ]
 const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
 const tarjetasGuias = [
@@ -87,7 +89,8 @@ const tarjetasGuias = [
 	{ path: maquinaPath, cat: 'historia', track: 'cta_historias_maquina', titulo: copy.maquinaTitle, texto: copy.maquinaText },
 	{ path: mundoPath, cat: 'historia', track: 'cta_historias_mundo', titulo: copy.mundoTitle, texto: copy.mundoText },
 	{ path: precioPath, cat: 'herramientas', track: 'cta_historias_precio', titulo: copy.precioTitle, texto: copy.precioText },
-	{ path: superintensivoPath, cat: 'estandares', track: 'cta_historias_superintensivo', titulo: copy.superintensivoTitle, texto: copy.superintensivoText }
+	{ path: superintensivoPath, cat: 'estandares', track: 'cta_historias_superintensivo', titulo: copy.superintensivoTitle, texto: copy.superintensivoText },
+	{ path: fisicaPath, cat: 'estandares', track: 'cta_historias_fisica', titulo: copy.fisicaTitle, texto: copy.fisicaText }
 ]
 const pillActiva =
 	'rounded-full border border-brand-400 bg-brand-400 px-4 py-1.5 text-xs font-bold text-ink-950 transition'

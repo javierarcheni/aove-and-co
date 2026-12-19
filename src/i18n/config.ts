@@ -126,6 +126,10 @@ export const routes = {
     es: "/publicaciones/olivar-superintensivo-y-variedades/",
     en: "/en/publications/super-high-density-olive-farming-varieties/"
   },
+  historiaFisica: {
+    es: "/publicaciones/fisica-del-aove/",
+    en: "/en/publications/the-physics-of-olive-oil/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },
