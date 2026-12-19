@@ -31,6 +31,7 @@ const fritoPath = pathFor('historiaFrito', lang)
 const romaPath = pathFor('historiaRoma', lang)
 const maquinaPath = pathFor('historiaMaquina', lang)
 const mundoPath = pathFor('historiaMundo', lang)
+const precioPath = pathFor('historiaPrecio', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -60,7 +61,8 @@ const contentItems = [
 	{ pageId: 'historiaFrito' as const, title: copy.fritoTitle },
 	{ pageId: 'historiaRoma' as const, title: copy.romaTitle },
 	{ pageId: 'historiaMaquina' as const, title: copy.maquinaTitle },
-	{ pageId: 'historiaMundo' as const, title: copy.mundoTitle }
+	{ pageId: 'historiaMundo' as const, title: copy.mundoTitle },
+	{ pageId: 'historiaPrecio' as const, title: copy.precioTitle }
 ]
 const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
 const tarjetasGuias = [
@@ -81,7 +83,8 @@ const tarjetasGuias = [
 	{ path: fritoPath, cat: 'cata', track: 'cta_historias_frito', titulo: copy.fritoTitle, texto: copy.fritoText },
 	{ path: romaPath, cat: 'historia', track: 'cta_historias_roma', titulo: copy.romaTitle, texto: copy.romaText },
 	{ path: maquinaPath, cat: 'historia', track: 'cta_historias_maquina', titulo: copy.maquinaTitle, texto: copy.maquinaText },
-	{ path: mundoPath, cat: 'historia', track: 'cta_historias_mundo', titulo: copy.mundoTitle, texto: copy.mundoText }
+	{ path: mundoPath, cat: 'historia', track: 'cta_historias_mundo', titulo: copy.mundoTitle, texto: copy.mundoText },
+	{ path: precioPath, cat: 'herramientas', track: 'cta_historias_precio', titulo: copy.precioTitle, texto: copy.precioText }
 ]
 const pillActiva =
 	'rounded-full border border-brand-400 bg-brand-400 px-4 py-1.5 text-xs font-bold text-ink-950 transition'

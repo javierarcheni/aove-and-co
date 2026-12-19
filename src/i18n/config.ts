@@ -118,6 +118,10 @@ export const routes = {
     es: "/publicaciones/aceite-espanol-en-el-mundo/",
     en: "/en/publications/spanish-oil-in-the-world/"
   },
+  historiaPrecio: {
+    es: "/publicaciones/precio-aove-8-euros-30-euros/",
+    en: "/en/publications/why-evoo-prices-differ/"
+  },
   legal: { es: "/aviso-legal/", en: "/en/legal-notice/" },
   privacy: { es: "/privacidad/", en: "/en/privacy/" },
   cookies: { es: "/cookies/", en: "/en/cookies/" },

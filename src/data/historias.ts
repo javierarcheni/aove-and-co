@@ -75,6 +75,8 @@ export const historiasHub: Record<
 		maquinaText: string;
 		mundoTitle: string;
 		mundoText: string;
+		precioTitle: string;
+		precioText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -201,6 +203,9 @@ export const historiasHub: Record<
 		mundoTitle: "El aceite español en el mundo",
 		mundoText:
 			"Quién compra, la amenaza de EEUU, Túnez y rivales, emergentes y marca España.",
+		precioTitle: "¿Por qué un AOVE cuesta 8 € y otro 30 €?",
+		precioText:
+			"Del árbol a la estantería: los seis eslabones del precio y cómo decidir cuándo pagar más merece la pena.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -327,6 +332,9 @@ export const historiasHub: Record<
 		mundoTitle: "Spanish oil in the world",
 		mundoText:
 			"Who buys, the US threat, Tunisia and rivals, emerging markets and Marca España.",
+		precioTitle: "Why does one EVOO cost €8 and another €30?",
+		precioText:
+			"From the tree to the shelf: the six links of the price and how to decide when paying more is worth it.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",
