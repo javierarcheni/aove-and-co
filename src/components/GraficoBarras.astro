@@ -1,0 +1,165 @@
+---
+/*
+ * Gráfico de barras horizontales en SVG, generado en servidor (sin JS en cliente).
+ * Piloto de visualización de datos: pensado para rankings editoriales pequeños
+ * (5–12 filas), con la tabla equivalente accesible y la fuente a la vista.
+ */
+import type { Lang } from '../i18n/config'
+
+export interface GraficoFila {
+	nombre: string
+	valor: number
+	/** Si se define, la barra es un rango flotante de `valor` a `valorMax`. */
+	valorMax?: number
+	/** Etiqueta a mostrar junto a la barra (rangos, aproximaciones); si falta, se formatea `valor`. */
+	valorLabel?: string
+	/** Lima si pertenece al grupo destacado; crema atenuado en caso contrario. */
+	destacado?: boolean
+}
+
+interface Props {
+	lang: Lang
+	title: string
+	unit: string
+	rows: GraficoFila[]
+	highlightLabel: string
+	otherLabel: string
+	source: string
+	id?: string
+	/** Ancho reservado a las etiquetas de fila; súbelo si algún nombre es largo. */
+	labelW?: number
+	/** Paso entre marcas del eje (por defecto, 25). */
+	tickStep?: number
+	/** Máximo del eje; por defecto, el siguiente múltiplo de `tickStep` tras el mayor valor. */
+	axisMax?: number
+}
+
+const { lang, title, unit, rows, highlightLabel, otherLabel, source, id = 'grafico-barras', labelW = 152, tickStep = 25, axisMax: axisMaxProp } = Astro.props
+
+const width = 720
+const chartX = labelW
+const chartW = width - labelW - 96
+const valueX = chartX + chartW + 16
+const rowH = 36
+const barH = 18
+const topPad = 30
+const bottomPad = 32
+const height = topPad + rows.length * rowH + bottomPad
+
+const maxValue = Math.max(...rows.map((row) => Math.max(row.valor, row.valorMax ?? row.valor)), 1)
+const minValue = Math.min(0, ...rows.map((row) => Math.min(row.valor, row.valorMax ?? row.valor)))
+const axisMax = axisMaxProp ?? Math.ceil(maxValue / tickStep) * tickStep
+const axisMin = minValue < 0 ? Math.floor(minValue / tickStep) * tickStep : 0
+const ticks = Array.from({ length: Math.round((axisMax - axisMin) / tickStep) + 1 }, (_, i) => axisMin + i * tickStep)
+const xFor = (value: number) => chartX + ((value - axisMin) / (axisMax - axisMin)) * chartW
+
+const numberFmt = new Intl.NumberFormat(lang === 'es' ? 'es-ES' : 'en-GB')
+const valueText = (row: GraficoFila) => row.valorLabel ?? numberFmt.format(row.valor)
+const summary = rows.map((row) => `${row.nombre}: ${valueText(row)}`).join('; ')
+---
+
+<!-- motiva: mostrar un ranking editorial pequeño sin cargar una librería de gráficos en el cliente -->
+<figure class="rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-8" data-grafico={id}>
+	<h3 class="font-display text-xl leading-snug font-bold text-balance text-cream-50 sm:text-2xl">{title}</h3>
+	<p class="mt-1 text-xs font-bold tracking-[0.14em] text-brand-300 uppercase">{unit}</p>
+
+	<div class="mt-5 overflow-x-auto">
+	<svg
+		class="h-auto w-full min-w-[600px]"
+		viewBox={`0 0 ${width} ${height}`}
+		role="img"
+		aria-label={`${title}: ${summary}`}
+		font-family="'Martel Sans', ui-sans-serif, system-ui, sans-serif"
+	>
+		{ticks.map((tick) => (
+			<g>
+				<line
+					x1={xFor(tick)}
+					y1={topPad - 8}
+					x2={xFor(tick)}
+					y2={height - bottomPad + 6}
+					stroke="rgba(243,240,233,0.10)"
+					stroke-width="1"
+				/>
+				<text
+					x={xFor(tick)}
+					y={height - 8}
+					text-anchor="middle"
+					font-size="12"
+					fill="#a8a28a"
+				>
+					{numberFmt.format(tick)}
+				</text>
+			</g>
+		))}
+		{rows.map((row, index) => {
+			const y = topPad + index * rowH
+			const isRange = row.valorMax !== undefined
+			// Sin rango, la barra nace en el cero: a la derecha si es positiva, a la izquierda si es negativa.
+			const xStart = isRange ? xFor(row.valor) : xFor(Math.min(row.valor, 0))
+			const rangeW = isRange
+				? Math.max(xFor(row.valorMax) - xStart, 0)
+				: Math.max(Math.abs(xFor(row.valor) - xFor(0)), row.valor === 0 ? 0 : 2)
+			// Un valor puntual en un rango se dibuja como marca vertical, no como barra invisible.
+			const barX = isRange && rangeW < 8 ? xStart - 3 : xStart
+			const barW = isRange && rangeW < 8 ? 6 : Math.max(rangeW, 2)
+			return (
+				<g>
+					<text x={labelW - 14} y={y + barH - 4} text-anchor="end" font-size="14" fill="#f3f0e9">
+						{row.nombre}
+					</text>
+					<rect
+						x={barX}
+						y={y}
+						width={barW}
+						height={barH}
+						rx="4"
+						fill={row.destacado ? '#addd10' : '#a8a28a'}
+						opacity={row.destacado ? 1 : 0.55}
+					/>
+					<text
+						x={valueX}
+						y={y + barH - 4}
+						font-size="14"
+						font-weight="700"
+						fill={row.destacado ? '#c3e052' : '#d9d3bf'}
+					>
+						{valueText(row)}
+					</text>
+				</g>
+			)
+		})}
+	</svg>
+	</div>
+
+	<div class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-xs leading-relaxed text-cream-300">
+		<span class="inline-flex items-center gap-2">
+			<span aria-hidden="true" class="inline-block size-3 rounded-sm bg-brand-400"></span>
+			{highlightLabel}
+		</span>
+		<span class="inline-flex items-center gap-2">
+			<span aria-hidden="true" class="inline-block size-3 rounded-sm bg-cream-500/60"></span>
+			{otherLabel}
+		</span>
+	</div>
+
+	<figcaption class="mt-3 text-xs leading-relaxed text-cream-500">{source}</figcaption>
+
+	<table class="sr-only">
+		<caption>{title}</caption>
+		<thead>
+			<tr>
+				<th scope="col">{lang === 'es' ? 'Variedad' : 'Variety'}</th>
+				<th scope="col">{unit}</th>
+			</tr>
+		</thead>
+		<tbody>
+			{rows.map((row) => (
+				<tr>
+					<td>{row.nombre}</td>
+					<td>{valueText(row)}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+</figure>

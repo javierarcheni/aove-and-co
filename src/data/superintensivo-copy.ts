@@ -62,6 +62,14 @@ export interface SuperintensivoCopy {
 		title: string;
 		p1: string;
 		p2: string;
+		grafico: {
+			title: string;
+			unit: string;
+			highlightLabel: string;
+			otherLabel: string;
+			source: string;
+			rows: { nombre: string; valor: number; destacado?: boolean }[];
+		};
 		items: { title: string; text: string }[];
 		callout: string;
 	};
@@ -349,6 +357,26 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 				"La pregunta se puede responder con datos propios. Hemos cruzado los registros premiados de seis fuentes de premios de la campaña 2025/26 (ESAO, EVOOLEUM, AOVE World Cup, Mario Solinas, WBOO y Flos Olei) — 591 registros en total — extrayendo la variedad que declara cada aceite premiado. Las fuentes que la publican aportan 402 menciones de 70 variedades distintas.",
 			p2:
 				"El resultado desmonta la idea de que el seto ya gana los concursos: las seis variedades del seto mundial (Arbequina, Koroneiki, Arbosana, Sikitita, Lecciana y Oliana) suman 69 menciones — el 17 % del total — mientras el Picual, por sí solo, acumula 83. Y las variedades nuevas del seto, las diseñadas para el segmento premium, apenas tienen medallas: Sikitita y Lecciana aparecen una vez cada una en los 591 registros.",
+			grafico: {
+				title: "Variedades más mencionadas en los premios 2025/26",
+				unit: "Menciones sobre 402 con variedad declarada",
+				highlightLabel: "Variedades del seto mundial",
+				otherLabel: "Otras variedades",
+				source:
+					"Recuento de presencia sobre los 591 registros premiados de seis fuentes (ESAO, EVOOLEUM, AOVE World Cup, Mario Solinas, WBOO y Flos Olei): una mención por aceite premiado, sin ponderar calidad ni peso de cada lista. Se muestran las diez variedades individuales más mencionadas; Picudo y Picuda suman 14 entre ambas.",
+				rows: [
+					{ nombre: "Picual", valor: 83 },
+					{ nombre: "Arbequina", valor: 46, destacado: true },
+					{ nombre: "Hojiblanca", valor: 31 },
+					{ nombre: "Cornicabra", valor: 16 },
+					{ nombre: "Cobrançosa", valor: 15 },
+					{ nombre: "Koroneiki", valor: 14, destacado: true },
+					{ nombre: "Cordovil", valor: 10 },
+					{ nombre: "Coratina", valor: 9 },
+					{ nombre: "Empeltre", valor: 8 },
+					{ nombre: "Verdeal", valor: 8 }
+				]
+			},
 			items: [
 				{
 					title: "Picual: 83 menciones",
@@ -741,6 +769,26 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 				"The question can be answered with our own data. We cross-referenced the awarded records of six award sources for the 2025/26 campaign (ESAO, EVOOLEUM, EVOO World Cup, Mario Solinas, WBOO and Flos Olei) — 591 records in total — extracting the variety each awarded oil declares. The sources that publish it contribute 402 mentions of 70 distinct varieties.",
 			p2:
 				"The result dismantles the idea that the hedgerow already wins the contests: the six world hedgerow varieties (Arbequina, Koroneiki, Arbosana, Sikitita, Lecciana and Oliana) total 69 mentions — 17% of the total — while Picual alone accumulates 83. And the hedgerow's new premium varieties barely have medals: Sikitita and Lecciana appear once each across the 591 records.",
+			grafico: {
+				title: "Most-mentioned varieties in the 2025/26 awards",
+				unit: "Mentions out of 402 with a declared variety",
+				highlightLabel: "World hedgerow varieties",
+				otherLabel: "Other varieties",
+				source:
+					"Presence count across the 591 awarded records from six sources (ESAO, EVOOLEUM, EVOO World Cup, Mario Solinas, WBOO and Flos Olei): one mention per awarded oil, without weighting quality or each list's weight. Shown: the ten most-mentioned individual varieties; Picudo and Picuda add up to 14 between them.",
+				rows: [
+					{ nombre: "Picual", valor: 83 },
+					{ nombre: "Arbequina", valor: 46, destacado: true },
+					{ nombre: "Hojiblanca", valor: 31 },
+					{ nombre: "Cornicabra", valor: 16 },
+					{ nombre: "Cobrançosa", valor: 15 },
+					{ nombre: "Koroneiki", valor: 14, destacado: true },
+					{ nombre: "Cordovil", valor: 10 },
+					{ nombre: "Coratina", valor: 9 },
+					{ nombre: "Empeltre", valor: 8 },
+					{ nombre: "Verdeal", valor: 8 }
+				]
+			},
 			items: [
 				{
 					title: "Picual: 83 mentions",

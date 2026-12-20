@@ -9,6 +9,7 @@ import {
 } from '../data/variedades'
 import { variedadesCopy } from '../data/variedades-copy'
 import { marketingCopy } from '../data/marketing-copy'
+import GraficoBarras from './GraficoBarras.astro'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -43,6 +44,15 @@ const formatCompact = (value: number) =>
 
 const items = variedadesFor(lang)
 const top = items.slice(0, 8)
+// Solo las variedades con estabilidad publicada; sin dato no se inventa fila.
+const estabilidadRows = items
+	.filter((variedad) => variedad.estabilidad != null)
+	.map((variedad) => ({
+		nombre: variedad.nombreBase,
+		valor: variedad.estabilidad as number,
+		destacado: (variedad.estabilidad as number) >= 100
+	}))
+	.sort((a, b) => b.valor - a.valor)
 const stabilityLabels = {
 	alta: copy.card.stabilityShort.alta,
 	media: copy.card.stabilityShort.media,
@@ -654,6 +664,19 @@ const updated = dateFormatter.format(
 						</p>
 					</div>
 				))}
+			</div>
+			<div class="mt-8">
+				<GraficoBarras
+					lang={lang}
+					id="variedades-estabilidad"
+					title={copy.estabilidadGrafico.title}
+					unit={copy.estabilidadGrafico.unit}
+					rows={estabilidadRows}
+					highlightLabel={copy.estabilidadGrafico.highlightLabel}
+					otherLabel={copy.estabilidadGrafico.otherLabel}
+					source={copy.estabilidadGrafico.source}
+					labelW={210}
+				/>
 			</div>
 		</div>
 	</section>

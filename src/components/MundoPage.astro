@@ -1,6 +1,7 @@
 ---
 import { pathFor, type Lang } from '../i18n/config'
 import { mundoCopy } from '../data/mundo-copy'
+import GraficoBarras from './GraficoBarras.astro'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -113,6 +114,21 @@ const jsonLd = {
 					</div>
 				))}
 			</div>
+			<div class="mt-10">
+				<GraficoBarras
+					lang={lang}
+					id="mundo-produccion"
+					title={copy.tablero.grafico.title}
+					unit={copy.tablero.grafico.unit}
+					rows={copy.tablero.grafico.rows}
+					highlightLabel={copy.tablero.grafico.highlightLabel}
+					otherLabel={copy.tablero.grafico.otherLabel}
+					source={copy.tablero.grafico.source}
+					tickStep={copy.tablero.grafico.tickStep}
+					axisMax={copy.tablero.grafico.axisMax}
+					labelW={170}
+				/>
+			</div>
 			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
 				{copy.tablero.callout}
 			</p>
@@ -198,6 +214,19 @@ const jsonLd = {
 						<p class="mt-1.5 text-sm leading-relaxed text-cream-300">{item.text}</p>
 					</div>
 				))}
+			</div>
+			<div class="mt-10">
+				<GraficoBarras
+					lang={lang}
+					id="mundo-crecimiento"
+					title={copy.emergentes.grafico.title}
+					unit={copy.emergentes.grafico.unit}
+					rows={copy.emergentes.grafico.rows}
+					highlightLabel={copy.emergentes.grafico.highlightLabel}
+					otherLabel={copy.emergentes.grafico.otherLabel}
+					source={copy.emergentes.grafico.source}
+					labelW={190}
+				/>
 			</div>
 			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
 				{copy.emergentes.callout}

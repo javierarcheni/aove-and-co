@@ -16,6 +16,16 @@ export interface FisicaCopy {
 		p1: string;
 		p2: string;
 		items: { title: string; text: string }[];
+		grafico?: {
+			title: string;
+			unit: string;
+			highlightLabel: string;
+			otherLabel: string;
+			source: string;
+			tickStep?: number;
+			axisMax?: number;
+			rows: { nombre: string; valor: number; valorMax?: number; valorLabel?: string; destacado?: boolean }[];
+		};
 		callout: string;
 	}[];
 	herramienta: {
@@ -83,6 +93,21 @@ export const fisicaCopy: Record<Lang, FisicaCopy> = {
 						text: "El sólido húmedo que queda tras separar aceite y agua. De su segundo aprovechamiento nacen el lampante histórico y el aceite de orujo refinado de hoy."
 					}
 				],
+				grafico: {
+					title: "De qué se compone la aceituna: por cada 100 kg",
+					unit: "kg por cada 100 kg de aceituna",
+					highlightLabel: "Aceite",
+					otherLabel: "Agua y sólido (sansa)",
+					source:
+						"Rangos del preprint citado: 12–18 kg de aceite y un 35–50 % de agua por cada 100 kg, según variedad, lugar y año; el sólido (piel, hueso y pulpa) es el resto hasta 100. Rangos marginales: en un mismo fruto, las tres partes suman 100.",
+					tickStep: 10,
+					axisMax: 60,
+					rows: [
+						{ nombre: "Aceite", valor: 12, valorMax: 18, valorLabel: "12–18", destacado: true },
+						{ nombre: "Agua", valor: 35, valorMax: 50, valorLabel: "35–50" },
+						{ nombre: "Sólido (sansa)", valor: 32, valorMax: 53, valorLabel: "32–53" }
+					]
+				},
 				callout: "«El primer aceite es para comer; el resto, para las lámparas.» — Plinio el Viejo, Historia Natural, libro XV."
 			},
 			{
@@ -320,6 +345,21 @@ export const fisicaCopy: Record<Lang, FisicaCopy> = {
 						text: "The wet solid left after oil and water are separated. Its second use gave us the historical lampante oil and today's refined pomace oil."
 					}
 				],
+				grafico: {
+					title: "What an olive is made of: per 100 kg",
+					unit: "kg per 100 kg of olives",
+					highlightLabel: "Oil",
+					otherLabel: "Water and solid (pomace)",
+					source:
+						"Ranges from the cited preprint: 12–18 kg of oil and 35–50% water per 100 kg, depending on variety, place and year; the solid (skin, stone and pulp) is the remainder up to 100. Marginal ranges: in any single fruit, the three parts add up to 100.",
+					tickStep: 10,
+					axisMax: 60,
+					rows: [
+						{ nombre: "Oil", valor: 12, valorMax: 18, valorLabel: "12–18", destacado: true },
+						{ nombre: "Water", valor: 35, valorMax: 50, valorLabel: "35–50" },
+						{ nombre: "Solid (pomace)", valor: 32, valorMax: 53, valorLabel: "32–53" }
+					]
+				},
 				callout: "«The first oil is for food, the rest for lamps.» — Pliny the Elder, Natural History, Book XV."
 			},
 			{

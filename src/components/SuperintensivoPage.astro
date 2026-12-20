@@ -1,6 +1,7 @@
 ---
 import { pathFor, type Lang } from '../i18n/config'
 import { superintensivoCopy } from '../data/superintensivo-copy'
+import GraficoBarras from './GraficoBarras.astro'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -256,6 +257,18 @@ const jsonLd = {
 			<h2 class="font-display mt-2 text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.datos.title}</h2>
 			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">{copy.datos.p1}</p>
 			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.datos.p2}</p>
+			<div class="mt-8">
+				<GraficoBarras
+					lang={lang}
+					id="superintensivo-ranking"
+					title={copy.datos.grafico.title}
+					unit={copy.datos.grafico.unit}
+					rows={copy.datos.grafico.rows}
+					highlightLabel={copy.datos.grafico.highlightLabel}
+					otherLabel={copy.datos.grafico.otherLabel}
+					source={copy.datos.grafico.source}
+				/>
+			</div>
 			<div class="mt-8 grid gap-4 md:grid-cols-3">
 				{copy.datos.items.map((item) => (
 					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">

@@ -16,6 +16,16 @@ export interface PrecioCopy {
 		p1: string;
 		p2: string;
 		items: { title: string; text: string }[];
+		grafico?: {
+			title: string;
+			unit: string;
+			highlightLabel: string;
+			otherLabel: string;
+			source: string;
+			tickStep?: number;
+			axisMax?: number;
+			rows: { nombre: string; valor: number; valorMax?: number; valorLabel?: string; destacado?: boolean }[];
+		};
 		callout: string;
 	}[];
 	tienda: {
@@ -84,6 +94,21 @@ export const precioCopy: Record<Lang, PrecioCopy> = {
 						text: "Riego, sanidad y poda de cada campaña dejan huella. Dos años de la misma finca no dan el mismo aceite."
 					}
 				],
+				grafico: {
+					title: "El rendimiento manda: aceite por cada 100 kg de aceituna",
+					unit: "Rendimiento industrial (%)",
+					highlightLabel: "Temprano cuidado",
+					otherLabel: "Olivar más maduro o de volumen",
+					source:
+						"Rangos de referencia de esta guía: el temprano cuidado baja al 14–17 % (unas 6–7 kg de fruta por litro) y el olivar medio ronda el 20 % (unos 5 kg por litro). Menos rendimiento, más kilos por litro… y más precio.",
+					tickStep: 5,
+					axisMax: 25,
+					rows: [
+						{ nombre: "Temprano cuidado", valor: 14, valorMax: 17, valorLabel: "14–17", destacado: true },
+						{ nombre: "Olivar medio", valor: 20, valorMax: 20, valorLabel: "≈20" },
+						{ nombre: "Maduro de volumen", valor: 20, valorMax: 23, valorLabel: "20–23" }
+					]
+				},
 				callout: "El aceite de 30 € no nace en la almazara: nace en un olivar que da menos fruta y mejor."
 			},
 			{
@@ -176,6 +201,21 @@ export const precioCopy: Record<Lang, PrecioCopy> = {
 						text: "El precio de origen se mueve a la semana; el de estantería se mueve en meses. No son relojes iguales."
 					}
 				],
+				grafico: {
+					title: "Del origen a la estantería: precio por litro",
+					unit: "€ por litro · diciembre de 2026",
+					highlightLabel: "En origen, a granel",
+					otherLabel: "En la estantería",
+					source:
+						"Marco ilustrativo de diciembre de 2026: en origen, unos 3 €/kg (≈2,70 €/L); en estantería, de unos 6–8 €/L en supermercado a 15–35 €/L en tienda especializada para micro-lotes de temprano. El aceite en sí es la parte pequeña del precio final.",
+					tickStep: 10,
+					axisMax: 40,
+					rows: [
+						{ nombre: "En origen (granel)", valor: 2.7, valorMax: 2.7, valorLabel: "≈2,7", destacado: true },
+						{ nombre: "Supermercado", valor: 6, valorMax: 8, valorLabel: "6–8" },
+						{ nombre: "Tienda especializada", valor: 15, valorMax: 35, valorLabel: "15–35" }
+					]
+				},
 				callout: "El aceite en sí es la parte pequeña del precio de estantería. Lo demás es el camino, y el camino también se cobra."
 			},
 			{
@@ -340,6 +380,21 @@ export const precioCopy: Record<Lang, PrecioCopy> = {
 						text: "Irrigation, plant health and pruning of each campaign leave their mark. Two years from the same estate don't give the same oil."
 					}
 				],
+				grafico: {
+					title: "Yield rules: oil per 100 kg of olives",
+					unit: "Industrial yield (%)",
+					highlightLabel: "Careful early harvest",
+					otherLabel: "Riper or higher-volume groves",
+					source:
+						"Reference ranges from this guide: a careful early harvest drops to 14–17% (some 6–7 kg of fruit per litre) and an average grove yields around 20% (some 5 kg per litre). Lower yield, more kilos per litre… and a higher price.",
+					tickStep: 5,
+					axisMax: 25,
+					rows: [
+						{ nombre: "Careful early harvest", valor: 14, valorMax: 17, valorLabel: "14–17", destacado: true },
+						{ nombre: "Average grove", valor: 20, valorMax: 20, valorLabel: "≈20" },
+						{ nombre: "Ripe, high volume", valor: 20, valorMax: 23, valorLabel: "20–23" }
+					]
+				},
 				callout: "The €30 oil is not born at the mill: it is born in a grove that gives less fruit, and better."
 			},
 			{
@@ -432,6 +487,21 @@ export const precioCopy: Record<Lang, PrecioCopy> = {
 						text: "The origin price moves week to week; the shelf price moves in months. They are not the same clock."
 					}
 				],
+				grafico: {
+					title: "From origin to shelf: price per litre",
+					unit: "€ per litre · December 2026",
+					highlightLabel: "At origin, in bulk",
+					otherLabel: "On the shelf",
+					source:
+						"Illustrative December 2026 frame: at origin, around €3/kg (≈€2.70/L); on the shelf, from some €6–8/L in supermarkets to €15–35/L in specialist shops for early-harvest micro-batches. The oil itself is the small part of the final price.",
+					tickStep: 10,
+					axisMax: 40,
+					rows: [
+						{ nombre: "At origin (bulk)", valor: 2.7, valorMax: 2.7, valorLabel: "≈2.7", destacado: true },
+						{ nombre: "Supermarket", valor: 6, valorMax: 8, valorLabel: "6–8" },
+						{ nombre: "Specialist shop", valor: 15, valorMax: 35, valorLabel: "15–35" }
+					]
+				},
 				callout: "The oil itself is the small part of the shelf price. The rest is the journey, and the journey gets paid too."
 			},
 			{

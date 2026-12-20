@@ -1,6 +1,7 @@
 ---
 import { pathFor, type Lang } from '../i18n/config'
 import { precioCopy } from '../data/precio-copy'
+import GraficoBarras from './GraficoBarras.astro'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -114,6 +115,23 @@ const jsonLd = {
 						</div>
 					))}
 				</div>
+				{seccion.grafico && (
+					<div class="mt-8">
+						<GraficoBarras
+							lang={lang}
+							id={`precio-${seccion.eyebrow.slice(0, 2)}`}
+							title={seccion.grafico.title}
+							unit={seccion.grafico.unit}
+							rows={seccion.grafico.rows}
+							highlightLabel={seccion.grafico.highlightLabel}
+							otherLabel={seccion.grafico.otherLabel}
+							source={seccion.grafico.source}
+							tickStep={seccion.grafico.tickStep}
+							axisMax={seccion.grafico.axisMax}
+							labelW={190}
+						/>
+					</div>
+				)}
 				<p class="mt-6 border-l-2 border-brand-400 pl-4 font-display text-lg font-bold text-balance text-cream-100">
 					{seccion.callout}
 				</p>

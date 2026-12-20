@@ -76,6 +76,13 @@ export interface VariedadesCopy {
 	tipsEyebrow: string;
 	tipsTitle: string;
 	tips: { title: string; text: string }[];
+	estabilidadGrafico: {
+		title: string;
+		unit: string;
+		highlightLabel: string;
+		otherLabel: string;
+		source: string;
+	};
 	patioEyebrow: string;
 	patioTitle: string;
 	patioText: string;
@@ -211,6 +218,14 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 				text: "Certifica un origen y un pliego. Muchos aceites son coupages: una variedad dominante da la base y las secundarias ajustan el perfil. La variedad es una pista, no una garantía — y ahora tienes el mapa de las 33 DOPs y 3 IGPs en la guía de denominaciones de origen."
 			}
 		],
+		estabilidadGrafico: {
+			title: "Estabilidad medida: horas Rancimat en las variedades con dato",
+			unit: "Horas de Rancimat · 11 de 24 variedades",
+			highlightLabel: "Alta (100+ h)",
+			otherLabel: "Media o baja (<100 h)",
+			source:
+				"Solo 11 de las 24 variedades tienen una cifra de estabilidad publicada en las fuentes consultadas; las 13 restantes no se representan. Cifras orientativas de fuentes secundarias: cambian con la cosecha, el suelo y la extracción. Cuanto más aguanta el aceite frente a la oxidación, mayor es el número."
+		},
 		patioEyebrow: "La variedad en el patio",
 		patioTitle: "La misma variedad no entra igual en almazara",
 		patioText:
@@ -427,6 +442,14 @@ export const variedadesCopy: Record<Lang, VariedadesCopy> = {
 				text: "It certifies an origin and a set of rules. Many oils are blends: a dominant variety gives the base and the others adjust the profile. Variety is a clue, not a guarantee — and you now have the full map of Spain's 33 PDOs and 3 PGIs in the designations of origin guide."
 			}
 		],
+		estabilidadGrafico: {
+			title: "Measured stability: Rancimat hours for varieties with data",
+			unit: "Rancimat hours · 11 of 24 varieties",
+			highlightLabel: "High (100+ h)",
+			otherLabel: "Medium or low (<100 h)",
+			source:
+				"Only 11 of the 24 varieties have a published stability figure in the sources consulted; the other 13 are not shown. Indicative figures from secondary sources: they shift with harvest, soil and extraction. The higher the number, the longer the oil withstands oxidation."
+		},
 		patioEyebrow: "Variety in the mill yard",
 		patioTitle: "The same variety does not arrive equal at the mill",
 		patioText:

@@ -1,5 +1,16 @@
 import type { Lang } from "../i18n/config";
 
+export interface MundoGrafico {
+	title: string;
+	unit: string;
+	highlightLabel: string;
+	otherLabel: string;
+	source: string;
+	tickStep?: number;
+	axisMax?: number;
+	rows: { nombre: string; valor: number; valorMax?: number; valorLabel?: string; destacado?: boolean }[];
+}
+
 export interface MundoCopy {
 	metaTitle: string;
 	metaDescription: string;
@@ -16,6 +27,7 @@ export interface MundoCopy {
 		p1: string;
 		p2: string;
 		items: { title: string; text: string }[];
+		grafico: MundoGrafico;
 		callout: string;
 	};
 	compran: {
@@ -55,6 +67,7 @@ export interface MundoCopy {
 		title: string;
 		intro: string;
 		items: { title: string; text: string }[];
+		grafico: MundoGrafico;
 		callout: string;
 	};
 	balanza: {
@@ -118,6 +131,24 @@ export const mundoCopy: Record<Lang, MundoCopy> = {
 					text: "37 % del volumen mundial de media y 42 % de la cuota exportadora. Nadie mueve la aguja como Jaén."
 				}
 			],
+			grafico: {
+				title: "Producción mundial 2024/25: España, cuatro de cada diez",
+				unit: "Miles de toneladas",
+				highlightLabel: "España",
+				otherLabel: "Otros grandes productores",
+				source:
+					"Producción 2024/25 en miles de toneladas (COI). España (1.419) multiplica por ~2,8 a Turquía (505). La previsión 2025/26 —España 1.372; Túnez 450; Turquía 290; Marruecos 160— está en el texto.",
+				tickStep: 250,
+				axisMax: 1500,
+				rows: [
+					{ nombre: "España", valor: 1419, destacado: true },
+					{ nombre: "Turquía", valor: 505 },
+					{ nombre: "Túnez", valor: 340 },
+					{ nombre: "Grecia", valor: 250 },
+					{ nombre: "Italia", valor: 248 },
+					{ nombre: "Portugal", valor: 177 }
+				]
+			},
 			callout: "Récord de volumen, precio a la baja: vender mucho no es cobrar bien."
 		},
 		compran: {
@@ -212,6 +243,26 @@ export const mundoCopy: Record<Lang, MundoCopy> = {
 					text: "Brasil −11 %, México −15 %, Reino Unido −2 %, Alemania −1 %: precio y competencia muerden donde íbamos cómodos."
 				}
 			],
+			grafico: {
+				title: "Dónde crece (y dónde cae) el aceite español",
+				unit: "Variación 2024/25 · volumen exportado (%)",
+				highlightLabel: "Crece",
+				otherLabel: "Baja",
+				source:
+					"Variación 2024/25 del volumen exportado desde España por destino (MAPA). El signo se lee desde el cero: a la derecha crece, a la izquierda cae. Corea del Sur más que duplica; México y Brasil retroceden a doble dígito.",
+				rows: [
+					{ nombre: "Corea del Sur", valor: 107, valorLabel: "+107", destacado: true },
+					{ nombre: "Bélgica", valor: 61, valorLabel: "+61", destacado: true },
+					{ nombre: "China", valor: 50, valorLabel: "+50", destacado: true },
+					{ nombre: "Canadá", valor: 50, valorLabel: "+50", destacado: true },
+					{ nombre: "Australia", valor: 36, valorLabel: "+36", destacado: true },
+					{ nombre: "Japón", valor: 9, valorLabel: "+9", destacado: true },
+					{ nombre: "Alemania", valor: -1, valorLabel: "−1" },
+					{ nombre: "Reino Unido", valor: -2, valorLabel: "−2" },
+					{ nombre: "Brasil", valor: -11, valorLabel: "−11" },
+					{ nombre: "México", valor: -15, valorLabel: "−15" }
+				]
+			},
 			callout: "Asia-Pacífico + Canadá: ahí está el crecimiento, y paga envasado."
 		},
 		balanza: {
@@ -332,6 +383,24 @@ export const mundoCopy: Record<Lang, MundoCopy> = {
 					text: "37% of world volume on average, 42% export share. Nobody moves the needle like Jaén."
 				}
 			],
+			grafico: {
+				title: "World production 2024/25: Spain, four in ten",
+				unit: "Thousand tonnes",
+				highlightLabel: "Spain",
+				otherLabel: "Other major producers",
+				source:
+					"2024/25 production in thousand tonnes (IOC). Spain (1,419) is ~2.8× Turkey (505). The 2025/26 forecast —Spain 1,372; Tunisia 450; Turkey 290; Morocco 160— is in the text above.",
+				tickStep: 250,
+				axisMax: 1500,
+				rows: [
+					{ nombre: "Spain", valor: 1419, destacado: true },
+					{ nombre: "Turkey", valor: 505 },
+					{ nombre: "Tunisia", valor: 340 },
+					{ nombre: "Greece", valor: 250 },
+					{ nombre: "Italy", valor: 248 },
+					{ nombre: "Portugal", valor: 177 }
+				]
+			},
 			callout: "Record volume, soft price: selling lots is not earning well."
 		},
 		compran: {
@@ -426,6 +495,26 @@ export const mundoCopy: Record<Lang, MundoCopy> = {
 					text: "Brazil −11%, Mexico −15%, UK −2%, Germany −1%: price and rivals bite where we sat comfortable."
 				}
 			],
+			grafico: {
+				title: "Where Spanish oil grows (and where it falls)",
+				unit: "2024/25 change · exported volume (%)",
+				highlightLabel: "Growing",
+				otherLabel: "Falling",
+				source:
+					"2024/25 change in volume exported from Spain by destination (MAPA). Read the sign from zero: right means growth, left means decline. South Korea more than doubles; Mexico and Brazil fall by double digits.",
+				rows: [
+					{ nombre: "South Korea", valor: 107, valorLabel: "+107", destacado: true },
+					{ nombre: "Belgium", valor: 61, valorLabel: "+61", destacado: true },
+					{ nombre: "China", valor: 50, valorLabel: "+50", destacado: true },
+					{ nombre: "Canada", valor: 50, valorLabel: "+50", destacado: true },
+					{ nombre: "Australia", valor: 36, valorLabel: "+36", destacado: true },
+					{ nombre: "Japan", valor: 9, valorLabel: "+9", destacado: true },
+					{ nombre: "Germany", valor: -1, valorLabel: "−1" },
+					{ nombre: "United Kingdom", valor: -2, valorLabel: "−2" },
+					{ nombre: "Brazil", valor: -11, valorLabel: "−11" },
+					{ nombre: "Mexico", valor: -15, valorLabel: "−15" }
+				]
+			},
 			callout: "Asia-Pacific + Canada: growth lives there, and it buys packed."
 		},
 		balanza: {
