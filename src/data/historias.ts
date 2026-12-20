@@ -85,6 +85,8 @@ export const historiasHub: Record<
 		fraudeText: string;
 		marcasTitle: string;
 		marcasText: string;
+		genealogiaTitle: string;
+		genealogiaText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -226,6 +228,9 @@ export const historiasHub: Record<
 		marcasTitle: "Mapa de marcas blancas del AOVE",
 		marcasText:
 			"Quién envasa el AOVE de Mercadona, Lidl, Día, Alcampo, Carrefour, Eroski y Consum, con fuentes fechadas.",
+		genealogiaTitle: "El árbol genealógico del olivo",
+		genealogiaText:
+			"Las cuatro variedades fundadoras del Mediterráneo —y la historia valenciana de la farga— según la genética.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -367,6 +372,9 @@ export const historiasHub: Record<
 		marcasTitle: "Private-label EVOO map",
 		marcasText:
 			"Who bottles the EVOO of Mercadona, Lidl, Día, Alcampo, Carrefour, Eroski and Consum, with dated sources.",
+		genealogiaTitle: "The olive family tree",
+		genealogiaText:
+			"The Mediterranean's four founding varieties —and the Valencian story of farga— according to genetics.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

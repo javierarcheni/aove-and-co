@@ -130,6 +130,10 @@ export const routes = {
     es: "/publicaciones/fisica-del-aove/",
     en: "/en/publications/the-physics-of-olive-oil/"
   },
+  historiaGenealogia: {
+    es: "/publicaciones/arbol-genealogico-olivo/",
+    en: "/en/publications/olive-family-tree/"
+  },
   historiaFraude: {
     es: "/publicaciones/fraude-del-aove/",
     en: "/en/publications/olive-oil-fraud/"

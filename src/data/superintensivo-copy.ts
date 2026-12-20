@@ -167,7 +167,7 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			eyebrow: "02 · Las variedades",
 			title: "Dos generaciones de variedades de seto",
 			p1:
-				"El seto mundial descansa en tres variedades fundadoras — y una segunda generación, creada a propósito en programas de mejora, apunta al segmento premium. La genealogía importa: la Lecciana es hija de la Arbosana cruzada con la Leccino italiana; la Sikitita, de Picual y Arbequina. El seto no inventa variedades: cruza las tradicionales para funcionar.",
+				"El seto mundial descansa en tres variedades fundadoras — y una segunda generación, creada a propósito en programas de mejora, apunta al segmento premium. La genealogía importa: la Lecciana es hija de la Arbosana cruzada con la Leccino italiana; la Sikitita, de Picual y Arbequina. El seto no inventa variedades: cruza las tradicionales para funcionar. Y el primer atlas de parentesco del olivo (2026) lo ha confirmado con genética: validó el cruce Arbequina × Picual detrás de Sikitita, Chiquitita y Martina, y descubrió el padre hasta ahora desconocido de la Arbosana ('Vaneta', una variedad local).",
 			fundadoras: [
 				{
 					title: "Arbequina · Cataluña",
@@ -460,7 +460,7 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 		],
 		sourcesTitle: "Fuentes",
 		sourceBook:
-			"Camposeo et al., Agronomy 11:2154 (2021) · Cabello et al., HortScience 61:1659 (2026, Sikitita 2) · Rallo et al., HortScience 43:529 (2008, Chiquitita) · Connor et al., Agriculture 11:494 (2021) · El País (2022) · Cobram Estate Olives, informe anual 2026 · Agromillora y Todolivo (fichas de obtentor) · estimaciones de coste del sector 2026.",
+			"Camposeo et al., Agronomy 11:2154 (2021) · Cabello et al., HortScience 61:1659 (2026, Sikitita 2) · Rallo et al., HortScience 43:529 (2008, Chiquitita) · Connor et al., Agriculture 11:494 (2021) · El País (2022) · Cobram Estate Olives, informe anual 2026 · Agromillora y Todolivo (fichas de obtentor) · estimaciones de coste del sector 2026 · Gómez-Gálvez et al., BMC Plant Biology 26:706 (2026, atlas de parentesco).",
 		sourceNote:
 			"Las cifras de costes de implantación son rangos orientativos publicados por el sector, no auditadas. Las fichas de variedades de obtentores se citan como fuente comercial y se contrastan con la literatura científica citada. Ninguna marca ni precio de producto concreto se recomienda en esta guía.",
 		updated: "Actualizado",
@@ -538,7 +538,7 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			eyebrow: "02 · The varieties",
 			title: "Two generations of hedgerow varieties",
 			p1:
-				"The world's hedgerow system rests on three founding varieties — and a second generation, bred specifically in breeding programs, aims at the premium segment. The genealogy matters: Lecciana is the daughter of Arbosana crossed with the Italian Leccino; Sikitita, of Picual and Arbequina. The hedgerow doesn't invent varieties: it crosses the traditional ones to work.",
+				"The world's hedgerow system rests on three founding varieties — and a second generation, bred specifically in breeding programs, aims at the premium segment. The genealogy matters: Lecciana is the daughter of Arbosana crossed with the Italian Leccino; Sikitita, of Picual and Arbequina. The hedgerow doesn't invent varieties: it crosses the traditional ones to work. And the olive's first parentage atlas (2026) confirmed it genetically: it validated the Arbequina × Picual cross behind Sikitita, Chiquitita and Martina, and discovered the previously unknown father of Arbosana ('Vaneta', a local variety).",
 			fundadoras: [
 				{
 					title: "Arbequina · Catalonia",
@@ -831,7 +831,7 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 		],
 		sourcesTitle: "Sources",
 		sourceBook:
-			"Camposeo et al., Agronomy 11:2154 (2021) · Cabello et al., HortScience 61:1659 (2026, Sikitita 2) · Rallo et al., HortScience 43:529 (2008, Chiquitita) · Connor et al., Agriculture 11:494 (2021) · El País (2022) · Cobram Estate Olives annual report 2026 · Agromillora and Todolivo (breeder sheets) · 2026 sector cost estimates.",
+			"Camposeo et al., Agronomy 11:2154 (2021) · Cabello et al., HortScience 61:1659 (2026, Sikitita 2) · Rallo et al., HortScience 43:529 (2008, Chiquitita) · Connor et al., Agriculture 11:494 (2021) · El País (2022) · Cobram Estate Olives annual report 2026 · Agromillora and Todolivo (breeder sheets) · 2026 sector cost estimates · Gómez-Gálvez et al., BMC Plant Biology 26:706 (2026, parentage atlas).",
 		sourceNote:
 			"Establishment cost figures are sector-published ranges of magnitude, not audited. Breeder variety sheets are cited as commercial sources and cross-checked against the cited scientific literature. No brand or specific product price is recommended in this guide.",
 		updated: "Updated",

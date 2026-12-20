@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import Navbar from '../../../components/Navbar.astro'
+import Footer from '../../../components/Footer.astro'
+import GenealogiaPage from '../../../components/GenealogiaPage.astro'
+import { pathFor } from '../../../i18n/config'
+import { genealogiaCopy } from '../../../data/genealogia-copy'
+
+const lang = 'en'
+const copy = genealogiaCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaGenealogia', lang)}
+>
+	<Navbar />
+	<GenealogiaPage lang={lang} />
+	<Footer />
+</BaseLayout>
