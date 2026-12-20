@@ -141,6 +141,25 @@ const jsonLd = {
 	</section>
 
 	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+			<p class="kicker">{copy.video.eyebrow}</p>
+			<h2 class="font-display mt-2 text-3xl font-bold text-balance">{copy.video.title}</h2>
+			<p class="mt-3 max-w-3xl leading-relaxed text-cream-300">{copy.video.text}</p>
+			<div class="mt-6 overflow-hidden rounded-3xl border border-white/10">
+				<iframe
+					src={`https://www.youtube-nocookie.com/embed/${copy.video.videoId}`}
+					title={copy.video.title}
+					loading="lazy"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					allowfullscreen
+					class="aspect-video w-full"
+				></iframe>
+			</div>
+			<p class="mt-3 text-xs leading-relaxed text-cream-500">{copy.video.caption}</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
 		<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
 			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
 			<div class="mt-8 space-y-6">

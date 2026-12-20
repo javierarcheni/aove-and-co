@@ -25,6 +25,13 @@ export interface GenealogiaCopy {
 		items: { title: string; text: string }[];
 		callout: string;
 	};
+	video: {
+		eyebrow: string;
+		title: string;
+		text: string;
+		videoId: string;
+		caption: string;
+	};
 	faqTitle: string;
 	faq: { q: string; a: string }[];
 	ctaTitle: string;
@@ -199,6 +206,14 @@ export const genealogiaCopy: Record<Lang, GenealogiaCopy> = {
 			],
 			callout: "La genealogía del olivo ya no es un misterio: es una herramienta — y una historia que ahora se puede contar con genética."
 		},
+		video: {
+			eyebrow: "Para ver y escuchar",
+			title: "La investigadora, en primera persona",
+			text:
+				"Angjelina Belaj —investigadora responsable del Banco de Germoplasma de Olivo de Córdoba y coautora del atlas de parentesco que da forma a esta guía— impartió en 2020 este webinar de la Junta de Andalucía sobre las variedades tradicionales del olivo: qué conservan, por qué son una fuente frente al cambio climático y las enfermedades, y por qué conviene no perderlas. Es la forma más directa de escuchar la historia de las fundadoras en voz de quien las estudia.",
+			videoId: "3rNALxF3Sxc",
+			caption: "«Variedades tradicionales de olivo: un mundo por descubrir (y conservar)» · Webinar de SERVIFAPA — Junta de Andalucía, IFAPA, 18 de noviembre de 2020."
+		},
 		faqTitle: "Preguntas frecuentes",
 		faq: [
 			{
@@ -239,7 +254,9 @@ export const genealogiaCopy: Record<Lang, GenealogiaCopy> = {
 			"Los datos del estudio: 853 individuos (668 variedades internacionales + 172 españolas + 13 plantulas de validación), panel de 96 EST-SNPs, métodos SambaR y CERVUS, 1.218 pares padre-hijo y 280 tríos robustos.",
 			"Contexto de mejora: los mismos grupos públicos (UCO–IFAPA) creadores de Sikitita; los datos de validación de parentesco (Arbequina × Picual) y el padre propuesto de Arbosana ('Vaneta') provienen del propio atlas.",
 			"Cifras de mercado y sistemas: coherentes con las guías del proyecto (superintensivo, variedades, mundo, precio).",
-			"Historia y territorio: la lectura de Farga y del nordeste peninsular se apoya en la discusión del paper y en las piezas del proyecto (Andalusí, Valencia, variedades)."
+			"History and territory: the reading of Farga and north-eastern Spain rests on the paper's discussion and on the project's pieces (Andalusi, Valencia, varieties).",
+			"Complementary video: webinar «Traditional olive varieties: a world to discover (and conserve)», delivered by Angjelina Belaj (IFAPA) within the cycle «Innovations in olive cultivation» (SERVIFAPA, Junta de Andalucía, 2020), embedded in this guide.",
+			"Vídeo complementario: webinar «Variedades tradicionales de olivo: un mundo por descubrir (y conservar)», impartido por Angjelina Belaj (IFAPA) dentro del ciclo «Innovaciones en el Cultivo del Olivo» (SERVIFAPA, Junta de Andalucía, 2020), incrustado en la guía."
 		],
 		sourcesTitle: "Fuentes",
 		sourceBook:
@@ -404,6 +421,14 @@ export const genealogiaCopy: Record<Lang, GenealogiaCopy> = {
 				}
 			],
 			callout: "The olive's genealogy is no longer a mystery: it's a tool — and a story that can now be told with genetics."
+		},
+		video: {
+			eyebrow: "To watch and hear",
+			title: "The researcher, in first person",
+			text:
+				"Angjelina Belaj —the researcher in charge of the World Olive Germplasm Bank of Córdoba and co-author of the parentage atlas shaping this guide— delivered this Junta de Andalucía webinar in 2020 on the olive's traditional varieties: what they conserve, why they are a resource against climate change and disease, and why they should not be lost. It's the most direct way to hear the founders' story from the voice of the scientist who studies them.",
+			videoId: "3rNALxF3Sxc",
+			caption: "«Traditional olive varieties: a world to discover (and conserve)» · SERVIFAPA webinar — Junta de Andalucía, IFAPA, 18 November 2020."
 		},
 		faqTitle: "Frequently asked questions",
 		faq: [
