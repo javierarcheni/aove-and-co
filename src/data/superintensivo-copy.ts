@@ -65,6 +65,12 @@ export interface SuperintensivoCopy {
 		items: { title: string; text: string }[];
 		callout: string;
 	};
+	videos: {
+		eyebrow: string;
+		title: string;
+		intro: string;
+		items: { title: string; text: string; videoId: string; caption: string }[];
+	};
 	botella: {
 		eyebrow: string;
 		title: string;
@@ -360,6 +366,26 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			callout:
 				"El seto mundial genera cerca del 36 % del AOVE del planeta, pero concentra el 17 % de las menciones de variedad en los premios. La medalla, por ahora, la firma sobre todo el olivar tradicional."
 		},
+		videos: {
+			eyebrow: "Para profundizar",
+			title: "Los técnicos del IFAPA, en primera persona",
+			intro:
+				"Los dos frentes técnicos de esta guía —la poda según el sistema y las variedades resistentes a verticilosis y Xylella— explicados por los especialistas del IFAPA en su ciclo «Innovaciones en el Cultivo del Olivo» (Junta de Andalucía, 2020). Es material dirigido a agricultores: más técnico que el resto de esta guía, y por eso más valioso si quieres entender el campo.",
+			items: [
+				{
+					title: "Poda del olivar en vaso y en seto: diferencias y similitudes",
+					text: "Daniel Pérez Mohedano (IFAPA Alameda del Obispo) compara la poda de los tres sistemas — la misma escalera de nuestra sección 01, contada desde el campo. SERVIFAPA · Junta de Andalucía, octubre de 2020.",
+					videoId: "_P_JgPh-VxE",
+					caption: "Seminar del ciclo «Innovaciones en el Cultivo del Olivo» · SERVIFAPA, Junta de Andalucía."
+				},
+				{
+					title: "Variedades resistentes a enfermedades vasculares: verticilosis y Xylella",
+					text: "Alicia Serrano (IFAPA) explica la mejora genética frente a las enfermedades vasculares — el frente donde encajan la Lecciana y las candidatas alternativas al seto de Arbequina. SERVIFAPA · Junta de Andalucía, octubre de 2020.",
+					videoId: "lXaN7gZcTgo",
+					caption: "Seminar del ciclo «Innovaciones en el Cultivo del Olivo» · SERVIFAPA, Junta de Andalucía."
+				}
+			]
+		},
 		botella: {
 			eyebrow: "08 · En tu botella",
 			title: "Qué significa para lo que compras",
@@ -456,7 +482,8 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			"Mapa mundial: prensa sectorial y fuentes de mercado (El País, 2022; informes anuales de Cobram Estate Olives, 2026) para España, Alentejo, California, Australia y Chile; estudio Juan Vilar para Agromillora (2022) citado con la matiza de quién lo encargó.",
 			"Declara de salud EFSA: condición de ≥ 5 mg de hidroxitirosol y derivados en 20 g diarios (Reg. UE 432/2012), equivalente a ~250 mg/kg en el aceite, como en nuestra guía de salud.",
 			"La competencia por variedades y los cinco frentes de mercado: síntesis propia a partir de los datos anteriores y de las piezas del proyecto (porcentajes, controles, variedades, precio, mundo).",
-			"Datos del cruce de variedades (sección 07): análisis propio de AOVE & Co sobre los 591 registros premiados de la campaña 2025/26; las fuentes que publican la variedad (ESAO, EVOOLEUM y AOVE World Cup) aportan 402 menciones de 70 variedades distintas. Una mención por aceite premiado no pondera la calidad ni el peso de cada lista: es un recuento de presencia."
+			"Datos del cruce de variedades (sección 07): análisis propio de AOVE & Co sobre los 591 registros premiados de la campaña 2025/26; las fuentes que publican la variedad (ESAO, EVOOLEUM y AOVE World Cup) aportan 402 menciones de 70 variedades distintas. Una mención por aceite premiado no pondera la calidad ni el peso de cada lista: es un recuento de presencia.",
+			"Vídeos: dos webinars del ciclo IFAPA «Innovaciones en el Cultivo del Olivo» (SERVIFAPA, Junta de Andalucía, 2020) incrustados en esta guía — poda en vaso y seto (Daniel Pérez Mohedano) y variedades resistentes a verticilosis y Xylella (Alicia Serrano)."
 		],
 		sourcesTitle: "Fuentes",
 		sourceBook:
@@ -731,6 +758,26 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			callout:
 				"The world hedgerow generates close to 36% of the planet's EVOO, yet it concentrates 17% of the variety mentions in awards. The medal, for now, is signed mostly by traditional olive farming."
 		},
+		videos: {
+			eyebrow: "Go deeper",
+			title: "The IFAPA specialists, in first person",
+			intro:
+				"The two technical fronts of this guide —pruning by system and varieties resistant to verticillium and Xylella— explained by IFAPA specialists in their cycle «Innovations in Olive Cultivation» (Junta de Andalucía, 2020). It's farmer-directed material: more technical than the rest of this guide, and for that reason all the more valuable if you want to understand the grove.",
+			items: [
+				{
+					title: "Pruning the olive in vase and hedgerow: differences and similarities",
+					text: "Daniel Pérez Mohedano (IFAPA Alameda del Obispo) compares pruning across the three systems — the same ladder of our section 01, told from the field. SERVIFAPA · Junta de Andalucía, October 2020.",
+					videoId: "_P_JgPh-VxE",
+					caption: "Seminar of the cycle «Innovations in Olive Cultivation» · SERVIFAPA, Junta de Andalucía."
+				},
+				{
+					title: "Varieties resistant to vascular diseases: verticillium and Xylella",
+					text: "Alicia Serrano (IFAPA) explains the breeding work against vascular diseases — the front where Lecciana and the alternative candidates to the Arbequina hedgerow fit. SERVIFAPA · Junta de Andalucía, October 2020.",
+					videoId: "lXaN7gZcTgo",
+					caption: "Seminar of the cycle «Innovations in Olive Cultivation» · SERVIFAPA, Junta de Andalucía."
+				}
+			]
+		},
 		botella: {
 			eyebrow: "08 · In your bottle",
 			title: "What it means for what you buy",
@@ -827,7 +874,8 @@ export const superintensivoCopy: Record<Lang, SuperintensivoCopy> = {
 			"World map: sector press and market sources (El País, 2022; Cobram Estate Olives annual reports, 2026) for Spain, Alentejo, California, Australia and Chile; the Juan Vilar study for Agromillora (2022) cited with a note on who commissioned it.",
 			"EFSA health claim: the condition of ≥ 5 mg hydroxytyrosol and derivatives per 20 g daily serving (Reg. EU 432/2012), equivalent to ~250 mg/kg in the oil, as in our health guide.",
 			"The competition over varieties and the five market fronts: our own synthesis from the data above and the project's pieces (percentages, mill controls, varieties, price, world).",
-			"Variety cross data (section 07): AOVE & Co's own analysis of the 591 awarded records of the 2025/26 campaign; the sources that publish the variety (ESAO, EVOOLEUM and EVOO World Cup) contribute 402 mentions of 70 distinct varieties. One mention per awarded oil doesn't weight quality or each list's weight: it's a presence count."
+			"Variety cross data (section 07): AOVE & Co's own analysis of the 591 awarded records of the 2025/26 campaign; the sources that publish the variety (ESAO, EVOOLEUM and EVOO World Cup) contribute 402 mentions of 70 distinct varieties. One mention per awarded oil doesn't weight quality or each list's weight: it's a presence count.",
+			"Videos: two webinars of the IFAPA cycle «Innovations in Olive Cultivation» (SERVIFAPA, Junta de Andalucía, 2020) embedded in this guide — pruning in vase and hedgerow (Daniel Pérez Mohedano) and varieties resistant to verticillium and Xylella (Alicia Serrano)."
 		],
 		sourcesTitle: "Sources",
 		sourceBook:
