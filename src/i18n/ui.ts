@@ -87,7 +87,7 @@ const es = {
   "home.quizEyebrow": "Juego",
   "home.quizTitle": "¿Cuánto sabes de aceite de oliva?",
   "home.quizText":
-    "10 preguntas, 2 minutos y una puntuación final. Sin registro.",
+    "27 preguntas, 5 minutos y una puntuación final. Sin registro.",
   "home.quizCta": "Jugar al test",
   "home.portraitAlt": "Javier Archeni, fundador de AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",
@@ -528,7 +528,7 @@ const en: Record<keyof typeof es, string> = {
   "home.quizEyebrow": "Quiz",
   "home.quizTitle": "How much do you know about olive oil?",
   "home.quizText":
-    "10 questions, 2 minutes and a final score. No sign-up.",
+    "27 questions, 5 minutes and a final score. No sign-up.",
   "home.quizCta": "Take the quiz",
   "home.portraitAlt": "Javier Archeni, founder of AOVE & Co",
   "home.portraitCaption": "Javier Archeni, AOVE & Co",

@@ -188,19 +188,15 @@ const jsonLd = {
 				<div x-show="step === 'intro'">
 					<p class="kicker">{copy.startNote}</p>
 					<h2 class="font-display mt-3 text-2xl font-bold text-balance sm:text-3xl">
-						{lang === 'es' ? 'Dieciséis preguntas, una puntuación y ninguna trampa.' : 'Sixteen questions, one score and no tricks.'}
+						{copy.introTitle}
 					</h2>
 					<p class="mt-3 leading-relaxed text-cream-300">
-						{lang === 'es'
-							? 'Etiquetas, variedades, rendimiento, salud, fritura y algún mito de sobremesa. Cada respuesta se explica al momento.'
-							: 'Labels, varieties, yield, health, frying and a few dinner-table myths. Every answer is explained on the spot.'}
+						{copy.introText}
 					</p>
 					<div class="mt-5 flex flex-wrap gap-2 text-[11px] font-bold tracking-[0.14em] text-brand-300 uppercase">
-						<span class="rounded-full border border-brand-400/30 px-3 py-1">Etiquetas</span>
-						<span class="rounded-full border border-brand-400/30 px-3 py-1">Variedades</span>
-						<span class="rounded-full border border-brand-400/30 px-3 py-1">Rendimiento</span>
-						<span class="rounded-full border border-brand-400/30 px-3 py-1">Salud</span>
-						<span class="rounded-full border border-brand-400/30 px-3 py-1">Mitos</span>
+						{copy.introTags.map((tag) => (
+							<span class="rounded-full border border-brand-400/30 px-3 py-1">{tag}</span>
+						))}
 					</div>
 					<button
 						type="button"
@@ -355,7 +351,7 @@ const jsonLd = {
 							</template>
 						</div>
 						<p x-show="score === total" class="text-sm font-bold text-brand-300">
-							{lang === 'es' ? 'Nada que repasar: pleno al diez.' : 'Nothing to review: perfect score.'}
+							{copy.perfectText}
 						</p>
 					</div>
 

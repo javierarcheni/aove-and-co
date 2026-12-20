@@ -20,7 +20,7 @@ Criterio: en Instagram funcionan mejor las piezas que se **guardan** (checklists
 | **Qué aceite consumían los romanos** (`/publicaciones/que-aceite-consumian-los-romanos/`) | Historia, arqueología y mito (“el Picual de los romanos”) | Carrusel narrativo + Reel de 30 s con el gancho del mito |
 | **Por qué tu almazara habla italiano** (`/publicaciones/por-que-tu-almazara-habla-italiano/`) | Curiosidad industrial, poco contado | Reel/carrusel “quién hizo tu almazara” + dato del 46 % |
 | **El aceite español en el mundo** (`/publicaciones/aceite-espanol-en-el-mundo/`) | Geopolítica y cifras potentes | Carrusel de 5 datos + Reel “España produce 4 de cada 10 litros” |
-| **Quiz de 10 preguntas** (`/cuanto-sabes-de-aceite-de-oliva/`) | Interacción pura | Stories con encuesta semanal reutilizando las preguntas |
+| **Quiz de 27 preguntas** (`/cuanto-sabes-de-aceite-de-oliva/`) | Interacción pura | Stories con encuesta semanal reutilizando las preguntas |
 
 Otras piezas de apoyo: `/aceites-premiados/` (buscador de premios), `/aceite-de-oliva-virgen-extra-valencia/` (guía de Valencia), `/publicaciones/controles-calidad-aceite-almazara/` y las páginas de marca (`/encuentros/`, `/oli-va-market/`, `/servicios/`).
 
