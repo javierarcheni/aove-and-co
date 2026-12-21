@@ -121,7 +121,7 @@ export interface EconomiaCopy {
 		items: ItemTexto[];
 		callout: string;
 	};
-	historia: {
+	historia?: {
 		eyebrow: string;
 		title: string;
 		p1: string;
