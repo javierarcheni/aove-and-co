@@ -135,6 +135,14 @@ export interface EconomiaCopy {
 			source: string;
 			filas: { nombre: string; valorLabel: string }[];
 		};
+		graficoReciente: {
+			title: string;
+			unit: string;
+			highlightLabel: string;
+			otherLabel: string;
+			source: string;
+			filas: { nombre: string; valorLabel: string }[];
+		};
 		derrumbesTitle: string;
 		derrumbes: ItemTexto[];
 		distintoTitle: string;
@@ -480,6 +488,96 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 			callout:
 				"La campaña de los mínimos no se cierra en diciembre: se resuelve en los depósitos, en Bruselas y en Washington."
 		},
+		historia: {
+			eyebrow: "03 · La mirada larga",
+			title: "¿Cambia algo respecto a otros años? El ciclo, contado desde 1997",
+			p1: "El vaivén no es nuevo. Entre 1997 y 2022, el AOVE de Jaén no salió de la banda de 1,79 a 3,74 €/kg de media anual (serie de POOLred difundida por el Instituto de Estudios Giennenses), con mínimos en 2011 (1,91) y máximos en 2017 (3,74), y con dos derrumbes tras cosechas récord: 2014 y 2019. El ciclo de 2021–2024 rompió la banda al doble —media de 8,00 €/kg en la campaña 2023/24, con máximo semanal de 9,03 €/kg en enero de 2024— y la campaña actual vuelve a la banda por abajo, tras dos cosechas holgadas y una tercera prevista de récord.",
+			p2: "Los derrumbes anteriores se trataron con la caja de herramientas de entonces: ayudas europeas al almacenamiento privado, voluntarias y remuneradas, activadas en 2011/12 y en 2019/20. La de 2019, tras la cosecha récord de 1,78 Mt de 2018/19, acogió 213.445 t en la UE en cuatro licitaciones, con más de 27 M€ de ayuda en España; las dos primeras rondas se quedaron en 21.279 t y Cooperativas Agro-alimentarios las llamó «fracaso». En 2015, tras la cosecha grande de 2013/14, no hubo ayuda para el aceite —la que abrió la Comisión en enero fue para el porcino— y la recuperación la trajo el hundimiento de la cosecha italiana por la Xylella: el AOVE de Jaén pasó de 2,25 €/kg de media en 2014 a 3,34 en 2015, con máximo de 4,23 en agosto.",
+			p3: "La lección que repite la hemeroteca: ninguna medida de mercado detuvo una caída por sí sola. El giro siempre lo dio la cosecha siguiente —corta, como la sequía de 2015 o las 666.000 t de 2022/23— o el agotamiento de existencias. Con esa lente, la pregunta de 2026/27 no es si el vaivén volverá: es qué gana el sector guardando hoy el 12 % para la próxima campaña corta.",
+			grafico: {
+				title: "El precio anual en origen, Jaén (2011–2025)",
+				unit: "€/kg · media anual, AOVE",
+				highlightLabel: "El pico de la crisis de sequía",
+				otherLabel: "El resto de la serie",
+				source:
+					"POOLred, serie anual difundida por el Observatorio económico de la provincia de Jaén (IEG, Diputación de Jaén), que la publica como «precio medio actualizado»; media de cada año natural.",
+				filas: [
+					{ nombre: "2011", valorLabel: "1,91 €/kg" },
+					{ nombre: "2012", valorLabel: "1,99 €/kg" },
+					{ nombre: "2013", valorLabel: "2,51 €/kg" },
+					{ nombre: "2014", valorLabel: "2,25 €/kg" },
+					{ nombre: "2015", valorLabel: "3,34 €/kg" },
+					{ nombre: "2016", valorLabel: "3,19 €/kg" },
+					{ nombre: "2017", valorLabel: "3,74 €/kg" },
+					{ nombre: "2018", valorLabel: "2,90 €/kg" },
+					{ nombre: "2019", valorLabel: "2,27 €/kg" },
+					{ nombre: "2020", valorLabel: "2,11 €/kg" },
+					{ nombre: "2021", valorLabel: "3,02 €/kg" },
+					{ nombre: "2022", valorLabel: "3,63 €/kg" },
+					{ nombre: "2023", valorLabel: "6,80 €/kg" },
+					{ nombre: "2024", valorLabel: "6,73 €/kg" },
+					{ nombre: "2025", valorLabel: "3,92 €/kg" }
+				]
+			},
+			graficoReciente: {
+				title: "El ciclo reciente, por campañas",
+				unit: "€/kg · media de campaña, España (MAPA)",
+				highlightLabel: "Pico de la crisis y campaña en curso",
+				otherLabel: "Otras campañas",
+				source:
+					"MAPA, boletines semanales de precios: media de las semanas de cada campaña. 2026/27: media de las 11 primeras semanas.",
+				filas: [
+					{ nombre: "2019/20", valorLabel: "2,10 €/kg" },
+					{ nombre: "2020/21", valorLabel: "2,88 €/kg" },
+					{ nombre: "2021/22", valorLabel: "3,44 €/kg" },
+					{ nombre: "2022/23", valorLabel: "5,93 €/kg" },
+					{ nombre: "2023/24", valorLabel: "8,00 €/kg" },
+					{ nombre: "2024/25", valorLabel: "4,48 €/kg" },
+					{ nombre: "2025/26", valorLabel: "4,10 €/kg" },
+					{ nombre: "2026/27 · parcial", valorLabel: "3,19 €/kg" }
+				]
+			},
+			derrumbesTitle: "Los derrumbes anteriores, y qué se hizo entonces",
+			derrumbes: [
+				{
+					titulo: "2011/12 · La primera ayuda al almacenamiento",
+					texto: "Con el virgen en 1,691 €/kg, la Comisión abrió por primera vez el almacenamiento privado con este producto: hasta 100.000 t españolas a seis meses. La primera acogida fue de 44.338 t y una segunda ronda siguió en febrero de 2012. Voluntaria y remunerada."
+				},
+				{
+					titulo: "2015 · Cosecha récord, sin ayuda y con recuperación importada",
+					texto: "Tras la cosecha grande de 2013/14, el lampante de Jaén promedió 1,57 €/kg en el año y la ayuda que se abrió en enero de 2015 fue para el porcino, no para el aceite. La subida la trajo la Xylella italiana: de 2,25 €/kg de media en 2014 a 3,34 en 2015, con máximo de 4,23 en agosto."
+				},
+				{
+					titulo: "2019/20 · El comparando más directo",
+					texto: "Tras la cosecha récord de 1,78 Mt de 2018/19, el AOVE andaluz promedió 2,53 €/kg y el lampante de Jaén llegó a 1,47 en diciembre. La UE pagó almacenamiento privado en cuatro licitaciones: 213.445 t acogidas —149.630 españolas en la tercera— y más de 27 M€ de ayuda. Y el precio siguió cayendo hasta diciembre de 2019."
+				},
+				{
+					titulo: "2021–2024 · El pico que rompió la banda",
+					texto: "Sequía, cosechas de 666.000 y 855.000 t y existencias en mínimos: el AOVE promedió 8,00 €/kg en 2023/24, con máximo semanal de 9,03 €/kg. En el lineal, botellas de 9,90 € y marca blanca por encima de 10 €/litro. El consumo interior se hundió de 542.900 t a 348.700 t."
+				}
+			],
+			distintoTitle: "Y qué es distinto esta vez",
+			distinto: [
+				{
+					titulo: "La herramienta ya no es voluntaria",
+					texto: "El almacenamiento privado de 2019 fue voluntario y pagado; esta vez la retirada del 12 % es obligatoria, sin compensación y con revisión solo a la baja. Es el estreno del RD 84/2021, concebido para esto hace cinco años."
+				},
+				{
+					titulo: "La oferta ya no depende solo del clima",
+					texto: "Las cosechas de 1,3–1,5 Mt se han vuelto recurrentes y el aforo anticipa 1,6 Mt: la capacidad estructural del olivar ha crecido. La recuperación de 2027 no puede quedar supeditada a esperar una sequía."
+				},
+				{
+					titulo: "El consumo ya conoció el techo",
+					texto: "El pico de precios cortó un tercio del consumo interior español y tres campañas después aún no lo ha recuperado del todo (475.000 t en 2025/26). Una demanda frágil modera los rebotes que el ciclo suele traer."
+				},
+				{
+					titulo: "El tablero exterior cambió",
+					texto: "En 2019 el arancel de EE. UU. golpeaba a España e Italia por igual; ahora España paga un 15 % y Túnez entra con 0 %, con sus envíos a EE. UU. subiendo un 64 %. La cosecha mundial récord prevista (3,74 Mt) remata la sobreoferta."
+				}
+			],
+			callout:
+				"Dos lecciones de la hemeroteca: ninguna medida de mercado detuvo una caída por sí sola, y el giro lo dio siempre la cosecha siguiente. La novedad de 2026/27 es que el sector, por primera vez, guarda su propio aceite esperándola."
+		},
 		graficos: {
 			precio: {
 				title: "El AOVE en origen, semana a semana",
@@ -560,6 +658,10 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 				a: "Un 15 % sobre el aceite de la UE en vigor desde el 7 de agosto de 2025 —Túnez entra con 0 %—, con propuestas para subir la tarifa al 20 % (audiencias desde el 25 de enero de 2027) y una tasa por buque en periodo de comentarios. A cierre de esta página, ningún recargo nuevo estaba en vigor."
 			},
 			{
+				q: "¿Ya hubo desplomes así? ¿Qué se hizo entonces?",
+				a: "Sí: tras las cosechas récord de 2014 y de 2018/19 (1,78 Mt). En 2011/12 y en 2019/20 la UE pagó almacenamiento privado voluntario —44.338 t y 213.445 t acogidas—; en 2015 no hubo ayuda para el aceite y el precio se recuperó con la cosecha corta italiana. En ningún caso constan medidas que frenasen la caída por sí solas: el giro vino siempre con la cosecha siguiente."
+			},
+			{
 				q: "¿Qué mirar a partir de ahora?",
 				a: "La revisión del 31 de diciembre (solo a la baja), el ritmo de salidas y existencias del SIMO, el volumen de importaciones y las audiencias de aranceles en Washington. La página se actualizará cuando se mueva algo de esto."
 			}
@@ -576,6 +678,7 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 			"Síntesis original de AOVE & Co, escrita en palabras propias; no reproduce textos ajenos.",
 			"Corte a 21 de diciembre de 2026, con la campaña 2026/27 en su semana 11–12 de comercialización.",
 			"Fuentes primarias: COI, MAPA (boletines y coyuntura), POOLred, AICA, CNMC, BOE, Tribunal de Cuentas Europeo, Oleista y prensa del sector; cada dato lleva su fuente y la bibliografía completa cierra la página.",
+			"La mirada histórica usa la serie anual de POOLred difundida por el Instituto de Estudios Giennenses (Diputación de Jaén), los boletines del MAPA y los informes de campaña del Observatorio andaluz; las medidas anteriores se contrastan con FEGA y la Comisión Europea.",
 			"Los precios de categoría proceden de series distintas (POOLred, boletín del MAPA, INFAOLIVA, ISMEA): en cada caso se indica qué mide cada una.",
 			"Cifras provisionales donde corresponde: los balances de campaña se cierran con datos definitivos y las previsiones (COI, aforos) pueden revisarse.",
 			"Página independiente y sin patrocinio; no es asesoría financiera ni comercial."
@@ -743,6 +846,46 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 				nombre: "Dosya Haber · Túnez amenaza el liderazgo español en EE. UU. (21-dic-2026)",
 				nota: "+64 % de exportaciones tunecinas a EE. UU.; posiciones de ASOLIVA e Interprofesional.",
 				url: "https://dosyahaber.com/post/tunez-amenaza-el-liderazgo-espanol-del-aceite-de-oliva-en-ee-uu-17537384617436"
+			},
+			{
+				nombre: "Instituto de Estudios Giennenses · Serie anual POOLred de Jaén (1997–2026)",
+				nota: "Observatorio económico de la provincia de Jaén (Diputación): base de la sección histórica.",
+				url: "https://www.dipujaen.es/hemerotecadigital/pdf.raw?query=id:0001736364&page=19&lang=es&view=prensa"
+			},
+			{
+				nombre: "Comisión Europea · Ayudas al almacenamiento privado de aceite de oliva",
+				nota: "Las cuatro licitaciones de 2019/20 (213.445 t) y los umbrales de activación vigentes.",
+				url: "https://agriculture.ec.europa.eu/farming/crops/olive-oil/psa-olive-oil_es"
+			},
+			{
+				nombre: "FEGA · Almacenamiento privado",
+				nota: "Histórico de activaciones: aceite de oliva solo en 2019 (y 2011/12); la ayuda abierta en enero de 2015 fue para el porcino.",
+				url: "https://www.fega.gob.es/es/otras-ayudas-no-incluidas-pepac/almacenamiento/almacenamiento-privado"
+			},
+			{
+				nombre: "Junta de Andalucía · Informe final de campaña 2018/19 (Observatorio de Precios y Mercados)",
+				nota: "Cosecha récord de 1,78 Mt, precios de campaña e histórico del mecanismo de almacenamiento privado.",
+				url: "https://ws142.juntadeandalucia.es/agriculturaypesca/observatorio/servlet/FrontController?ec=default&action=DownloadS&table=12030&element=3084656&field=DOCUMENTO"
+			},
+			{
+				nombre: "AgroMerka · Serie semanal del MAPA por campañas",
+				nota: "Medias, mínimos y máximos semanales del AOVE, 2018/19–2026/27.",
+				url: "https://agromerka.com/observatorio/precio/virgen-extra-aove/campanas/"
+			},
+			{
+				nombre: "Olive Oil Times · El almacenamiento privado de 2011/12",
+				nota: "Anuncio de la Comisión (100.000 t, seis meses) y primera acogida de 44.338 t.",
+				url: "https://www.oliveoiltimes.com/es/business/europe/eu-storage-aid-olive-oil-prices/24645"
+			},
+			{
+				nombre: "Comisión Europea · Observatorio del mercado del aceite de oliva (11-nov-2024)",
+				nota: "Señal institucional de que la volatilidad del sector se trata como estructural.",
+				url: "https://agriculture.ec.europa.eu/media/news/european-commission-launches-market-observatory-olive-oil-and-table-olives-sector-2024-11-11_es"
+			},
+			{
+				nombre: "Almaceite · Campañas de más de 500.000 t en Jaén y precios (mar-2025)",
+				nota: "Los derrumbes de cosecha grande: mínimos históricos por debajo de 4 €/kg.",
+				url: "https://revistaalmaceite.com/2025/03/17/cuando-las-campanas-en-jaen-superan-las-500-000-tn-como-en-la-actual-los-precios-caen-siempre-por-debajo-de-los-4-euros-kilo/"
 			}
 		],
 		updated: "21 de diciembre de 2026",
@@ -1041,6 +1184,96 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 			callout:
 				"The campaign of lows does not close in December: it is resolved in the tanks, in Brussels and in Washington."
 		},
+		historia: {
+			eyebrow: "03 · The long view",
+			title: "Does anything change compared with other years? The cycle, told since 1997",
+			p1: "The swing is not new. Between 1997 and 2022, Jaén EVOO never left the band of €1.79 to €3.74 per kilo as an annual average (POOLred series released by the Instituto de Estudios Giennenses), with lows in 2011 (€1.91) and highs in 2017 (€3.74), plus two collapses after record harvests: 2014 and 2019. The 2021–2024 cycle broke the band to double — an average of €8.00/kg in the 2023/24 campaign, with a weekly high of €9.03/kg in January 2024 — and the current campaign is back under the band, after two comfortable harvests and a third forecast as a record.",
+			p2: "The earlier collapses were handled with the toolbox of the time: European private storage aid, voluntary and paid, triggered in 2011/12 and 2019/20. The 2019 one, after the record 1.78 Mt harvest of 2018/19, took in 213,445 t across the EU in four tenders, with more than €27 M of Spanish aid; the first two rounds only gathered 21,279 t and Cooperativas Agro-alimentarios called them a \"failure\". In 2015, after the big 2013/14 harvest, there was no aid for oil — the one the Commission opened in January was for pork — and the recovery came from the Italian harvest collapse caused by Xylella: Jaén EVOO went from an average of €2.25/kg in 2014 to €3.34 in 2015, with a high of €4.23 in August.",
+			p3: "The lesson the archive repeats: no market measure stopped a slide on its own. The turnaround always came from the next harvest — a short one, like the 2015 drought or the 666,000 t of 2022/23 — or from stocks running out. Through that lens, the question of 2026/27 is not whether the swing will return: it is what the sector gains by storing 12 % today for the next short campaign.",
+			grafico: {
+				title: "Annual price at origin, Jaén (2011–2025)",
+				unit: "€/kg · annual average, EVOO",
+				highlightLabel: "The drought-crisis peak",
+				otherLabel: "The rest of the series",
+				source:
+					"POOLred annual series released by the Observatorio económico de la provincia de Jaén (IEG, Diputación de Jaén), which publishes it as an \"updated average price\"; average of each calendar year.",
+				filas: [
+					{ nombre: "2011", valorLabel: "€1.91/kg" },
+					{ nombre: "2012", valorLabel: "€1.99/kg" },
+					{ nombre: "2013", valorLabel: "€2.51/kg" },
+					{ nombre: "2014", valorLabel: "€2.25/kg" },
+					{ nombre: "2015", valorLabel: "€3.34/kg" },
+					{ nombre: "2016", valorLabel: "€3.19/kg" },
+					{ nombre: "2017", valorLabel: "€3.74/kg" },
+					{ nombre: "2018", valorLabel: "€2.90/kg" },
+					{ nombre: "2019", valorLabel: "€2.27/kg" },
+					{ nombre: "2020", valorLabel: "€2.11/kg" },
+					{ nombre: "2021", valorLabel: "€3.02/kg" },
+					{ nombre: "2022", valorLabel: "€3.63/kg" },
+					{ nombre: "2023", valorLabel: "€6.80/kg" },
+					{ nombre: "2024", valorLabel: "€6.73/kg" },
+					{ nombre: "2025", valorLabel: "€3.92/kg" }
+				]
+			},
+			graficoReciente: {
+				title: "The recent cycle, campaign by campaign",
+				unit: "€/kg · campaign average, Spain (MAPA)",
+				highlightLabel: "Crisis peak and current campaign",
+				otherLabel: "Other campaigns",
+				source:
+					"MAPA weekly price bulletins: average of the weeks of each campaign. 2026/27: average of the first 11 weeks.",
+				filas: [
+					{ nombre: "2019/20", valorLabel: "€2.10/kg" },
+					{ nombre: "2020/21", valorLabel: "€2.88/kg" },
+					{ nombre: "2021/22", valorLabel: "€3.44/kg" },
+					{ nombre: "2022/23", valorLabel: "€5.93/kg" },
+					{ nombre: "2023/24", valorLabel: "€8.00/kg" },
+					{ nombre: "2024/25", valorLabel: "€4.48/kg" },
+					{ nombre: "2025/26", valorLabel: "€4.10/kg" },
+					{ nombre: "2026/27 · partial", valorLabel: "€3.19/kg" }
+				]
+			},
+			derrumbesTitle: "The earlier collapses, and what was done then",
+			derrumbes: [
+				{
+					titulo: "2011/12 · The first storage aid",
+					texto: "With virgin oil at €1.691/kg, the Commission opened private storage for this product for the first time: up to 100,000 Spanish tonnes for six months. The first round took 44,338 t, with a second tender following in February 2012. Voluntary and paid."
+				},
+				{
+					titulo: "2015 · Record harvest, no aid, an imported recovery",
+					texto: "After the big 2013/14 harvest, Jaén lampante averaged €1.57/kg for the year, and the aid opened in January 2015 was for pork, not for oil. The rise came from Italian Xylella: from €2.25/kg average in 2014 to €3.34 in 2015, with a high of €4.23 in August."
+				},
+				{
+					titulo: "2019/20 · The closest comparison",
+					texto: "After the record 1.78 Mt harvest of 2018/19, Andalusian EVOO averaged €2.53/kg and Jaén lampante reached €1.47 in December. The EU paid for private storage in four tenders: 213,445 t taken in — 149,630 Spanish in the third — and more than €27 M of aid. And the price kept falling until December 2019."
+				},
+				{
+					titulo: "2021–2024 · The peak that broke the band",
+					texto: "Drought, harvests of 666,000 and 855,000 t and stocks at historic lows: EVOO averaged €8.00/kg in 2023/24, with a weekly high of €9.03/kg. On the shelf, €9.90 bottles and private-label oil above €10/litre. Domestic consumption collapsed from 542,900 t to 348,700 t."
+				}
+			],
+			distintoTitle: "And what is different this time",
+			distinto: [
+				{
+					titulo: "The tool is no longer voluntary",
+					texto: "The 2019 private storage was voluntary and paid; this time the 12 % set-aside is mandatory, unpaid, and can only be revised downwards. It is the debut of RD 84/2021, designed for this five years ago."
+				},
+				{
+					titulo: "Supply no longer depends only on the weather",
+					texto: "Harvests of 1.3–1.5 Mt have become recurrent and the aforo forecasts 1.6 Mt: the structural capacity of olive growing has grown. The 2027 recovery cannot hinge on waiting for a drought."
+				},
+				{
+					titulo: "Consumption already met the ceiling",
+					texto: "The price peak cut a third of Spanish domestic consumption and three campaigns on it is still not fully recovered (475,000 t in 2025/26). A fragile demand moderates the rebounds the cycle usually brings."
+				},
+				{
+					titulo: "The external board changed",
+					texto: "In 2019 the US tariff hit Spain and Italy equally; now Spain pays 15 % and Tunisia enters at 0 %, with its US shipments up 64 %. The record world harvest forecast (3.74 Mt) tops off the oversupply."
+				}
+			],
+			callout:
+				"Two lessons from the archive: no market measure stopped a slide on its own, and the turnaround always came from the next harvest. The novelty of 2026/27 is that, for the first time, the sector is storing its own oil while waiting for it."
+		},
 		graficos: {
 			precio: {
 				title: "EVOO at origin, week by week",
@@ -1121,6 +1354,10 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 				a: "A 15 % tariff on EU oil in force since 7 August 2025 — Tunisia enters at 0 % —, with proposals to raise it to 20 % (hearings from 25 January 2027) and a per-ship fee in comments. At the close of this page, no new charge was in force."
 			},
 			{
+				q: "Have there been collapses like this before? What was done then?",
+				a: "Yes: after the record harvests of 2014 and 2018/19 (1.78 Mt). In 2011/12 and 2019/20 the EU paid for voluntary private storage — 44,338 t and 213,445 t taken in; in 2015 there was no aid for oil and the price recovered with the short Italian harvest. No measure on record stopped a slide on its own: the turnaround always came with the next harvest."
+			},
+			{
 				q: "What to watch from now on?",
 				a: "The 31 December review (downwards only), the pace of outflows and stocks in SIMO, import volumes and the tariff hearings in Washington. The page will be updated when any of this moves."
 			}
@@ -1137,6 +1374,7 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 			"An original synthesis by AOVE & Co, written in our own words; it reproduces no borrowed texts.",
 			"Cut-off 21 December 2026, with the 2026/27 campaign in its 11th–12th selling week.",
 			"Primary sources: IOC, MAPA (bulletins and situation reports), POOLred, AICA, CNMC, BOE, European Court of Auditors, Oleista and sector press; every figure carries its source and the full bibliography closes the page.",
+			"The long view uses the POOLred annual series released by the Instituto de Estudios Giennenses (Diputación de Jaén), the MAPA bulletins and the Andalusian Observatory campaign reports; earlier measures are checked against FEGA and the European Commission.",
 			"Category prices come from different series (POOLred, MAPA bulletin, INFAOLIVA, ISMEA): in each case we state what each one measures.",
 			"Figures are provisional where applicable: campaign balances close with final data and forecasts (IOC, aforos) may be revised.",
 			"An independent, unsponsored page; it is not financial or commercial advice."
@@ -1299,6 +1537,46 @@ export const economiaCopy: Record<Lang, EconomiaCopy> = {
 				nombre: "Dosya Haber · Tunisia threatens the Spanish leadership in the US (21 Dec 2026)",
 				nota: "+64 % of Tunisian exports to the US; positions of ASOLIVA and the Interprofessional.",
 				url: "https://dosyahaber.com/post/tunez-amenaza-el-liderazgo-espanol-del-aceite-de-oliva-en-ee-uu-17537384617436"
+			},
+			{
+				nombre: "Instituto de Estudios Giennenses · POOLred annual series for Jaén (1997–2026)",
+				nota: "Provincial economic observatory (Diputación): the basis of the historical section.",
+				url: "https://www.dipujaen.es/hemerotecadigital/pdf.raw?query=id:0001736364&page=19&lang=es&view=prensa"
+			},
+			{
+				nombre: "European Commission · Private storage aid for olive oil",
+				nota: "The four 2019/20 tenders (213,445 t) and the current activation thresholds.",
+				url: "https://agriculture.ec.europa.eu/farming/crops/olive-oil/psa-olive-oil_es"
+			},
+			{
+				nombre: "FEGA · Private storage",
+				nota: "Activation history: olive oil only in 2019 (and 2011/12); the aid opened in January 2015 was for pork.",
+				url: "https://www.fega.gob.es/es/otras-ayudas-no-incluidas-pepac/almacenamiento/almacenamiento-privado"
+			},
+			{
+				nombre: "Junta de Andalucía · Final report of the 2018/19 campaign (Prices and Markets Observatory)",
+				nota: "Record 1.78 Mt harvest, campaign prices and the history of the private storage mechanism.",
+				url: "https://ws142.juntadeandalucia.es/agriculturaypesca/observatorio/servlet/FrontController?ec=default&action=DownloadS&table=12030&element=3084656&field=DOCUMENTO"
+			},
+			{
+				nombre: "AgroMerka · MAPA weekly series by campaign",
+				nota: "EVOO weekly averages, lows and highs, 2018/19–2026/27.",
+				url: "https://agromerka.com/observatorio/precio/virgen-extra-aove/campanas/"
+			},
+			{
+				nombre: "Olive Oil Times · The 2011/12 private storage",
+				nota: "Commission announcement (100,000 t, six months) and first round of 44,338 t.",
+				url: "https://www.oliveoiltimes.com/es/business/europe/eu-storage-aid-olive-oil-prices/24645"
+			},
+			{
+				nombre: "European Commission · Olive oil market observatory (11 Nov 2024)",
+				nota: "An institutional signal that sector volatility is treated as structural.",
+				url: "https://agriculture.ec.europa.eu/media/news/european-commission-launches-market-observatory-olive-oil-and-table-olives-sector-2024-11-11_es"
+			},
+			{
+				nombre: "Almaceite · Jaén campaigns above 500,000 t and prices (Mar 2025)",
+				nota: "The big-harvest collapses: historic lows below €4/kg.",
+				url: "https://revistaalmaceite.com/2025/03/17/cuando-las-campanas-en-jaen-superan-las-500-000-tn-como-en-la-actual-los-precios-caen-siempre-por-debajo-de-los-4-euros-kilo/"
 			}
 		],
 		updated: "21 December 2026",
