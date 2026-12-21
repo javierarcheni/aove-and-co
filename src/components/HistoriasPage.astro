@@ -37,6 +37,7 @@ const fisicaPath = pathFor('historiaFisica', lang)
 const fraudePath = pathFor('historiaFraude', lang)
 const marcasBlancasPath = pathFor('marcasBlancas', lang)
 const genealogiaPath = pathFor('historiaGenealogia', lang)
+const economiaPath = pathFor('historiaEconomia', lang)
 const encuentrosPath = pathFor('encuentros', lang)
 const contactoPath = pathFor('contacto', lang)
 const formatNumber = (value: number) =>
@@ -72,7 +73,8 @@ const contentItems = [
 	{ pageId: 'historiaFisica' as const, title: copy.fisicaTitle },
 	{ pageId: 'historiaFraude' as const, title: copy.fraudeTitle },
 	{ pageId: 'marcasBlancas' as const, title: copy.marcasTitle },
-	{ pageId: 'historiaGenealogia' as const, title: copy.genealogiaTitle }
+	{ pageId: 'historiaGenealogia' as const, title: copy.genealogiaTitle },
+	{ pageId: 'historiaEconomia' as const, title: copy.economiaTitle }
 ]
 const nombreCat = (id: string) => copy.categorias.find((c) => c.id === id)?.nombre ?? ''
 const tarjetasGuias = [
@@ -99,7 +101,8 @@ const tarjetasGuias = [
 	{ path: fisicaPath, cat: 'estandares', track: 'cta_historias_fisica', titulo: copy.fisicaTitle, texto: copy.fisicaText },
 	{ path: fraudePath, cat: 'herramientas', track: 'cta_historias_fraude', titulo: copy.fraudeTitle, texto: copy.fraudeText },
 	{ path: marcasBlancasPath, cat: 'herramientas', track: 'cta_historias_marcas', titulo: copy.marcasTitle, texto: copy.marcasText },
-	{ path: genealogiaPath, cat: 'historia', track: 'cta_historias_genealogia', titulo: copy.genealogiaTitle, texto: copy.genealogiaText }
+	{ path: genealogiaPath, cat: 'historia', track: 'cta_historias_genealogia', titulo: copy.genealogiaTitle, texto: copy.genealogiaText },
+	{ path: economiaPath, cat: 'mercado', track: 'cta_historias_economia', titulo: copy.economiaTitle, texto: copy.economiaText }
 ]
 const pillActiva =
 	'rounded-full border border-brand-400 bg-brand-400 px-4 py-1.5 text-xs font-bold text-ink-950 transition'

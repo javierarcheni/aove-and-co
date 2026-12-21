@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Navbar from '../../components/Navbar.astro'
+import Footer from '../../components/Footer.astro'
+import EconomiaPage from '../../components/EconomiaPage.astro'
+import { pathFor } from '../../i18n/config'
+import { economiaCopy } from '../../data/economia-copy'
+
+const lang = 'es'
+const copy = economiaCopy[lang]
+---
+
+<BaseLayout
+	title={copy.metaTitle}
+	description={copy.metaDescription}
+	ruta={pathFor('historiaEconomia', lang)}
+>
+	<Navbar />
+	<EconomiaPage lang={lang} />
+	<Footer />
+</BaseLayout>

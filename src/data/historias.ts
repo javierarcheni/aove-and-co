@@ -87,6 +87,8 @@ export const historiasHub: Record<
 		marcasText: string;
 		genealogiaTitle: string;
 		genealogiaText: string;
+		economiaTitle: string;
+		economiaText: string;
 		ctaTitle: string;
 		ctaText: string;
 		ctaContacto: string;
@@ -154,7 +156,8 @@ export const historiasHub: Record<
 			{ id: "estandares", nombre: "Estándares" },
 			{ id: "cata", nombre: "Cata y cocina" },
 			{ id: "salud", nombre: "Salud" },
-			{ id: "historia", nombre: "Historia" }
+			{ id: "historia", nombre: "Historia" },
+			{ id: "mercado", nombre: "Mercado" }
 		],
 		guidesTitle: "Para seguir aprendiendo",
 		guidesText:
@@ -182,7 +185,7 @@ export const historiasHub: Record<
 			"Humedad, grasa y rendimiento industrial: qué significa cada número y por qué el 22% del agricultor no es el 19,5% de la almazara.",
 		maridajeTitle: "Maridaje por variedad",
 		maridajeText:
-			"Delicado, medio o intenso: tres preguntas, afinidad o contraste y mini-cata en casa.",
+			"Delicado, medio o intenso: busca tu plato o responde tres preguntas y mira qué perfil le va, con el porqué.",
 		esmorzarTitle: "Esmorzar valenciano con AOVE",
 		esmorzarText:
 			"El ritual de media mañana desde el aceite: 6 bocatas clásicos y 3 propuestas nuevas.",
@@ -231,6 +234,9 @@ export const historiasHub: Record<
 		genealogiaTitle: "El árbol genealógico del olivo",
 		genealogiaText:
 			"Las cuatro variedades fundadoras del Mediterráneo —y la historia valenciana de la farga— según la genética.",
+		economiaTitle: "La economía del sector del aceite de oliva",
+		economiaText:
+			"Campaña 2026/27: precios en origen, balance de mercado, medidas regulatorias y escenarios, con fuentes oficiales contrastadas.",
 		ctaTitle: "¿Tienes un aceite o un proyecto?",
 		ctaText:
 			"Si haces AOVE, lo vendes o quieres colaborar, puedo ayudarte a darle visibilidad y abrir mercado.",
@@ -298,7 +304,8 @@ export const historiasHub: Record<
 			{ id: "estandares", nombre: "Standards" },
 			{ id: "cata", nombre: "Tasting & kitchen" },
 			{ id: "salud", nombre: "Health" },
-			{ id: "historia", nombre: "History" }
+			{ id: "historia", nombre: "History" },
+			{ id: "mercado", nombre: "Market" }
 		],
 		guidesTitle: "Keep learning",
 		guidesText:
@@ -326,7 +333,7 @@ export const historiasHub: Record<
 			"Moisture, fat and industrial yield: what each number means and why the farmer's 22% is not the mill's 19.5%.",
 		maridajeTitle: "Pairing by variety",
 		maridajeText:
-			"Delicate, medium or intense: three questions, affinity or contrast, and a mini-tasting at home.",
+			"Delicate, medium or intense: find your dish or answer three questions and see which profile suits it, and why.",
 		esmorzarTitle: "Valencian esmorzar with EVOO",
 		esmorzarText:
 			"The mid-morning ritual through oil: 6 classic bocadillos and 3 new ideas.",
@@ -375,6 +382,9 @@ export const historiasHub: Record<
 		genealogiaTitle: "The olive family tree",
 		genealogiaText:
 			"The Mediterranean's four founding varieties —and the Valencian story of farga— according to genetics.",
+		economiaTitle: "The olive oil sector economy",
+		economiaText:
+			"2026/27 campaign: origin prices, market balance, regulatory measures and scenarios, checked against official sources.",
 		ctaTitle: "Do you have an oil or a project?",
 		ctaText:
 			"If you make EVOO, sell it or want to collaborate, I can help you gain visibility and open markets.",

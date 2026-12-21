@@ -2,6 +2,13 @@
 import { pathFor, type Lang } from '../i18n/config'
 import { maridajeCopy } from '../data/maridaje-copy'
 import { platos, perfiles, perfilPorId, grupos } from '../data/maridaje-datos'
+import {
+	datosAsistente,
+	PREPS,
+	PRESENCIAS,
+	RATOS,
+	SABORES
+} from '../data/maridaje-asistente'
 
 type Props = { lang: Lang }
 const { lang } = Astro.props
@@ -12,7 +19,185 @@ const historiasPath = pathFor('historias', lang)
 const premiosPath = pathFor('premios', lang)
 const variedadesPath = pathFor('variedades', lang)
 const encuentrosPath = pathFor('encuentros', lang)
+const fritoPath = pathFor('historiaFrito', lang)
 const currentPath = pathFor('historiaMaridaje', lang)
+
+const asistente = datosAsistente(lang)
+const opciones = {
+	prep: PREPS.map((id) => ({
+		id,
+		...copy.asistente.questions.prep.options[id]
+	})),
+	sabor: SABORES.map((id) => ({
+		id,
+		...copy.asistente.questions.sabor.options[id]
+	})),
+	presencia: PRESENCIAS.map((id) => ({
+		id,
+		...copy.asistente.questions.presencia.options[id]
+	})),
+	rato: RATOS.map((id) => ({
+		id,
+		...copy.asistente.questions.rato.options[id]
+	}))
+}
+
+const asistenteData = `{
+	modo: 'buscar',
+	guiaIniciada: false,
+	q: '',
+	grupo: '',
+	visibles: 0,
+	paso: 1,
+	prep: '',
+	sabor: '',
+	presencia: '',
+	rato: '',
+	resultado: null,
+	anuncio: '',
+	perfiles: ${JSON.stringify(asistente.perfiles)},
+	resultados: ${JSON.stringify(asistente.resultados)},
+	escalera: ${JSON.stringify(asistente.escalera)},
+	motivos: ${JSON.stringify(asistente.motivos)},
+	titulos: ${JSON.stringify(asistente.titulos)},
+	etiquetas: ${JSON.stringify(asistente.etiquetas)},
+	accionEjemplo: ${JSON.stringify(copy.asistente.result.exampleAction)},
+	normaliza(value) {
+		return (value || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/\\s+/g, ' ').trim();
+	},
+	coincide(el) {
+		const d = el.dataset;
+		if (this.grupo && d.grupo !== this.grupo) return false;
+		const q = this.normaliza(this.q);
+		if (q) {
+			const hay = this.normaliza(d.search || '');
+			if (!q.split(/\\s+/).filter(Boolean).every((term) => hay.includes(term))) return false;
+		}
+		return true;
+	},
+	limpia() { this.q = ''; this.grupo = ''; },
+	tituloPaso(n) {
+		if (n === 1) return this.titulos.prep;
+		if (n === 2) return this.titulos.sabor;
+		return this.prep === 'fritura' ? this.titulos.rato : this.titulos.presencia;
+	},
+	abrirGuia() {
+		this.modo = 'guiar';
+		if (!this.guiaIniciada) {
+			this.guiaIniciada = true;
+			window.aovTrack && window.aovTrack('asistente_inicio', { lang: '${lang}' });
+		}
+	},
+	irAPaso(n) {
+		this.paso = n;
+		this.anuncio = this.tituloPaso(n);
+		this.enfocarPaso();
+	},
+	enfocarPaso() {
+		this.$nextTick(() => {
+			const ref = this.paso === 3 && this.prep === 'fritura' ? 'paso3frito' : 'paso' + this.paso;
+			const cont = this.$refs[ref];
+			cont?.querySelector('button')?.focus({ preventScroll: true });
+		});
+	},
+	elegirPrep(v) {
+		this.prep = v;
+		this.sabor = '';
+		this.presencia = '';
+		this.rato = '';
+		this.resultado = null;
+		window.aovTrack && window.aovTrack('asistente_paso', { lang: '${lang}', paso: 1, prep: v });
+		this.irAPaso(2);
+	},
+	elegirSabor(v) {
+		this.sabor = v;
+		this.presencia = '';
+		this.rato = '';
+		this.resultado = null;
+		window.aovTrack && window.aovTrack('asistente_paso', { lang: '${lang}', paso: 2, sabor: v });
+		this.irAPaso(3);
+	},
+	elegirPresencia(v) {
+		this.presencia = v;
+		window.aovTrack && window.aovTrack('asistente_paso', { lang: '${lang}', paso: 3, presencia: v });
+		this.calcular();
+	},
+	elegirRato(v) {
+		this.rato = v;
+		window.aovTrack && window.aovTrack('asistente_paso', { lang: '${lang}', paso: 3, rato: v });
+		this.calcular();
+	},
+	atras() {
+		if (this.paso <= 1) return;
+		this.paso -= 1;
+		this.resultado = null;
+		this.anuncio = this.tituloPaso(this.paso);
+		this.enfocarPaso();
+	},
+	reiniciar() {
+		this.paso = 1;
+		this.prep = '';
+		this.sabor = '';
+		this.presencia = '';
+		this.rato = '';
+		this.resultado = null;
+		this.anuncio = '';
+		this.enfocarPaso();
+	},
+	vistaPerfil(id) {
+		const p = this.perfiles[id];
+		return {
+			perfil: id,
+			nombre: p.nombre,
+			banda: p.banda,
+			nota: p.nota,
+			aromas: p.aromas,
+			variedades: p.variedades,
+			niveles: p.niveles,
+			ejemplos: p.ejemplos
+		};
+	},
+	calcular() {
+		const key = this.prep === 'fritura'
+			? 'fritura|' + this.sabor + '|' + this.rato
+			: this.prep + '|' + this.sabor + '|' + this.presencia;
+		const regla = this.resultados[key];
+		if (!regla) return;
+		const i = this.escalera.indexOf(regla.perfil);
+		this.resultado = {
+			...this.vistaPerfil(regla.perfil),
+			motivo: this.motivos.prep[this.prep] + ' ' + this.motivos.sabor[this.sabor],
+			alternativas: regla.alternativas.map((id) => ({
+				perfil: id,
+				nombre: this.perfiles[id].nombre,
+				direccion: this.escalera.indexOf(id) < i ? 'suave' : 'intenso'
+			})),
+			acabado: regla.acabado ? this.vistaPerfil(regla.acabado) : null,
+			frito: this.prep === 'fritura'
+		};
+		this.anuncio = '';
+		window.aovTrack && window.aovTrack('asistente_resultado', {
+			lang: '${lang}',
+			prep: this.prep,
+			sabor: this.sabor,
+			perfil: regla.perfil
+		});
+		this.$nextTick(() => {
+			setTimeout(() => {
+				document.getElementById('asistente-resultado')?.focus({ preventScroll: true });
+			}, 0);
+		});
+	},
+	verPlato(nombre) {
+		this.modo = 'buscar';
+		this.q = nombre;
+		this.grupo = '';
+		this.$nextTick(() => {
+			document.getElementById('que-aceite')?.scrollIntoView({ block: 'start' });
+			document.getElementById('maridaje-q')?.focus({ preventScroll: true });
+		});
+	}
+}`
 
 const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB', {
 	day: 'numeric',
@@ -172,35 +357,44 @@ const jsonLd = {
 		</div>
 	</section>
 
-	<section class="border-t border-white/10">
+	<section id="que-aceite" class="scroll-mt-4 border-t border-white/10">
 		<div
 			class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20"
-			x-data="{
-				q: '',
-				grupo: '',
-				visibles: 0,
-				normaliza(value) {
-					return (value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
-				},
-				coincide(el) {
-					const d = el.dataset;
-					if (this.grupo && d.grupo !== this.grupo) return false;
-					const q = this.normaliza(this.q);
-					if (q) {
-						const hay = this.normaliza(d.search || '');
-						if (!q.split(/\s+/).filter(Boolean).every((term) => hay.includes(term))) return false;
-					}
-					return true;
-				},
-				limpia() { this.q = ''; this.grupo = ''; }
-			}"
+			x-data={asistenteData}
 			x-effect="visibles = [...$root.querySelectorAll('[data-plato]')].filter((el) => coincide(el)).length"
 		>
 			<p class="kicker">{copy.buscador.eyebrow}</p>
 			<h2 class="font-display mt-3 max-w-3xl text-3xl font-bold text-balance sm:text-4xl">{copy.buscador.title}</h2>
 			<p class="mt-4 max-w-2xl leading-relaxed text-cream-300">{copy.buscador.intro}</p>
 
-			<div class="mt-8 grid gap-4 sm:grid-cols-[1fr_240px] sm:items-end">
+			<div
+				class="mt-8 inline-flex max-w-full flex-wrap gap-1 rounded-full border border-white/10 bg-ink-950 p-1"
+				role="group"
+				aria-label={copy.asistente.modeLabel}
+			>
+				<button
+					type="button"
+					@click="modo = 'buscar'"
+					:aria-pressed="modo === 'buscar'"
+					:class="modo === 'buscar' ? 'bg-brand-400 text-ink-950' : 'text-cream-300 hover:text-brand-300'"
+					class="rounded-full px-4 py-2 text-xs font-bold transition"
+				>
+					{copy.asistente.tabs.buscar}
+				</button>
+				<button
+					type="button"
+					@click="abrirGuia()"
+					:aria-pressed="modo === 'guiar'"
+					:class="modo === 'guiar' ? 'bg-brand-400 text-ink-950' : 'text-cream-300 hover:text-brand-300'"
+					class="rounded-full px-4 py-2 text-xs font-bold transition"
+				>
+					{copy.asistente.tabs.guiar}
+				</button>
+			</div>
+
+			<div class="mt-6 rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-8">
+				<div x-show="modo === 'buscar'">
+					<div class="grid gap-4 sm:grid-cols-[1fr_240px] sm:items-end">
 				<div>
 					<label for="maridaje-q" class="text-xs font-bold tracking-wider text-cream-300 uppercase">
 						{copy.buscador.searchLabel}
@@ -276,11 +470,227 @@ const jsonLd = {
 			<p x-show="visibles === 0" x-cloak class="mt-6 text-sm leading-relaxed text-cream-300">
 				{copy.buscador.noResults}
 			</p>
-			<p class="mt-6 max-w-3xl text-sm leading-relaxed text-cream-500">{copy.buscador.note}</p>
+					<p class="mt-6 max-w-3xl text-sm leading-relaxed text-cream-500">{copy.buscador.note}</p>
+				</div>
 
-			<h3 class="font-display mt-14 text-2xl font-bold text-balance">{copy.buscador.profilesTitle}</h3>
-			<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.buscador.profilesIntro}</p>
-			<div class="mt-6 divide-y divide-white/10 border-y border-white/10">
+				<div x-show="modo === 'guiar'" x-cloak>
+					<p class="sr-only" aria-live="polite" x-text="anuncio"></p>
+
+					<template x-if="!resultado">
+						<div>
+							<div class="flex flex-wrap items-center justify-between gap-3">
+								<p class="text-xs font-bold tracking-wider text-cream-500 uppercase">
+									{copy.asistente.stepLabel} <span x-text="paso"></span> {copy.asistente.stepOf}
+								</p>
+								<button
+									type="button"
+									x-show="paso > 1"
+									@click="atras()"
+									class="text-xs font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+								>
+									{copy.asistente.back}
+								</button>
+							</div>
+							<div class="mt-3 flex gap-1.5" aria-hidden="true">
+								<span class="h-1 flex-1 rounded-full transition-colors" :class="paso >= 1 ? 'bg-brand-400' : 'bg-white/10'"></span>
+								<span class="h-1 flex-1 rounded-full transition-colors" :class="paso >= 2 ? 'bg-brand-400' : 'bg-white/10'"></span>
+								<span class="h-1 flex-1 rounded-full transition-colors" :class="paso >= 3 ? 'bg-brand-400' : 'bg-white/10'"></span>
+							</div>
+
+							<div x-show="paso === 1" x-ref="paso1">
+								<h3 class="font-display mt-6 text-2xl font-bold text-balance">{copy.asistente.questions.prep.title}</h3>
+								<div class="mt-5 grid gap-3 sm:grid-cols-2">
+									{opciones.prep.map((o) => (
+										<button
+											type="button"
+											@click={`elegirPrep('${o.id}')`}
+											:aria-pressed={`prep === '${o.id}' ? 'true' : 'false'`}
+											:class={`prep === '${o.id}' ? 'border-brand-400 bg-brand-400/10' : 'border-white/15 hover:border-brand-400/60'`}
+											class="rounded-2xl border bg-ink-950/40 px-4 py-3 text-left transition"
+										>
+											<span class="font-display block text-base font-bold text-cream-50">{o.title}</span>
+											<span class="mt-0.5 block text-sm text-cream-500">{o.hint}</span>
+										</button>
+									))}
+								</div>
+							</div>
+
+							<div x-show="paso === 2" x-ref="paso2">
+								<h3 class="font-display mt-6 text-2xl font-bold text-balance">{copy.asistente.questions.sabor.title}</h3>
+								<div class="mt-5 grid gap-3 sm:grid-cols-2">
+									{opciones.sabor.map((o) => (
+										<button
+											type="button"
+											@click={`elegirSabor('${o.id}')`}
+											:aria-pressed={`sabor === '${o.id}' ? 'true' : 'false'`}
+											:class={`sabor === '${o.id}' ? 'border-brand-400 bg-brand-400/10' : 'border-white/15 hover:border-brand-400/60'`}
+											class="rounded-2xl border bg-ink-950/40 px-4 py-3 text-left transition"
+										>
+											<span class="font-display block text-base font-bold text-cream-50">{o.title}</span>
+											<span class="mt-0.5 block text-sm text-cream-500">{o.hint}</span>
+										</button>
+									))}
+								</div>
+							</div>
+
+							<div x-show="paso === 3 && prep !== 'fritura'" x-ref="paso3">
+								<h3 class="font-display mt-6 text-2xl font-bold text-balance">{copy.asistente.questions.presencia.title}</h3>
+								<div class="mt-5 grid gap-3 sm:grid-cols-3">
+									{opciones.presencia.map((o) => (
+										<button
+											type="button"
+											@click={`elegirPresencia('${o.id}')`}
+											:aria-pressed={`presencia === '${o.id}' ? 'true' : 'false'`}
+											:class={`presencia === '${o.id}' ? 'border-brand-400 bg-brand-400/10' : 'border-white/15 hover:border-brand-400/60'`}
+											class="rounded-2xl border bg-ink-950/40 px-4 py-3 text-left transition"
+										>
+											<span class="font-display block text-base font-bold text-cream-50">{o.title}</span>
+											<span class="mt-0.5 block text-sm text-cream-500">{o.hint}</span>
+										</button>
+									))}
+								</div>
+							</div>
+
+							<div x-show="paso === 3 && prep === 'fritura'" x-ref="paso3frito">
+								<h3 class="font-display mt-6 text-2xl font-bold text-balance">{copy.asistente.questions.rato.title}</h3>
+								<div class="mt-5 grid gap-3 sm:grid-cols-2">
+									{opciones.rato.map((o) => (
+										<button
+											type="button"
+											@click={`elegirRato('${o.id}')`}
+											:aria-pressed={`rato === '${o.id}' ? 'true' : 'false'`}
+											:class={`rato === '${o.id}' ? 'border-brand-400 bg-brand-400/10' : 'border-white/15 hover:border-brand-400/60'`}
+											class="rounded-2xl border bg-ink-950/40 px-4 py-3 text-left transition"
+										>
+											<span class="font-display block text-base font-bold text-cream-50">{o.title}</span>
+											<span class="mt-0.5 block text-sm text-cream-500">{o.hint}</span>
+										</button>
+									))}
+								</div>
+							</div>
+						</div>
+					</template>
+
+					<template x-if="resultado">
+						<div aria-live="polite">
+							<div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+								<h3 id="asistente-resultado" class="font-display text-2xl font-bold text-balance outline-none sm:text-3xl" tabindex="-1">
+									<span x-show="!(resultado.frito && resultado.acabado)">{copy.asistente.result.heading}:</span>
+									<span x-show="resultado.frito && resultado.acabado">{copy.asistente.result.fryHeading}:</span>{' '}
+									<span class="text-brand-300" x-text="resultado.nombre"></span>
+								</h3>
+								<span
+									class="rounded-full border border-brand-400/40 px-3 py-1 text-xs font-bold text-brand-300"
+									x-text="resultado.banda"
+								></span>
+							</div>
+
+							<p class="mt-3 max-w-3xl text-sm leading-relaxed text-cream-500">
+								<span class="font-bold text-cream-300">{copy.asistente.result.why}:</span>{' '}
+								<span x-text="resultado.motivo"></span>
+							</p>
+
+							<div class="mt-6 grid gap-x-10 gap-y-4 md:grid-cols-2">
+								<div>
+									<p class="leading-relaxed text-cream-100" x-text="resultado.nota"></p>
+									<p class="mt-2 text-sm leading-relaxed text-cream-500">
+										<span class="font-bold text-cream-300">{copy.asistente.result.how}:</span>{' '}
+										{copy.buscador.frutado}: <span x-text="resultado.niveles.frutado"></span>{' · '}
+										{copy.buscador.amargo}: <span x-text="resultado.niveles.amargo"></span>{' · '}
+										{copy.buscador.picante}: <span x-text="resultado.niveles.picante"></span>
+									</p>
+								</div>
+								<div class="space-y-2 text-sm leading-relaxed">
+									<p class="text-cream-300">
+										<span class="font-bold text-cream-100">{copy.buscador.aromas}:</span>{' '}
+										<span x-text="resultado.aromas"></span>
+									</p>
+									<p class="text-cream-300">
+										<span class="font-bold text-cream-100">{copy.buscador.typicalVar}:</span>{' '}
+										<span x-text="resultado.variedades"></span>
+									</p>
+								</div>
+							</div>
+
+							<template x-if="resultado.acabado">
+								<div class="mt-6 border-t border-white/10 pt-5">
+									<p class="text-xs font-bold tracking-wider text-cream-500 uppercase">{copy.asistente.result.fryFinish}</p>
+									<p class="font-display mt-2 text-xl font-bold text-brand-300" x-text="resultado.acabado.nombre"></p>
+									<p class="mt-1 text-sm leading-relaxed text-cream-300">
+										{copy.buscador.aromas}: <span x-text="resultado.acabado.aromas"></span>
+									</p>
+									<p class="mt-1 text-sm leading-relaxed text-cream-300">
+										{copy.buscador.typicalVar}: <span x-text="resultado.acabado.variedades"></span>
+									</p>
+								</div>
+							</template>
+
+							<div
+								class="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm text-cream-500"
+								x-show="resultado.alternativas.length > 0"
+							>
+								<span class="font-bold text-cream-300">{copy.asistente.result.also}:</span>
+								<template x-for="alt in resultado.alternativas" :key="alt.perfil">
+									<span>
+										<span class="font-bold text-cream-100" x-text="alt.nombre"></span>{' '}
+										(<span x-text="alt.direccion === 'suave' ? etiquetas.suave : etiquetas.intenso"></span>)
+									</span>
+								</template>
+							</div>
+
+							<p class="mt-4 text-sm leading-relaxed text-cream-500" x-show="resultado.frito">
+								{copy.asistente.result.fryNote}{' '}
+								<a
+									href={fritoPath}
+									data-track="cta_maridaje_asistente_frito"
+									class="font-bold text-brand-300 underline decoration-brand-400/60 underline-offset-4 hover:text-brand-400"
+								>
+									{copy.asistente.result.fryLink} →
+								</a>
+							</p>
+
+							<div class="mt-5">
+								<p class="text-xs font-bold tracking-wider text-cream-500 uppercase">{copy.asistente.result.examples}</p>
+								<div class="mt-2 flex flex-wrap gap-x-4 gap-y-1.5">
+									<template x-for="nombre in resultado.ejemplos" :key="nombre">
+										<button
+											type="button"
+											@click="verPlato(nombre)"
+											:aria-label="accionEjemplo + ': ' + nombre"
+											class="text-left text-sm font-bold text-brand-300 underline decoration-brand-400/50 underline-offset-4 hover:text-brand-400"
+											x-text="nombre"
+										></button>
+									</template>
+								</div>
+							</div>
+
+							<p class="mt-6 max-w-3xl text-sm leading-relaxed text-cream-500">{copy.asistente.result.note}</p>
+
+							<div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+								<button
+									type="button"
+									@click="reiniciar()"
+									class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+								>
+									{copy.asistente.restart}
+								</button>
+								<a
+									href="#perfiles"
+									data-track="cta_maridaje_asistente_perfiles"
+									class="text-sm font-bold text-cream-300 transition hover:text-brand-300"
+								>
+									{copy.asistente.result.profilesLink}
+								</a>
+							</div>
+						</div>
+					</template>
+				</div>
+			</div>
+
+			<div id="perfiles" class="mt-16 scroll-mt-24">
+				<h3 class="font-display text-2xl font-bold text-balance">{copy.buscador.profilesTitle}</h3>
+				<p class="mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.buscador.profilesIntro}</p>
+				<div class="mt-6 divide-y divide-white/10 border-y border-white/10">
 				{perfiles.map((perfil) => (
 					<div class="grid gap-2 py-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] sm:gap-8">
 						<div>
@@ -301,9 +711,10 @@ const jsonLd = {
 					</div>
 				))}
 			</div>
-			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
-				{copy.buscador.callout}
-			</p>
+				<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+					{copy.buscador.callout}
+				</p>
+			</div>
 		</div>
 	</section>
 

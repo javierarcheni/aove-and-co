@@ -32,9 +32,11 @@ interface Props {
 	tickStep?: number
 	/** Máximo del eje; por defecto, el siguiente múltiplo de `tickStep` tras el mayor valor. */
 	axisMax?: number
+	/** Etiqueta de la primera columna de la tabla accesible (por defecto, Variedad/Variety). */
+	rowLabel?: string
 }
 
-const { lang, title, unit, rows, highlightLabel, otherLabel, source, id = 'grafico-barras', labelW = 152, tickStep = 25, axisMax: axisMaxProp } = Astro.props
+const { lang, title, unit, rows, highlightLabel, otherLabel, source, id = 'grafico-barras', labelW = 152, tickStep = 25, axisMax: axisMaxProp, rowLabel } = Astro.props
 
 const width = 720
 const chartX = labelW
@@ -149,7 +151,7 @@ const summary = rows.map((row) => `${row.nombre}: ${valueText(row)}`).join('; ')
 		<caption>{title}</caption>
 		<thead>
 			<tr>
-				<th scope="col">{lang === 'es' ? 'Variedad' : 'Variety'}</th>
+				<th scope="col">{rowLabel ?? (lang === 'es' ? 'Variedad' : 'Variety')}</th>
 				<th scope="col">{unit}</th>
 			</tr>
 		</thead>

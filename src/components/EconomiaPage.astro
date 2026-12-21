@@ -1,0 +1,432 @@
+---
+import { pathFor, type Lang } from '../i18n/config'
+import { economiaCopy } from '../data/economia-copy'
+import GraficoBarras from './GraficoBarras.astro'
+
+type Props = { lang: Lang }
+const { lang } = Astro.props
+const copy = economiaCopy[lang]
+
+const homePath = pathFor('home', lang)
+const historiasPath = pathFor('historias', lang)
+const preciosPath = pathFor('historiaPrecio', lang)
+const mundoPath = pathFor('historiaMundo', lang)
+const encuentrosPath = pathFor('encuentros', lang)
+const currentPath = pathFor('historiaEconomia', lang)
+
+const precioValores = [3.1, 3.18, 3.26, 3.15, 2.99, 2.86, 2.59]
+const filasPrecio = copy.graficos.precio.filas.map((fila, index) => ({
+	nombre: fila.nombre,
+	valor: precioValores[index],
+	valorLabel: fila.valorLabel,
+	destacado: index === precioValores.length - 1
+}))
+const internacionalValores = [2.65, 4.31, 3.2, 3.07, 3.33]
+const filasInternacional = copy.graficos.internacional.filas.map((fila, index) => ({
+	nombre: fila.nombre,
+	valor: internacionalValores[index],
+	valorLabel: fila.valorLabel,
+	destacado: index === 0
+}))
+const produccionValores = [666, 855.6, 1421.1, 1305.8, 1602.6]
+const filasProduccion = copy.graficos.produccion.filas.map((fila, index) => ({
+	nombre: fila.nombre,
+	valor: produccionValores[index],
+	valorLabel: fila.valorLabel,
+	destacado: index === produccionValores.length - 1
+}))
+
+const dateFormatter = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-GB', {
+	day: 'numeric',
+	month: 'long',
+	year: 'numeric'
+})
+const updated = dateFormatter.format(new Date('2026-12-21T00:00:00'))
+
+const site = Astro.site?.origin ?? 'https://aoveyco.com'
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Article',
+			headline: `${copy.h1Lead} ${copy.h1Highlight}`,
+			description: copy.metaDescription,
+			inLanguage: lang,
+			datePublished: '2026-12-21',
+			dateModified: '2026-12-21',
+			image: 'https://aoveyco.com/og-aove-co.jpg',
+			author: { '@type': 'Person', name: 'Javier Archeni' },
+			publisher: {
+				'@type': 'Organization',
+				name: 'AOVE & Co',
+				url: 'https://aoveyco.com',
+				logo: 'https://aoveyco.com/apple-touch-icon.png'
+			},
+			mainEntityOfPage: `${site}${currentPath}`
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: copy.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.q,
+				acceptedAnswer: { '@type': 'Answer', text: item.a }
+			}))
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: copy.breadcrumbHome, item: `${site}${homePath}` },
+				{ '@type': 'ListItem', position: 2, name: copy.breadcrumbHistorias, item: `${site}${historiasPath}` },
+				{ '@type': 'ListItem', position: 3, name: copy.breadcrumbCurrent, item: `${site}${currentPath}` }
+			]
+		}
+	]
+}
+---
+
+<main>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+	<section class="relative overflow-hidden">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<nav
+				aria-label="Breadcrumb"
+				class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase"
+			>
+				<a href={homePath} class="hover:text-brand-300">{copy.breadcrumbHome}</a>
+				<span aria-hidden="true">/</span>
+				<a href={historiasPath} class="hover:text-brand-300">{copy.breadcrumbHistorias}</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-cream-300">{copy.breadcrumbCurrent}</span>
+			</nav>
+			<p class="kicker mt-8">
+				{copy.badge}
+			</p>
+			<h1
+				class="font-display mt-4 max-w-4xl text-4xl leading-[1.06] font-bold text-balance sm:text-5xl lg:text-6xl"
+			>
+				{copy.h1Lead}{' '}
+				<span class="text-brand-400">{copy.h1Highlight}</span>
+			</h1>
+			<p class="mt-6 max-w-3xl text-lg leading-relaxed text-cream-100">
+				{copy.lead}
+			</p>
+			<p class="mt-4 max-w-3xl text-[11px] leading-relaxed text-cream-500">
+				{copy.heroNote}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-3xl space-y-6 px-4 py-14 text-lg leading-relaxed text-cream-100 sm:px-6 md:py-20">
+			{copy.intro.map((paragraph) => <p>{paragraph}</p>)}
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.cifras.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.cifras.title}</h2>
+			<div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+				{copy.cifras.items.map((cifra) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6">
+						<p class="font-display text-4xl font-bold text-brand-300">{cifra.valor}</p>
+						<p class="mt-2 text-[11px] font-bold tracking-widest text-cream-500 uppercase">{cifra.etiqueta}</p>
+						<p class="mt-3 text-sm leading-relaxed text-cream-300">{cifra.nota}</p>
+						<a
+							href={cifra.url}
+							target="_blank"
+							rel="noopener"
+							class="mt-3 inline-block text-xs font-bold text-brand-300 underline decoration-brand-400/50 underline-offset-4 hover:text-brand-400"
+						>
+							{cifra.fuente}
+						</a>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.cifras.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.contexto.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.contexto.title}</h2>
+			<div class="mt-6 max-w-3xl space-y-5 leading-relaxed text-cream-300">
+				<p>{copy.contexto.p1}</p>
+				<p>{copy.contexto.p2}</p>
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.contexto.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.precios.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.precios.title}</h2>
+			<div class="mt-6 max-w-3xl space-y-5 leading-relaxed text-cream-300">
+				<p>{copy.precios.p1}</p>
+				<p>{copy.precios.p2}</p>
+			</div>
+
+			<GraficoBarras
+				lang={lang}
+				id="economia-precio-semanal"
+				title={copy.graficos.precio.title}
+				unit={copy.graficos.precio.unit}
+				rows={filasPrecio}
+				highlightLabel={copy.graficos.precio.highlightLabel}
+				otherLabel={copy.graficos.precio.otherLabel}
+				source={copy.graficos.precio.source}
+				labelW={160}
+				tickStep={0.5}
+				rowLabel={lang === 'es' ? 'Semana' : 'Week'}
+			/>
+
+			<div class="mt-10 overflow-x-auto">
+				<table class="w-full min-w-[640px] border-collapse text-left text-sm">
+					<thead>
+						<tr class="border-b border-white/10 text-[11px] font-bold tracking-widest text-cream-500 uppercase">
+							<th class="py-3 pr-4 font-bold">{copy.precios.tablaHead.categoria}</th>
+							<th class="py-3 pr-4 font-bold">{copy.precios.tablaHead.precio}</th>
+							<th class="py-3 pr-4 font-bold">{copy.precios.tablaHead.haceMes}</th>
+							<th class="py-3 font-bold">{copy.precios.tablaHead.interanual}</th>
+						</tr>
+					</thead>
+					<tbody class="divide-y divide-white/10">
+						{copy.precios.tabla.map((fila) => (
+							<tr class:list={['align-top', fila.destacada ? 'bg-ink-800/60' : '']}>
+								<th scope="row" class="py-4 pr-4">
+									<span class:list={['font-display font-bold', fila.destacada ? 'text-brand-300' : 'text-cream-50']}>
+										{fila.categoria}
+									</span>
+								</th>
+								<td class="py-4 pr-4 font-bold text-cream-100">{fila.precio}</td>
+								<td class="py-4 pr-4 text-cream-300">{fila.haceMes}</td>
+								<td class="py-4 text-cream-300">{fila.interanual}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+			<p class="mt-4 max-w-3xl text-sm leading-relaxed text-cream-500">{copy.precios.tablaNota}</p>
+
+			<h3 class="font-display mt-14 max-w-3xl text-2xl font-bold text-balance">{copy.precios.internacionalTitle}</h3>
+			<p class="mt-4 max-w-3xl leading-relaxed text-cream-300">{copy.precios.internacionalP1}</p>
+			<div class="mt-8 divide-y divide-white/10 border-y border-white/10">
+				{copy.precios.internacional.map((dato) => (
+					<div class="grid gap-2 py-5 sm:grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)_minmax(0,1.5fr)] sm:gap-6">
+						<h4 class="font-display text-base font-bold text-cream-50">{dato.origen}</h4>
+						<p class="font-bold text-brand-300">{dato.dato}</p>
+						<p class="text-sm leading-relaxed text-cream-300">{dato.nota}</p>
+					</div>
+				))}
+			</div>
+
+			<GraficoBarras
+				lang={lang}
+				id="economia-precio-internacional"
+				title={copy.graficos.internacional.title}
+				unit={copy.graficos.internacional.unit}
+				rows={filasInternacional}
+				highlightLabel={copy.graficos.internacional.highlightLabel}
+				otherLabel={copy.graficos.internacional.otherLabel}
+				source={copy.graficos.internacional.source}
+				labelW={110}
+				tickStep={0.5}
+				rowLabel={lang === 'es' ? 'Origen' : 'Origin'}
+			/>
+
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.precios.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.balance.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.balance.title}</h2>
+			<div class="mt-6 max-w-3xl space-y-5 leading-relaxed text-cream-300">
+				<p>{copy.balance.p1}</p>
+				<p>{copy.balance.p2}</p>
+			</div>
+			<div class="mt-10 divide-y divide-white/10 border-y border-white/10">
+				{copy.balance.items.map((item) => (
+					<div class="grid gap-2 py-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)_minmax(0,1.5fr)] sm:gap-6">
+						<h3 class="font-display text-base font-bold text-cream-50">{item.etiqueta}</h3>
+						<p class="font-display text-lg font-bold text-brand-300">{item.valor}</p>
+						<p class="text-sm leading-relaxed text-cream-300">{item.nota}</p>
+					</div>
+				))}
+			</div>
+
+			<GraficoBarras
+				lang={lang}
+				id="economia-produccion-campanas"
+				title={copy.graficos.produccion.title}
+				unit={copy.graficos.produccion.unit}
+				rows={filasProduccion}
+				highlightLabel={copy.graficos.produccion.highlightLabel}
+				otherLabel={copy.graficos.produccion.otherLabel}
+				source={copy.graficos.produccion.source}
+				tickStep={200}
+				rowLabel={lang === 'es' ? 'Campaña' : 'Campaign'}
+			/>
+
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.balance.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.problemas.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.problemas.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.problemas.intro}</p>
+			<div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+				{copy.problemas.items.map((item) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-7">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.titulo}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.texto}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.problemas.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.medidas.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.medidas.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.medidas.intro}</p>
+			<div class="mt-10 divide-y divide-white/10 border-y border-white/10">
+				{copy.medidas.items.map((item) => (
+					<div class="grid gap-2 py-6 sm:grid-cols-[minmax(0,0.9fr)_minmax(0,1.5fr)] sm:gap-8">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.titulo}</h3>
+						<p class="leading-relaxed text-cream-300">{item.texto}</p>
+					</div>
+				))}
+			</div>
+
+			<h3 class="font-display mt-14 max-w-3xl text-2xl font-bold text-balance">{copy.medidas.posicionesTitle}</h3>
+			<div class="mt-6 divide-y divide-white/10 border-y border-white/10">
+				{copy.medidas.posiciones.map((posicion) => (
+					<div class="grid gap-2 py-5 sm:grid-cols-[minmax(0,0.6fr)_minmax(0,1.8fr)] sm:gap-8">
+						<h4 class="font-display text-base font-bold text-brand-300">{posicion.org}</h4>
+						<p class="text-sm leading-relaxed text-cream-300">{posicion.texto}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.medidas.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.escenarios.eyebrow}</p>
+			<h2 class="font-display mt-3 max-w-3xl text-3xl leading-tight font-bold text-balance sm:text-4xl">{copy.escenarios.title}</h2>
+			<p class="mt-5 max-w-2xl leading-relaxed text-cream-300">{copy.escenarios.intro}</p>
+			<div class="mt-10 grid gap-5 md:grid-cols-2">
+				{copy.escenarios.items.map((item) => (
+					<div class="rounded-3xl border border-white/10 bg-ink-800 p-6 sm:p-7">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.titulo}</h3>
+						<p class="mt-2 text-sm leading-relaxed text-cream-300">{item.texto}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-10 max-w-3xl border-l-2 border-brand-400 pl-5 font-display text-xl font-bold text-balance text-cream-100">
+				{copy.escenarios.callout}
+			</p>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.faqTitle}</h2>
+			<div class="mt-4 divide-y divide-white/10">
+				{copy.faq.map((item) => (
+					<div class="py-7">
+						<h3 class="font-display text-lg font-bold text-cream-50">{item.q}</h3>
+						<p class="mt-2 max-w-2xl leading-relaxed text-cream-300">{item.a}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 text-center sm:px-6 md:py-20">
+			<h2 class="font-display text-2xl font-bold sm:text-3xl">{copy.ctaTitle}</h2>
+			<p class="mx-auto mt-3 max-w-2xl leading-relaxed text-cream-300">{copy.ctaText}</p>
+			<div class="mt-6 flex flex-wrap justify-center gap-3">
+				<a
+					href={preciosPath}
+					data-track="cta_economia_precios"
+					class="rounded-full bg-brand-400 px-5 py-2.5 text-sm font-bold text-ink-950 transition hover:bg-brand-300"
+				>
+					{copy.ctaPrecios} →
+				</a>
+				<a
+					href={mundoPath}
+					data-track="cta_economia_mundo"
+					class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-bold text-cream-300 transition hover:border-brand-400 hover:text-brand-300"
+				>
+					{copy.ctaMundo}
+				</a>
+				<a
+					href={encuentrosPath}
+					data-track="cta_economia_encuentros"
+					class="rounded-full border border-brand-400/40 px-5 py-2.5 text-sm font-bold text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
+				>
+					{copy.ctaEncuentros}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-t border-white/10">
+		<div class="mx-auto max-w-4xl px-4 py-14 sm:px-6 md:py-20">
+			<p class="kicker">{copy.methodEyebrow}</p>
+			<h2 class="font-display mt-2 text-2xl font-bold sm:text-3xl">{copy.methodTitle}</h2>
+			<ol class="mt-5 space-y-3">
+				{copy.methodItems.map((paragraph, index) => (
+					<li class="flex gap-3 text-sm leading-relaxed text-cream-300">
+						<span class="font-display shrink-0 text-brand-400">{String(index + 1).padStart(2, '0')}</span>
+						<span>{paragraph}</span>
+					</li>
+				))}
+			</ol>
+
+			<h3 class="font-display mt-10 text-xl font-bold">{copy.sourcesTitle}</h3>
+			<p class="mt-3 max-w-2xl text-sm leading-relaxed text-cream-500">{copy.sourcesNote}</p>
+			<div class="mt-6 divide-y divide-white/10 border-y border-white/10">
+				{copy.fuentes.map((fuente) => (
+					<div class="grid gap-1 py-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] sm:gap-6">
+						<a
+							href={fuente.url}
+							target="_blank"
+							rel="noopener"
+							class="text-sm font-bold text-brand-300 underline decoration-brand-400/50 underline-offset-4 hover:text-brand-400"
+						>
+							{fuente.nombre}
+						</a>
+						<p class="text-sm leading-relaxed text-cream-300">{fuente.nota}</p>
+					</div>
+				))}
+			</div>
+			<p class="mt-6 text-xs text-cream-500">{copy.updated}: {updated}</p>
+		</div>
+	</section>
+</main>

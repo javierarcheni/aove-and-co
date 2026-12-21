@@ -1,4 +1,10 @@
 import type { Lang } from "../i18n/config";
+import type {
+	PresenciaId,
+	PrepId,
+	RatoId,
+	SaborId
+} from "./maridaje-asistente";
 
 export interface MaridajeCopy {
 	metaTitle: string;
@@ -63,6 +69,53 @@ export interface MaridajeCopy {
 		aromas: string;
 		callout: string;
 	};
+	asistente: {
+		modeLabel: string;
+		tabs: { buscar: string; guiar: string };
+		stepLabel: string;
+		stepOf: string;
+		back: string;
+		restart: string;
+		bandas: Record<"delicado" | "medio" | "intenso", string>;
+		questions: {
+			prep: {
+				title: string;
+				options: Record<PrepId, { title: string; hint: string }>;
+			};
+			sabor: {
+				title: string;
+				options: Record<SaborId, { title: string; hint: string }>;
+			};
+			presencia: {
+				title: string;
+				options: Record<PresenciaId, { title: string; hint: string }>;
+			};
+			rato: {
+				title: string;
+				options: Record<RatoId, { title: string; hint: string }>;
+			};
+		};
+		motivos: {
+			prep: Record<PrepId, string>;
+			sabor: Record<SaborId, string>;
+		};
+		result: {
+			heading: string;
+			fryHeading: string;
+			fryFinish: string;
+			why: string;
+			how: string;
+			also: string;
+			softer: string;
+			stronger: string;
+			examples: string;
+			exampleAction: string;
+			note: string;
+			fryNote: string;
+			fryLink: string;
+			profilesLink: string;
+		};
+	};
 	platos: {
 		eyebrow: string;
 		title: string;
@@ -100,12 +153,12 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 	es: {
 		metaTitle: "Maridar AOVE por variedad: busca tu plato | AOVE & Co",
 		metaDescription:
-			"Guía práctica de maridaje de AOVE: busca tu plato y descubre si pide un aceite suave, medio o intenso, con el porqué y variedades típicas de cada perfil.",
+			"Guía práctica de maridaje de AOVE: responde tres preguntas o busca tu plato y descubre si pide un aceite suave, medio o intenso, con el porqué y variedades típicas de cada perfil.",
 		eyebrow: "Publicaciones · Cata y cocina",
 		badge: "Cata y cocina · Busca tu plato",
 		h1Lead: "Maridar con AOVE,",
 		h1Highlight: "sin mito.",
-		lead: "No hay un aceite perfecto para cada plato. Hay acuerdos mejores o peores según el peso del plato y lo que manda en boca. Esta guía se recorre en una sola dirección: tres preguntas para pesar el plato, tres bandas de intensidad para elegir el aceite y un buscador con más de treinta platos ya cruzados —con el porqué de cada cruce en palabras llanas—.",
+		lead: "No hay un aceite perfecto para cada plato. Hay acuerdos mejores o peores según el peso del plato y lo que manda en boca. Esta guía se recorre en una sola dirección: tres preguntas para pesar el plato, tres bandas de intensidad para elegir el aceite y dos formas de encontrar el tuyo —un asistente de tres preguntas y un buscador con 35 platos ya cruzados, con el porqué de cada cruce en palabras llanas—.",
 		heroNote:
 			"Guía divulgativa original de AOVE & Co, contrastada con la bibliografía citada al final. No reproduce textos ajenos.",
 		intro: [
@@ -200,10 +253,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			callout: "Primero la preparación —plancha, cazuela, crudo—, luego el ingrediente. Ahí se decide el aceite."
 		},
 		buscador: {
-			eyebrow: "04 · Buscador de platos",
-			title: "¿Qué le echas a este plato?",
+			eyebrow: "04 · Asistente de maridaje",
+			title: "¿Qué aceite le va a tu plato?",
 			intro:
-				"Escribe un plato o elige un grupo. Cada ficha dice qué perfiles de aceite le van, el porqué en una frase y variedades típicas donde mirar. Orientación de cocina y de acabado en crudo, no leyes.",
+				"Dos formas de llegar. Escribe tu plato o ingrediente y mira qué perfiles le van, o responde tres preguntas y te digo qué aceite pide. Orientación de cocina y de acabado en crudo, no leyes.",
 			searchLabel: "Busca un plato",
 			searchPlaceholder: "Prueba: alcachofa, paella, risotto…",
 			allGroups: "Todos los grupos",
@@ -219,10 +272,133 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			note: "Si un plato admite dos o tres perfiles, no es indecisión: el aceite de cocina y el del acabado pueden ser distintos, o la preparación cambia el cruce. Cocina con el más amable de la lista y termina, si quieres, con el intenso.",
 			profilesTitle: "Los seis perfiles, en tres bandas",
 			profilesIntro:
-				"El buscador trabaja con seis perfiles según frutado, amargo y picante. Se leen en tres bandas: suave + ligero = delicado; medio amable + medio con carácter = medio; intenso redondo + intenso picante = intenso. La cosecha mueve cada variedad dentro de su banda, y el aroma de la botella te adelanta el perfil antes de catarlo.",
+				"El asistente y el buscador trabajan con seis perfiles según frutado, amargo y picante. Se leen en tres bandas: suave + ligero = delicado; medio amable + medio con carácter = medio; intenso redondo + intenso picante = intenso. La cosecha mueve cada variedad dentro de su banda, y el aroma de la botella te adelanta el perfil antes de catarlo.",
 			typicalVar: "Variedades típicas",
 			aromas: "Huele a",
 			callout: "Busca el plato que vas a cocinar hoy. Empieza por ahí, no por la estantería."
+		},
+		asistente: {
+			modeLabel: "Cómo quieres elegir el aceite",
+			tabs: { buscar: "Busco un plato", guiar: "Guíame en 3 preguntas" },
+			stepLabel: "Paso",
+			stepOf: "de 3",
+			back: "Atrás",
+			restart: "Volver a empezar",
+			bandas: { delicado: "Delicado", medio: "Medio", intenso: "Intenso" },
+			questions: {
+				prep: {
+					title: "¿Cómo lo preparas?",
+					options: {
+						crudo: {
+							title: "En crudo o aliñado",
+							hint: "ensalada, tomate, pan, acabado"
+						},
+						frio: {
+							title: "Frío de nevera",
+							hint: "ensaladilla, pasta o arroz fríos, legumbre hervida"
+						},
+						plancha: {
+							title: "Plancha, brasa o salteado corto",
+							hint: "cocción sencilla, sin salsa"
+						},
+						guiso: {
+							title: "Guiso, cazuela u horno",
+							hint: "con salsa y condimento"
+						},
+						fritura: {
+							title: "Fritura o rebozado",
+							hint: "sartén"
+						},
+						dulce: {
+							title: "Dulce o postre",
+							hint: "fruta, helado, chocolate, yogur"
+						},
+						tapa: {
+							title: "Queso, tapa o embutido",
+							hint: "mesa, picoteo, aliños fuertes"
+						}
+					}
+				},
+				sabor: {
+					title: "¿Qué manda en boca?",
+					options: {
+						neutro: { title: "Neutro", hint: "arroz, pasta, patata, pan" },
+						dulce: {
+							title: "Dulce",
+							hint: "calabaza, boniato, miel, cebolla asada"
+						},
+						acido: { title: "Ácido", hint: "tomate, vinagre, escabeche" },
+						amargo: { title: "Amargo", hint: "alcachofa, endibia, cacao" },
+						graso: {
+							title: "Graso",
+							hint: "queso, embutido, fritura, torrezno"
+						}
+					}
+				},
+				presencia: {
+					title: "¿Cuánto quieres que se note el aceite?",
+					options: {
+						poco: { title: "Poco", hint: "que acompañe sin más" },
+						punto: { title: "En su punto", hint: "lo justo para el plato" },
+						mucho: { title: "Mucho", hint: "que tenga carácter" }
+					}
+				},
+				rato: {
+					title: "¿Cuánto rato en la sartén?",
+					options: {
+						larga: {
+							title: "Tanda larga o rebozado",
+							hint: "patatas, croquetas, buñuelos"
+						},
+						corto: {
+							title: "Salteado corto o plancha",
+							hint: "poco rato en la sartén"
+						}
+					}
+				}
+			},
+			motivos: {
+				prep: {
+					crudo: "En crudo el aceite se percibe entero: manda el sabor del plato.",
+					frio: "En frío de nevera el aceite debe acompañar sin dominar; si el plato lleva tomate o cebolla, trátalo como crudo.",
+					plancha:
+						"A la plancha, la brasa o el salteado corto manda la cocción sencilla: mejor un aceite que no imponga amargor.",
+					guiso:
+						"El guiso con salsa y condimento pide cuerpo para sostener el conjunto.",
+					fritura:
+						"La fritura pide un aceite estable y que no se imponga en la sartén; el carácter, en crudo al final.",
+					dulce:
+						"En el postre el aceite es la grasa: redondea sin tapar lo dulce.",
+					tapa: "El queso, la tapa o el embutido ya traen grasa y sal: el aceite acompaña o corta según lo que pese."
+				},
+				sabor: {
+					neutro:
+						"Un sabor neutro deja hablar al plato: mejor un aceite sin estridencias.",
+					dulce: "Lo dulce pide un aceite amable, que no amargue.",
+					acido:
+						"El ácido (tomate, vinagre, escabeche) pide un aceite con cuerpo que aguante.",
+					amargo:
+						"El amargo se entiende con un aceite verde y con pulso, en la misma dirección.",
+					graso: "La grasa pide contraste: un aceite con picor que corte."
+				}
+			},
+			result: {
+				heading: "Tu aceite",
+				fryHeading: "En la sartén",
+				fryFinish: "En crudo, al final",
+				why: "Por qué",
+				how: "Cómo es",
+				also: "También le va",
+				softer: "más suave",
+				stronger: "más intenso",
+				examples: "Platos de la guía con este perfil",
+				exampleAction: "Buscar este plato en la lista",
+				note: "La variedad orienta, no manda: la cosecha y la almazara mueven el perfil. Huele la botella antes de decidir.",
+				fryNote:
+					"Para la tanda larga, mejor un aceite medio y estable en la sartén; el carácter, en crudo al final. Si buscas algo muy neutro, un suave o refinado también sirve para freír.",
+				fryLink: "Freír sin miedo: qué aceite para cada fritura",
+				profilesLink: "Ver los seis perfiles"
+			}
 		},
 		platos: {
 			eyebrow: "05 · España en 12 bocados",
@@ -368,7 +544,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		faq: [
 			{
 				q: "¿Por dónde empiezo si no quiero leer mucho?",
-				a: "Con las tres bandas: delicado para platos ligeros, intenso para contundentes, medio para el resto. Y con el buscador: escribe tu plato de hoy y lee el porqué del cruce."
+				a: "Con las tres bandas: delicado para platos ligeros, intenso para contundentes, medio para el resto. Y con el asistente: escribe tu plato de hoy o responde tres preguntas y mira qué perfil le va y por qué."
 			},
 			{
 				q: "¿El mejor aceite para maridar es el más caro o premiado?",
@@ -406,7 +582,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		methodItems: [
 			"Síntesis divulgativa original de AOVE & Co, escrita en palabras propias; no reproduce textos ajenos.",
 			"Marco conceptual del libro de Centelles (2016): comparar para decidir, jerarquía de peso y gusto, afinidad y contraste, y la intensidad del plato como límite.",
-			"Buscador de 36 platos consolidados por equivalencia y ordenados por peso, gusto que manda y preparación; cada acuerdo lleva su porqué en una frase.",
+			"Asistente de tres preguntas y buscador de 35 platos consolidados por equivalencia y ordenados por peso, gusto que manda y preparación; cada acuerdo lleva su porqué en una frase.",
 			"Seis perfiles (frutado, amargo y picante bajos, medios o altos) leídos en tres bandas —delicado, medio, intenso—; cada cosecha y almazara mueve el perfil dentro de la misma variedad.",
 			"Variedades citadas como ejemplos orientativos, no como notas de cata de una marca concreta.",
 			"Página independiente, sin patrocinio; no sustituye una cata profesional."
@@ -424,12 +600,12 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 	en: {
 		metaTitle: "Pairing EVOO by variety: find your dish | AOVE & Co",
 		metaDescription:
-			"A practical EVOO pairing guide: search your dish and see whether it asks for a soft, medium or intense oil, with the why and typical varieties for each profile.",
+			"A practical EVOO pairing guide: answer three questions or search your dish and see whether it asks for a soft, medium or intense oil, with the why and typical varieties for each profile.",
 		eyebrow: "Publications · Tasting & kitchen",
 		badge: "Tasting & kitchen · Find your dish",
 		h1Lead: "Pairing EVOO,",
 		h1Highlight: "without myths.",
-		lead: "There is no perfect oil for every dish. There are better or worse matches depending on the weight of the dish and what leads on the palate. This guide runs in one direction: three questions to weigh the dish, three intensity bands to pick the oil, and a search tool with over thirty dishes already crossed — each crossing's why in plain words.",
+		lead: "There is no perfect oil for every dish. There are better or worse matches depending on the weight of the dish and what leads on the palate. This guide runs in one direction: three questions to weigh the dish, three intensity bands to pick the oil, and two ways to find yours — a three-question assistant and a search tool with 35 dishes already crossed, each crossing's why in plain words.",
 		heroNote:
 			"An original AOVE & Co explainer, checked against the bibliography quoted below. It reproduces no borrowed texts.",
 		intro: [
@@ -524,10 +700,10 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			callout: "Preparation first — grill, casserole, raw — then the ingredient. That is where the oil is decided."
 		},
 		buscador: {
-			eyebrow: "04 · Dish finder",
-			title: "What goes on this dish?",
+			eyebrow: "04 · Pairing assistant",
+			title: "Which oil suits your dish?",
 			intro:
-				"Type a dish or pick a group. Each entry says which oil profiles suit it, the why in one sentence, and typical varieties to look for. Cooking and raw-finishing hints, not laws.",
+				"Two ways in. Type your dish or ingredient and see which profiles suit it, or answer three questions and I will tell you which oil it asks for. Cooking and raw-finishing guidance, not laws.",
 			searchLabel: "Search a dish",
 			searchPlaceholder: "Try: artichoke, paella, risotto…",
 			allGroups: "All groups",
@@ -543,10 +719,133 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 			note: "If a dish allows two or three profiles, it is not indecision: the cooking oil and the raw finishing oil may differ, or preparation changes the crossing. Cook with the gentlest on the list and finish, if you like, with the intense one.",
 			profilesTitle: "The six profiles, in three bands",
 			profilesIntro:
-				"The finder works with six profiles by fruitiness, bitterness and pungency. You read them in three bands: soft + light = delicate; gentle medium + medium with character = medium; round intense + pungent intense = intense. The harvest moves each variety within its band, and the bottle's aroma tells you the profile before you taste it.",
+				"The assistant and the finder work with six profiles by fruitiness, bitterness and pungency. You read them in three bands: soft + light = delicate; gentle medium + medium with character = medium; round intense + pungent intense = intense. The harvest moves each variety within its band, and the bottle's aroma tells you the profile before you taste it.",
 			typicalVar: "Typical varieties",
 			aromas: "Smells of",
 			callout: "Search for the dish you are cooking today. Start there, not at the shelf."
+		},
+		asistente: {
+			modeLabel: "How do you want to choose the oil",
+			tabs: { buscar: "Find a dish", guiar: "Guide me in 3 questions" },
+			stepLabel: "Step",
+			stepOf: "of 3",
+			back: "Back",
+			restart: "Start over",
+			bandas: { delicado: "Delicate", medio: "Medium", intenso: "Intense" },
+			questions: {
+				prep: {
+					title: "How are you preparing it?",
+					options: {
+						crudo: {
+							title: "Raw or dressed",
+							hint: "salad, tomato, bread, finishing"
+						},
+						frio: {
+							title: "Cold from the fridge",
+							hint: "ensaladilla, cold pasta or rice, boiled pulses"
+						},
+						plancha: {
+							title: "Grill, sear or quick sauté",
+							hint: "simple cooking, no sauce"
+						},
+						guiso: {
+							title: "Stew, casserole or oven",
+							hint: "with sauce and seasoning"
+						},
+						fritura: {
+							title: "Frying or batter",
+							hint: "pan"
+						},
+						dulce: {
+							title: "Sweet or dessert",
+							hint: "fruit, ice cream, chocolate, yoghurt"
+						},
+						tapa: {
+							title: "Cheese, tapas or cured meat",
+							hint: "table, nibbles, strong dressings"
+						}
+					}
+				},
+				sabor: {
+					title: "What leads on the palate?",
+					options: {
+						neutro: { title: "Neutral", hint: "rice, pasta, potato, bread" },
+						dulce: {
+							title: "Sweet",
+							hint: "pumpkin, sweet potato, honey, roast onion"
+						},
+						acido: { title: "Acidic", hint: "tomato, vinegar, pickle" },
+						amargo: { title: "Bitter", hint: "artichoke, endive, cocoa" },
+						graso: {
+							title: "Fatty",
+							hint: "cheese, cured meat, fried food, pork belly"
+						}
+					}
+				},
+				presencia: {
+					title: "How much should the oil show?",
+					options: {
+						poco: { title: "Subtle", hint: "just accompany" },
+						punto: { title: "Just right", hint: "enough for the dish" },
+						mucho: { title: "Bold", hint: "let it show" }
+					}
+				},
+				rato: {
+					title: "How long in the pan?",
+					options: {
+						larga: {
+							title: "Long batch or battered",
+							hint: "potatoes, croquettes, fritters"
+						},
+						corto: {
+							title: "Quick sauté or grill",
+							hint: "a short time in the pan"
+						}
+					}
+				}
+			},
+			motivos: {
+				prep: {
+					crudo: "Raw, the oil is tasted in full: the dish's flavour leads.",
+					frio: "Served cold from the fridge, the oil should accompany without dominating; if the dish has tomato or onion, treat it as raw.",
+					plancha:
+						"Grilled, seared or briefly sautéed, simple cooking leads: better an oil that does not impose bitterness.",
+					guiso:
+						"A stew with sauce and seasoning asks for body to hold the whole together.",
+					fritura:
+						"Frying asks for a stable oil that does not impose itself in the pan; character goes on raw at the end.",
+					dulce:
+						"In dessert, oil is the fat: it rounds things off without covering the sweetness.",
+					tapa: "Cheese, tapas or cured meat already bring fat and salt: the oil accompanies or cuts depending on what weighs most."
+				},
+				sabor: {
+					neutro:
+						"A neutral flavour lets the dish speak: best an oil without sharp edges.",
+					dulce: "Sweet food asks for a gentle oil that does not turn bitter.",
+					acido:
+						"Acid (tomato, vinegar, pickle) asks for an oil with body to stand up to it.",
+					amargo:
+						"Bitterness gets on with a green oil with backbone, in the same direction.",
+					graso: "Fat asks for contrast: an oil with pungency to cut through it."
+				}
+			},
+			result: {
+				heading: "Your oil",
+				fryHeading: "In the pan",
+				fryFinish: "Raw, to finish",
+				why: "Why",
+				how: "What it's like",
+				also: "Also works",
+				softer: "softer",
+				stronger: "more intense",
+				examples: "Dishes in the guide with this profile",
+				exampleAction: "Find this dish in the list",
+				note: "Variety guides, it does not rule: harvest and mill shift the profile. Smell the bottle before deciding.",
+				fryNote:
+					"For a long batch, better a medium, stable oil in the pan; character goes on raw at the end. If you want something very neutral, a mild or refined oil also works for frying.",
+				fryLink: "Frying without fear: which oil for each fry",
+				profilesLink: "See the six profiles"
+			}
 		},
 		platos: {
 			eyebrow: "05 · Spain in 12 bites",
@@ -692,7 +991,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		faq: [
 			{
 				q: "Where do I start if I don't want to read much?",
-				a: "With the three bands: delicate for light dishes, intense for hearty ones, medium for the rest. And with the finder: type today's dish and read the why of the crossing."
+				a: "With the three bands: delicate for light dishes, intense for hearty ones, medium for the rest. And with the assistant: type today's dish or answer three questions and see which profile suits it, and why."
 			},
 			{
 				q: "Is the best pairing oil the priciest or most awarded?",
@@ -730,7 +1029,7 @@ export const maridajeCopy: Record<Lang, MaridajeCopy> = {
 		methodItems: [
 			"An original plain-language synthesis by AOVE & Co, written in our own words; it reproduces no borrowed texts.",
 			"Conceptual framework from Centelles (2016): compare to decide, hierarchy of weight and taste, affinity and contrast, and dish intensity as the limit.",
-			"A finder of 36 dishes consolidated by equivalence and ordered by weight, leading taste and preparation; every match carries its why in one sentence.",
+			"A three-question assistant and a finder of 35 dishes consolidated by equivalence and ordered by weight, leading taste and preparation; every match carries its why in one sentence.",
 			"Six profiles (low, medium or high fruitiness, bitterness and pungency) read in three bands —delicate, medium, intense—; each harvest and mill shifts the profile within a variety.",
 			"Varieties cited as indicative examples, not as tasting notes for any specific brand.",
 			"An independent page, sponsored by no one; it does not replace a professional tasting."

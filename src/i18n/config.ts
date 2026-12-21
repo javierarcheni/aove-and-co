@@ -134,6 +134,10 @@ export const routes = {
     es: "/publicaciones/arbol-genealogico-olivo/",
     en: "/en/publications/olive-family-tree/"
   },
+  historiaEconomia: {
+    es: "/publicaciones/economia-sector-aceite-de-oliva/",
+    en: "/en/publications/olive-oil-sector-economy/"
+  },
   historiaFraude: {
     es: "/publicaciones/fraude-del-aove/",
     en: "/en/publications/olive-oil-fraud/"
